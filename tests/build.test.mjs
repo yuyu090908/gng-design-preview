@@ -6,7 +6,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import * as cheerio from 'cheerio';
 
-const DIST = 'dist';
+const DIST = process.env.GNG_OUT || 'dist';
 async function walk(dir) {
   const out = [];
   for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -59,7 +59,7 @@ test('危険なリンク・インラインスクリプト・style 属性が無�
     assert.equal($('a[href^="javascript:"]').length, 0, f);
     $('script').each((_, s) => {
       const t = $(s).attr('type');
-      if (t === 'application/ld+json') return;
+      if (t === 'application/ld+json' || t === 'application/json') return; // データ（実行されない）
       assert.ok($(s).attr('src'), `${f}: inline script`);
     });
     assert.equal($('[style]').length, 0, `${f}: style 属性`);
@@ -151,5 +151,13 @@ test('5.0：人物の画像には AI 生成のイメージモデルの注記が�
     $('.mfig').each((_, el) => assert.ok($(el).find('.mfig__note').text().includes('AI生成のイメージモデル'), `${f}: 人物の画像に注記がない`));
     if ($('.chero .cv--genre-lounge-cast').length) assert.ok($('.chero__note').text().includes('AI生成のイメージモデル'), `${f}: 人物入りのヒーローに注記がない`);
     assert.ok(!$('.area--genre .cv--genre-lounge-cast, .area--genre img[src*="genre-lounge-cast"]').length, `${f}: ジャンルカードに人物の画像`);
+  }
+});
+
+test('機能フラグ：コミュニティを有効にしていないビルドには、コミュニティへの導線が無い', async () => {
+  if (await exists(join(DIST, 'community'))) return;
+  for (const { f, $ } of pages) {
+    assert.equal($('a[href^="/community/"], a[href^="/admin/"]').length, 0, f);
+    assert.equal($('#gn-config').length, 0, f);
   }
 });

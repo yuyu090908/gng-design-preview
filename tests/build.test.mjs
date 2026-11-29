@@ -146,19 +146,10 @@ test('国内ジャンルとテーマの一覧・特集ページに、ジャン�
   for (const { f, $ } of pages) if ($('.area--genre[aria-current="page"]').length) assert.ok($('.carousel--genre .carousel__item').first().find('[aria-current="page"]').length, `${f}: いまのジャンルが先頭にない`);
 });
 
-test('5.0：人物の画像には AI 生成のイメージモデルの注記がある', () => {
+test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・架空のモデルであることを 1 行で示す', () => {
   for (const { f, $ } of pages) {
-    $('.mfig').each((_, el) => assert.ok($(el).find('.mfig__note').text().includes('AI生成のイメージモデル'), `${f}: 人物の画像に注記がない`));
-    if ($('.chero .cv--genre-lounge-cast').length) assert.ok($('.chero__note').text().includes('AI生成のイメージモデル'), `${f}: 人物入りのヒーローに注記がない`);
-    assert.ok(!$('.area--genre .cv--genre-lounge-cast, .area--genre img[src*="genre-lounge-cast"]').length, `${f}: ジャンルカードに人物の画像`);
-  }
-});
-
-test('5.1：人物の写る背景・カードには AI 生成の注記がある', () => {
-  for (const { f, $ } of pages) {
-    $('.area--art').each((_, el) => { if ($(el).find('img').length) assert.ok($(el).find('.aitag').text() === 'AI生成', `${f}: カードに「AI生成」がない`); });
-    $('.ph--art, .rd__hd.ph--art, .nf--art').each((_, el) => assert.ok($(el).find('.ainote').text().includes('AI生成のイメージモデル'), `${f}: 見出しの背景に注記がない`));
-    if ($('.chero .cv').not('[class*="cv--editorial"], .cv--overseas-bangkok, .cv--home-tokyo').length) assert.ok($('.chero__note').text().includes('AI生成のイメージモデル'), `${f}: ヒーローに注記がない`);
-    if ($('.pband').length) assert.ok($('.pband .ainote').text().includes('AI生成のイメージモデル') && $('.pband__badge').text() === 'Premium', `${f}: PREMIUM NIGHT 帯の注記またはバッジがない`);
+    assert.ok(!$('.aitag, .ainote, .mfig__note, .chero__note').length, `${f}: 画像ごとの注記が残っている`);
+    assert.ok($('.ft__c').text().includes('人物は架空のモデル'), `${f}: フッターに AI 生成の説明がない`);
+    assert.ok(!$('.area--genre .cv--genre-lounge-cast, .area--genre img[src*="genre-lounge-cast"]').length, `${f}: ジャンルカードにヒーロー用の素材`);
   }
 });

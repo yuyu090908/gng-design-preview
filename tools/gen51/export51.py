@@ -7,10 +7,11 @@ VID = json.load(open(f'{W}/videos51.json'))
 VP = {k: r['params']['prompt'] for k, r in zip(VID['keys'], VID['v0']['requests'] + VID['v1']['requests'])}
 VJ = {VID['keys'][int(l.split()[0])]: l.split()[1] for l in open(f'{W}/vjobs51.txt')}
 SJ = json.load(open(f'{W}/stillids51.json'))
-shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
+os.makedirs(OUT, exist_ok=True)
 def run(*a): subprocess.run(a, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 def img(src, dst, w, crop=None):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
+    if os.path.exists(dst) and os.path.getsize(dst) > 0: return
     from PIL import Image
     im = Image.open(src).convert('RGB')
     if crop: im = im.crop(crop)
@@ -24,6 +25,7 @@ def poster(k, base):  # 640/960/1280 の AVIF と WebP
 def video(k, base):
     src = f'{W}/vraw/{k}.mp4'
     common = ['-an', '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', '24', '-movflags', '+faststart', '-preset', 'slow']
+    if os.path.exists(f'{OUT}/{base}-mobile.mp4'): return
     run('ffmpeg', '-y', '-i', src, '-vf', 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720', '-crf', '25', *common, f'{OUT}/{base}-desktop.mp4')
     run('ffmpeg', '-y', '-i', src, '-vf', 'scale=768:432:force_original_aspect_ratio=increase,crop=768:432', '-crf', '27', *common, f'{OUT}/{base}-mobile.mp4')
 def portrait(k, base):
@@ -71,19 +73,30 @@ for c in COUNTRIES:
     T.append((f'country-{c}-s', f'heroes/country-{c}', 'video', f'{JA[c]}のカテゴリのヒーロー', '背景映像', f'{JA[c]}の夜の名所とドレスの女性'))
     T.append((f'country-{c}-s', f'regions/{c}', 'region', f'エリアのカード（{JA[c]}）', 'カードの画像 4:3', f'{JA[c]}の夜の名所とドレスの女性'))
 
-M = json.load(open(MAN))
-made = []
-for n, (k, base, kind, page, comp, desc) in enumerate(T, 1):
-    before = set(os.popen(f'cd {OUT} && find . -type f').read().split())
+def expected(base, kind):
+    pst = [f'{base}-poster-{w}.{e}' for w in (640, 960, 1280) for e in ('avif', 'webp')]
+    if kind == 'video': return pst + [f'{base}-desktop.mp4', f'{base}-mobile.mp4']
+    if kind == 'still': return pst
+    if kind == 'portrait': return [f'{base}-{w}.{e}' for w in (480, 960) for e in ('avif', 'webp')]
+    return [f'{base}-{w}.webp' for w in (480, 960)]
+def work(t):
+    k, base, kind = t[:3]
     os.makedirs(os.path.dirname(f'{OUT}/{base}'), exist_ok=True)
     if kind == 'video': poster(k, base); video(k, base)
     elif kind == 'still': poster(k, base)
     elif kind == 'portrait': portrait(k, base)
     else: region(k, base)
-    after = sorted(set(os.popen(f'cd {OUT} && find . -type f').read().split()) - before)
+    return k
+if os.environ.get('SKIP_WORK') != '1':
+    from multiprocessing import Pool
+    with Pool(int(os.environ.get('JOBS', '8'))) as pool:
+        for k in pool.imap_unordered(work, T): print('ok', k, flush=True)
+M = json.load(open(MAN))
+made = []
+for n, (k, base, kind, page, comp, desc) in enumerate(T, 1):
     files = []
-    for f in after:
-        b = open(f'{OUT}/{f}', 'rb').read(); files.append({'path': f[2:], 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()})
+    for f in expected(base, kind):
+        b = open(f'{OUT}/{f}', 'rb').read(); files.append({'path': f, 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()})
     made.append({
         'id': f'GNG51-{n:03d}', 'key': base, 'type': 'video' if kind == 'video' else 'image', 'page': page, 'component': comp, 'description': desc,
         'aspectRatio': '3:4' if kind == 'portrait' else '4:3' if kind == 'region' or k == 'lounge-welcome-s' else '16:9',

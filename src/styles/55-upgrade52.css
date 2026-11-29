@@ -1,0 +1,65 @@
+/* ===== 5.2：見た目の改善（ヒーロー・見出し・カード・帯・スマホ） ===== */
+
+/* ヒーロー：文字の後ろに半透明のパネルと金の細線。件数はチップに */
+.hero__in, .chero__in { position: relative; }
+@media (min-width: 768px) {
+  .hero__in > *:not(.gs), .chero__in > * { position: relative; z-index: 1; }
+  .hero__in::before, .chero__in::before { content: ""; position: absolute; z-index: 0; inset: 10px auto 10px 10px; width: min(620px, 58%); border-radius: 18px; background: linear-gradient(135deg, rgba(10,12,18,.62), rgba(10,12,18,.28)); border: 1px solid rgba(212,181,120,.18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); pointer-events: none; }
+}
+.hero__meta span, .chero__meta span { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+.hero__t, .chero__t { text-shadow: 0 2px 18px rgba(0,0,0,.55); }
+.hero__en, .chero__en, .ph__en { display: inline-flex; align-items: center; gap: 8px; }
+.hero__en::before, .ph__en::before { content: ""; width: 22px; height: 1px; background: linear-gradient(90deg, var(--gold), transparent); }
+.hero--top::after { content: ""; position: absolute; left: 50%; bottom: 10px; width: 1px; height: 26px; background: linear-gradient(180deg, transparent, var(--gold)); opacity: .7; animation: gng-cue 2.4s ease-in-out infinite; }
+@keyframes gng-cue { 0%, 100% { transform: translateY(-4px); opacity: .2; } 50% { transform: translateY(4px); opacity: .8; } }
+
+/* セクション見出し：金の短い線で英字ラベルと和文の強弱をはっきりさせる */
+.sh__t { position: relative; padding-left: 14px; }
+.sh__t::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 1.05em; transform: translateY(-50%); border-radius: 2px; background: linear-gradient(180deg, var(--gold), rgba(212,181,120,.25)); }
+
+/* カード：角丸・深いグラデーション・ホバーで浮き上がり金のふち・画像はゆっくり拡大 */
+.area { border-radius: 16px; transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
+.area::after { background: linear-gradient(180deg, rgba(8,11,16,0) 30%, rgba(8,11,16,.6) 62%, rgba(8,11,16,.96) 100%); }
+.area__jp { font-size: 18px; text-shadow: 0 1px 10px rgba(0,0,0,.6); }
+.area__n { padding: 3px 8px; border-radius: 999px; background: rgba(212,181,120,.16); border: 1px solid rgba(212,181,120,.35); }
+.ac { border-radius: 16px; transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
+@media (hover: hover) {
+  .area:hover, .ac:hover { transform: translateY(-3px); border-color: rgba(212,181,120,.6); box-shadow: 0 10px 28px rgba(0,0,0,.45), 0 0 0 1px rgba(212,181,120,.25), 0 0 24px rgba(212,181,120,.12); }
+  .area img, .ac img { transition: transform .9s var(--ease); }
+  .area:hover img, .ac:hover img { transform: scale(1.05); }
+}
+
+/* はじめての方への帯（写真なし）：濃紺から黒のグラデーションと金のふち、3 つの入口 */
+.gband--plain { display: grid; gap: 16px; padding: 24px 18px; background: radial-gradient(120% 140% at 0% 0%, #1A2233 0%, #0C1018 55%, #07090D 100%); border: 1px solid rgba(212,181,120,.28); }
+.gband--plain::before { display: none; }
+.gband--plain .gband__in { padding: 0; }
+.gband__steps { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.gstep { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 14px; border-radius: 14px; color: #F3F4F6; text-decoration: none; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); transition: border-color .3s, background .3s, transform .3s var(--ease); }
+.gstep__ic { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; color: var(--gold); background: rgba(212,181,120,.12); border: 1px solid rgba(212,181,120,.3); }
+.gstep__b { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.gstep__t { font-weight: 700; font-size: 14.5px; }
+.gstep__d { font-size: 12px; color: #AEB6C2; }
+.gstep > .i:last-child { color: var(--gold); flex: none; }
+@media (hover: hover) { .gstep:hover { border-color: rgba(212,181,120,.55); background: rgba(212,181,120,.07); transform: translateY(-2px); } }
+@media (min-width: 768px) { .gband--plain { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: center; padding: 32px 36px; } }
+
+/* PREMIUM NIGHT 帯：ふちの金色がゆっくり光る */
+.pband { border: 1px solid rgba(212,181,120,.35); }
+.pband::before { content: ""; position: absolute; inset: -1px; z-index: 2; border-radius: inherit; padding: 1px; background: linear-gradient(110deg, transparent 20%, rgba(240,214,150,.9) 45%, transparent 70%) 0 0 / 250% 100%; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: gng-shine 6s linear infinite; pointer-events: none; }
+@keyframes gng-shine { from { background-position: 200% 0; } to { background-position: -50% 0; } }
+
+/* スマホ：下のメニューの選択中に金の印、押せる範囲を 44px 以上に */
+.bn a { position: relative; min-height: 48px; }
+.bn a[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 50%; width: 22px; height: 2px; transform: translateX(-50%); border-radius: 0 0 2px 2px; background: var(--gold); box-shadow: 0 0 10px rgba(212,181,120,.7); }
+@media (max-width: 767px) {
+  .btn { min-height: 44px; }
+  .hero__t { font-size: clamp(24px, 7vw, 30px); }
+  .chero__t { font-size: clamp(22px, 6.4vw, 28px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero--top::after, .pband::before { animation: none; }
+  .area, .ac, .gstep, .area img, .ac img { transition: none; }
+  .area:hover, .ac:hover, .gstep:hover { transform: none; }
+  .area:hover img, .ac:hover img { transform: none; }
+}

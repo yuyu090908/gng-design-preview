@@ -153,3 +153,21 @@ test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・�
     assert.ok(!$('.area--genre .cv--genre-lounge-cast, .area--genre img[src*="genre-lounge-cast"]').length, `${f}: ジャンルカードにヒーロー用の素材`);
   }
 });
+
+test('5.2：ヒーロー・見出しの背景・帯の画像や動画は、ほかのページと重ならない', () => {
+  const group = (f) => {
+    let p = f.replace(/^dist/, '').replace(/index\.html$/, '');
+    if (/^\/page\/\d+\/$/.test(p)) return '/new/';
+    return p.replace(/page\/\d+\/$/, '');
+  };
+  const use = new Map();
+  const add = (k, g) => { if (!k) return; if (!use.has(k)) use.set(k, new Set()); use.get(k).add(g); };
+  const name = (src) => (src || '').split('/').pop().replace(/-(poster-\d+|\d+)\.[0-9a-f]+\.(webp|avif)$/, '');
+  for (const { f, $ } of pages) {
+    const g = group(f);
+    $('.hero .cv, .chero .cv, .ph .cv, .pband .cv, .gband .cv').each((_, el) => add(($(el).attr('class').match(/cv--([a-z0-9-]+)/) || [])[1], g));
+    $('.ph__art, .nf__bg, .gband__bg, .chero__bg, .hero__bg').each((_, el) => { const s = $(el).attr('src'); if (s && s.includes('/assets/media/')) add(name(s), g); });
+  }
+  const dup = [...use].filter(([, s]) => s.size > 1).map(([k, s]) => `${k}: ${[...s].slice(0, 4).join(', ')}`);
+  assert.deepEqual(dup, [], `同じ素材を複数のページで使っている：\n${dup.join('\n')}`);
+});

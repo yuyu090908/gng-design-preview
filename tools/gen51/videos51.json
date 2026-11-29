@@ -1,0 +1,516 @@
+{
+"keys": [
+"home-sensual",
+"lineup-trio-a",
+"lineup-trio-b",
+"genre-soap-s",
+"genre-luxury-s",
+"genre-casual-s",
+"domestic-s",
+"theme-encounter-s",
+"theme-wellness-s",
+"community-s",
+"country-thailand-s",
+"country-korea-s",
+"country-taiwan-s",
+"country-vietnam-s",
+"country-philippines-s",
+"country-cambodia-s",
+"country-indonesia-s",
+"country-singapore-s",
+"country-malaysia-s",
+"country-germany-s",
+"country-myanmar-s",
+"country-mongolia-s",
+"country-laos-s",
+"country-uzbekistan-s"
+],
+"v0": {
+"requests": [
+{
+"index": 0,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman in the backless black gown slowly turns her head toward the camera and back, hair moving softly in the night breeze; the blonde woman in the background gently tilts her champagne glass; city lights twinkle and bokeh drifts. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 10,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "788d0b40-3324-4a47-b080-9ce71192f718"
+},
+{
+"role": "end_image",
+"value": "788d0b40-3324-4a47-b080-9ce71192f718"
+}
+]
+}
+},
+{
+"index": 1,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The three women breathe naturally, blink, and shift their weight subtly with gentle alluring smiles; golden bokeh particles drift slowly and the gold arc shimmers. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "28813749-bb90-4870-9ae9-de227e018a01"
+},
+{
+"role": "end_image",
+"value": "28813749-bb90-4870-9ae9-de227e018a01"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The three women breathe naturally, blink, and shift their weight subtly with gentle alluring smiles; golden bokeh particles drift slowly and the gold arc shimmers. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "899bdceb-d110-4164-9db1-889ba3ae6ce0"
+},
+{
+"role": "end_image",
+"value": "899bdceb-d110-4164-9db1-889ba3ae6ce0"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "Soft steam drifts through the warm candlelit marble bathroom; the woman slowly turns her head toward the camera with a soft smile and back; candle flames flicker. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "7539b79c-8d2f-49bd-a8a0-40f85de9dd83"
+},
+{
+"role": "end_image",
+"value": "7539b79c-8d2f-49bd-a8a0-40f85de9dd83"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman gently raises her champagne glass and lowers it, gazing at the camera; sheer curtains sway softly; city lights twinkle beyond the window. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "ebef1b3c-4fb8-4f02-bc3a-1edaee2ae2dc"
+},
+{
+"role": "end_image",
+"value": "ebef1b3c-4fb8-4f02-bc3a-1edaee2ae2dc"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "Red and pink neon light pulses gently through the window; the woman leaning on the door slowly tilts her head with a playful smile; her hair sways slightly. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "a6d524bb-40fb-4f24-bcd5-7296e6828352"
+},
+{
+"role": "end_image",
+"value": "a6d524bb-40fb-4f24-bcd5-7296e6828352"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman by the window slowly turns her head toward the camera and smiles; the satin catches the light; Tokyo lights twinkle and reflect in the glass. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "9ade4e5c-0c64-4aa5-acf8-d8022b3411ec"
+},
+{
+"role": "end_image",
+"value": "9ade4e5c-0c64-4aa5-acf8-d8022b3411ec"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The man and the woman lean slightly closer and away again in a slow intimate moment; amber lamps flicker softly; ice glints in the glasses. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "0680ae07-100e-4ef4-9b64-061b491b5bb6"
+},
+{
+"role": "end_image",
+"value": "0680ae07-100e-4ef4-9b64-061b491b5bb6"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman reclining on the red chaise slowly swirls the amber liqueur in her glass and smiles at the camera; lamp light flickers warmly. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "e9d98973-d354-4c27-9acf-d4a504fbdfe4"
+},
+{
+"role": "end_image",
+"value": "e9d98973-d354-4c27-9acf-d4a504fbdfe4"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The friends laugh and gently clink champagne glasses together; bubbles rise; city lights twinkle behind them. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "9c007b5b-cf0a-444b-8679-b32b73ad03ff"
+},
+{
+"role": "end_image",
+"value": "9c007b5b-cf0a-444b-8679-b32b73ad03ff"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "f026e8ee-6d86-4e86-b97f-35c2d0f2cc95"
+},
+{
+"role": "end_image",
+"value": "f026e8ee-6d86-4e86-b97f-35c2d0f2cc95"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "3b13276e-5134-4f77-b3fd-959fba8d2b8e"
+},
+{
+"role": "end_image",
+"value": "3b13276e-5134-4f77-b3fd-959fba8d2b8e"
+}
+]
+}
+}
+]
+},
+"v1": {
+"requests": [
+{
+"index": 12,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "2d0f30dd-3857-4f6e-b028-29526e2e78c2"
+},
+{
+"role": "end_image",
+"value": "2d0f30dd-3857-4f6e-b028-29526e2e78c2"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "a5f0a661-1043-45b5-a3dd-b4abd6f33fec"
+},
+{
+"role": "end_image",
+"value": "a5f0a661-1043-45b5-a3dd-b4abd6f33fec"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "39349f67-8f01-41ca-bead-261e43f6cc0d"
+},
+{
+"role": "end_image",
+"value": "39349f67-8f01-41ca-bead-261e43f6cc0d"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "eaae3d59-03aa-4ff4-a9f2-a6830a24d922"
+},
+{
+"role": "end_image",
+"value": "eaae3d59-03aa-4ff4-a9f2-a6830a24d922"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "ca822f11-5860-4e77-a8cf-d4ce6057e73a"
+},
+{
+"role": "end_image",
+"value": "ca822f11-5860-4e77-a8cf-d4ce6057e73a"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "04717852-f3c9-4057-b72e-980af463aceb"
+},
+{
+"role": "end_image",
+"value": "04717852-f3c9-4057-b72e-980af463aceb"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "b4be0dd1-2e42-45f8-a1d0-6582630dc6e7"
+},
+{
+"role": "end_image",
+"value": "b4be0dd1-2e42-45f8-a1d0-6582630dc6e7"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "49d5984a-94ed-4e92-b2e5-b7b229f7d52d"
+},
+{
+"role": "end_image",
+"value": "49d5984a-94ed-4e92-b2e5-b7b229f7d52d"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "947e9f01-14d2-4d9c-ab7a-f8083f5fb048"
+},
+{
+"role": "end_image",
+"value": "947e9f01-14d2-4d9c-ab7a-f8083f5fb048"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "399cccad-db7b-4869-9a52-971194a49fbc"
+},
+{
+"role": "end_image",
+"value": "399cccad-db7b-4869-9a52-971194a49fbc"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "a4c4076d-4a87-401c-81d2-ad89b087be3a"
+},
+{
+"role": "end_image",
+"value": "a4c4076d-4a87-401c-81d2-ad89b087be3a"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "minimax_h3_max",
+"prompt": "The woman breathes naturally, blinks and gives a slow alluring smile toward the camera, hair moving slightly; ambient lights, water reflections and city lights shimmer softly in the background. Seamless loop: the final frame returns exactly to the opening frame. Locked-off camera with a very slow subtle push-in, cinematic, realistic natural motion, no morphing, no face distortion, stable anatomy and hands, no text, no extra people appearing. Adults only, tasteful glamour, no nudity.",
+"duration": 6,
+"resolution": "768p",
+"aspect_ratio": "16:9",
+"medias": [
+{
+"role": "start_image",
+"value": "ec7b070d-bf77-4b20-a1e4-34a98f5eece5"
+},
+{
+"role": "end_image",
+"value": "ec7b070d-bf77-4b20-a1e4-34a98f5eece5"
+}
+]
+}
+}
+]
+}
+}

@@ -153,11 +153,13 @@ async function myProfile(force = false) {
 }
 
 // ---------- 表示用 ----------
-// アバター：登録時に決まる乱数（avatar_seed）から幾何学模様を作る。写真は使わない
+// アバター：登録時に決まる乱数（avatar_seed）で初期アバターの画像（人物なし）を選ぶ。画像が無いビルドでは幾何学模様。写真は使わない
 const AV_COLORS = [['#C9A86A', '#5B4520'], ['#8B5CF6', '#2B1B5A'], ['#4F8CFF', '#132A55'], ['#D98E96', '#4A2026'], ['#34D399', '#0E3A2C'], ['#E8CF99', '#3A2E14']];
 function avatar(seed, cls = '') {
   const s = String(seed || '0').replace(/[^0-9a-f]/gi, '').padEnd(12, '0');
   const n = (i) => parseInt(s.slice(i, i + 2), 16) || 0;
+  const imgs = CFG.media?.avatars || [];
+  if (imgs.length) { const [sm, lg] = imgs[(n(0) + n(2)) % imgs.length]; return `<span class="av ${cls}" aria-hidden="true"><img src="${esc(sm)}" srcset="${esc(sm)} 128w, ${esc(lg)} 256w" sizes="${cls.includes('av--lg') ? '72px' : '40px'}" alt="" width="128" height="128" loading="lazy" decoding="async"></span>`; }
   const [a, b] = AV_COLORS[n(0) % AV_COLORS.length];
   const shape = n(2) % 3;
   const r = 8 + (n(4) % 6), x = 12 + (n(6) % 16), y = 12 + (n(8) % 16), rot = n(10) % 90;

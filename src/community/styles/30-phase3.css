@@ -115,3 +115,13 @@
 .trbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 12.5px; color: var(--c-text-3); }
 .trbar .input { min-height: 32px; }
 @media (prefers-reduced-motion: reduce) { .chipb { transition: none; } }
+
+/* 5.0 の素材：初期アバター・ランクカード・空の状態・メディア付きの見出し */
+.av img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pp__card--img { isolation: isolate; background: #0B0E15; }
+.pp__card--img .pp__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.pp__card--img::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(9, 11, 16, .9) 0%, rgba(9, 11, 16, .62) 55%, rgba(9, 11, 16, .35) 100%); }
+.pp__card--img .pp__info, .pp__card--img .pp__who, .pp__card--img .pp__rank { color: #F5F7FA; }
+.state__img { display: block; width: min(320px, 80%); height: auto; aspect-ratio: 640 / 358; object-fit: cover; margin: 0 auto 12px; border-radius: 14px; }
+.cmh { margin-bottom: var(--s-4, 16px); }
+.nhero .chero__note { margin-top: 8px; }

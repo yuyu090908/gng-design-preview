@@ -63,6 +63,7 @@
       if (reset && !rows.length) {
         const filtered = region.get().country || form.category.value || form.type.value || tab === 'review' || tab === 'question';
         listEl.innerHTML = stateHTML('message', filtered ? 'この条件の投稿はまだありません' : 'まだ投稿がありません', filtered ? '条件を変えるか、最初の投稿をしてみませんか。' : '最初の投稿をして、コミュニティを始めましょう。', '<a class="btn btn--primary" href="/community/new/">投稿する</a>');
+        if (!filtered && CFG.media?.empty) $('.state__ic', listEl)?.replaceWith(Object.assign(document.createElement('img'), { className: 'state__img', src: CFG.media.empty, alt: '', width: 640, height: 358, loading: 'lazy' }));
       } else {
         await renderPosts(rows, listEl, { append: !reset });
       }

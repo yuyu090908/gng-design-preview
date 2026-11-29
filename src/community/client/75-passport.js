@@ -20,7 +20,9 @@ const XP_L = { helpful_received: '「参考になった」を受けた', helpful
     const xp = Number(x?.xp || 0), rank = x?.rank || 'Rookie';
     const nx = nextRank(xp), start = rankStart(xp);
     const pct = nx ? Math.round(((xp - start) / (nx.at - start)) * 100) : 100;
-    card.innerHTML = `<div class="pp__emb">${rankEmblem(rank, 112)}</div>
+    const rimg = CFG.media?.ranks?.[rank];
+    card.classList.toggle('pp__card--img', !!rimg);
+    card.innerHTML = `${rimg ? `<img class="pp__bg" src="${esc(rimg[1])}" srcset="${esc(rimg[0])} 400w, ${esc(rimg[1])} 800w" sizes="(min-width: 1024px) 720px, 100vw" alt="" width="800" height="500" decoding="async">` : ''}<div class="pp__emb">${rankEmblem(rank, 112)}</div>
 <div class="pp__info"><p class="pp__en">RANK</p><h2 class="pp__rank" id="pp-rank">${esc(rank)}</h2><p class="pp__who">${esc(p?.display_name || '')} <small>@${esc(p?.handle || '')}</small></p>
 <p class="pp__xp"><b>${xp.toLocaleString('ja-JP')}</b> XP</p>
 <div class="pp__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="次のランクまでの進み具合"><span data-w="${pct}"></span></div>

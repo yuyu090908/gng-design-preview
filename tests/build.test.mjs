@@ -153,3 +153,12 @@ test('5.0：人物の画像には AI 生成のイメージモデルの注記が�
     assert.ok(!$('.area--genre .cv--genre-lounge-cast, .area--genre img[src*="genre-lounge-cast"]').length, `${f}: ジャンルカードに人物の画像`);
   }
 });
+
+test('5.1：人物の写る背景・カードには AI 生成の注記がある', () => {
+  for (const { f, $ } of pages) {
+    $('.area--art').each((_, el) => { if ($(el).find('img').length) assert.ok($(el).find('.aitag').text() === 'AI生成', `${f}: カードに「AI生成」がない`); });
+    $('.ph--art, .rd__hd.ph--art, .nf--art').each((_, el) => assert.ok($(el).find('.ainote').text().includes('AI生成のイメージモデル'), `${f}: 見出しの背景に注記がない`));
+    if ($('.chero .cv').not('[class*="cv--editorial"], .cv--overseas-bangkok, .cv--home-tokyo').length) assert.ok($('.chero__note').text().includes('AI生成のイメージモデル'), `${f}: ヒーローに注記がない`);
+    if ($('.pband').length) assert.ok($('.pband .ainote').text().includes('AI生成のイメージモデル') && $('.pband__badge').text() === 'Premium', `${f}: PREMIUM NIGHT 帯の注記またはバッジがない`);
+  }
+});

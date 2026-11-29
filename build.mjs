@@ -11,6 +11,7 @@
 //   GNG_MEDIA=0       映像・写真素材を使わない（従来のイラスト・記事画像で表示）
 import { mkdir, writeFile, readFile, cp, rm, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { loadSite } from './lib/data.mjs';
 import { makeLinker, href } from './lib/content.mjs';
@@ -69,9 +70,32 @@ async function walkFiles(root, dir = root, out = new Map()) {
   return out;
 }
 const sha256 = (b) => createHash('sha256').update(b).digest('hex');
+// 5.1：大きな素材は 1 つの tar.gz（src/media/remote.json に URL と SHA-256）で配布し、ビルドの最初に取り込む。
+// 中身は src/media と同じ並びで、manifest.json も含む。Vercel では取り込めなければビルドを止める（古い素材のまま公開しないため）
+async function fetchPacks() {
+  let packs;
+  try { packs = JSON.parse(await readFile('src/media/remote.json', 'utf8')).packs || []; } catch { return; }
+  for (const p of packs) {
+    try {
+      const res = await fetch(p.url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const b = Buffer.from(await res.arrayBuffer());
+      if (sha256(b) !== p.sha256) throw new Error('SHA-256 が一致しない');
+      const tmp = join(OUT, '..', `.media-pack-${p.sha256.slice(0, 10)}.tar.gz`);
+      await writeFile(tmp, b);
+      execFileSync('tar', ['-xzf', tmp, '-C', 'src/media']);
+      await rm(tmp);
+      console.log(`media: pack ${p.name || p.url} を取り込んだ（${b.length} bytes）`);
+    } catch (e) {
+      if (process.env.VERCEL || process.env.GNG_REQUIRE_PACK === '1') throw new Error(`media: pack ${p.name || p.url} を取り込めない：${e.message}`);
+      console.warn(`media: pack ${p.name || p.url} を取り込めない（${e.message}）。手元の素材でビルドする`);
+    }
+  }
+}
 async function loadMedia() {
   if (process.env.GNG_MEDIA === '0') return new Map();
   if (process.env.GNG_MEDIA_DIR) return walkFiles(process.env.GNG_MEDIA_DIR.replace(/\/$/, ''));
+  await fetchPacks();
   const files = await walkFiles('src/media');
   let manifest;
   try { manifest = JSON.parse(await readFile('src/media/manifest.json', 'utf8')); } catch { return files; }

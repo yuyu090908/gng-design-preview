@@ -431,3 +431,37 @@
   .mfig--portrait .mfig__img { object-position: 50% 20%; }
 }
 .chero__note { display: inline-block; margin: 0 0 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; line-height: 1.5; color: #f5f7fa; background: rgba(9,11,16,.6); }
+
+/* ===== 5.1：人物の注記・PREMIUM NIGHT 帯・ラインナップ ===== */
+.area--art { position: relative; }
+.aitag { position: absolute; top: 8px; right: 8px; z-index: 2; padding: 1px 7px; border-radius: 999px; font-size: 10px; line-height: 1.6; letter-spacing: .04em; color: #f5f7fa; background: rgba(9,11,16,.66); pointer-events: none; }
+.ainote { position: absolute; right: 10px; bottom: 10px; z-index: 2; max-width: calc(100% - 20px); margin: 0; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; line-height: 1.5; color: #f5f7fa; background: rgba(9,11,16,.62); pointer-events: none; }
+.hero--top { position: relative; }
+.ph--art, .rd__hd.ph--art, .nf--art { position: relative; }
+.ph__note { top: 10px; bottom: auto; }
+.nf__note { top: 10px; bottom: auto; }
+@media (max-width: 639px) { .ainote { font-size: 9.5px; right: 6px; } }
+
+.pband { position: relative; isolation: isolate; overflow: hidden; margin: 48px 0; min-height: 360px; border-radius: var(--r-card, 14px); background: #07080c; display: flex; align-items: flex-end; }
+.pband .cv { position: absolute; inset: 0; z-index: -2; }
+.pband .cv img, .pband .cv video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.pband::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(5,6,9,.92) 0, rgba(5,6,9,.55) 38%, rgba(5,6,9,0) 70%); }
+.pband__badge { position: absolute; top: 14px; left: 16px; padding: 3px 12px; border: 1px solid rgba(214,182,110,.7); border-radius: 999px; font-family: var(--f-serif, serif); font-style: italic; font-size: 14px; letter-spacing: .06em; color: #e6c983; background: rgba(9,11,16,.55); }
+.pband__note { top: 14px; bottom: auto; }
+.pband__in { padding: 24px 20px; max-width: 640px; }
+.pband__en { margin: 0 0 6px; font-size: 12px; letter-spacing: .22em; color: #d6b66e; }
+.pband__t { margin: 0 0 10px; font-size: clamp(22px, 4.6vw, 34px); line-height: 1.35; color: #fff; }
+.pband__d { margin: 0 0 16px; font-size: 14px; line-height: 1.8; color: rgba(245,247,250,.82); }
+.pband__act { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (min-width: 768px) { .pband { min-height: 440px; align-items: center; } .pband::after { background: linear-gradient(90deg, rgba(5,6,9,.94) 0, rgba(5,6,9,.7) 34%, rgba(5,6,9,0) 62%); } .pband .cv img, .pband .cv video { object-position: 70% 30%; } .pband__in { padding: 40px; max-width: 46%; } }
+
+.lline__row { display: grid; grid-auto-flow: column; grid-auto-columns: 44%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+.lline__row > .mfig { scroll-snap-align: start; aspect-ratio: 3 / 4; }
+.mfig--line .mfig__img { object-position: 50% 20%; }
+.mfig--line .mfig__note { font-size: 9.5px; }
+@media (min-width: 640px) { .lline__row { grid-auto-columns: 30%; } }
+@media (min-width: 1024px) { .lline__row { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
+
+.mfig--side { aspect-ratio: 3 / 4; max-width: 320px; margin: 0 auto 20px; }
+.mfig--side .mfig__img { object-position: 50% 20%; }
+@media (min-width: 1024px) { .rd__body .mfig--side { float: right; width: 240px; margin: 0 0 16px 24px; } }

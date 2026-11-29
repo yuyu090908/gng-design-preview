@@ -465,3 +465,8 @@
 .mfig--side { aspect-ratio: 3 / 4; max-width: 320px; margin: 0 auto 20px; }
 .mfig--side .mfig__img { object-position: 50% 20%; }
 @media (min-width: 1024px) { .rd__body .mfig--side { float: right; width: 240px; margin: 0 0 16px 24px; } }
+/* 5.1：見出し・TOP の注記は本文の流れの中に置く（スマホでパンくずや件数と重ならないように） */
+.ph__note, .hero__note { position: relative; right: auto; bottom: auto; top: auto; display: inline-block; margin: 10px 0 0; }
+.hero__note { margin-top: 12px; }
+.ph--page-ranking .ph__art { object-position: 50% 16%; }
+.ph--page-area .ph__art, .ph--page-faq .ph__art, .ph--page-search .ph__art, .ph--page-about .ph__art, .ph--page-experience .ph__art, .ph--page-contact .ph__art { object-position: 80% 22%; }

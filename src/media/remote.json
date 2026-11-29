@@ -1,6 +1,17 @@
 {
- "note": "5.1 の素材（画像 292・動画 50・manifest.json）。build.mjs がビルドの最初に取り込み、SHA-256 を確かめてから src/media に展開する。中身の一覧と各ファイルの SHA-256 は展開後の manifest.json（GNG51-*）にある。",
+ "note": "5.1・5.2 の素材。build.mjs がビルドの最初に上から順に取り込み、SHA-256 を確かめてから src/media に展開する（後のパックの manifest.json がそれまでの分も含む）。各ファイルの SHA-256 は展開後の manifest.json（GNG51-*・GNG52-*）にある。",
  "packs": [
-  { "name": "gng-media-5.1", "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3GzEOW1cbzyPjySGkbYzv7L3rIa/92fc1ac4-fecc-47a7-ba99-3fc8b3248c99.gz", "sha256": "b2cb2b4bcfa89852594819b8e36c54f3001cdf9ebdd2e47436a50702d732955f", "bytes": 28708676 }
+  {
+   "name": "gng-media-5.1",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3GzEOW1cbzyPjySGkbYzv7L3rIa/92fc1ac4-fecc-47a7-ba99-3fc8b3248c99.gz",
+   "sha256": "b2cb2b4bcfa89852594819b8e36c54f3001cdf9ebdd2e47436a50702d732955f",
+   "bytes": 28708676
+  },
+  {
+   "name": "gng-media-5.2",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3GzEOW1cbzyPjySGkbYzv7L3rIa/e3ff8d1e-3a64-41a5-bd98-6c6100e638d0.gz",
+   "sha256": "88d41f17b4ffdc11c45c28562ed6ee4c61b95909f6549514239a17917c711afa",
+   "bytes": 5842657
+  }
  ]
 }

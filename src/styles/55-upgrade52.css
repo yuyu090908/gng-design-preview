@@ -63,3 +63,5 @@
   .area:hover, .ac:hover, .gstep:hover { transform: none; }
   .area:hover img, .ac:hover img { transform: none; }
 }
+/* 5.2：カード専用の 4:3 画像。横長の枠で顔が切れないよう上寄せ */
+.area img[src*="/cards/"], .area--genre .area__img[src*="/cards/"] { object-position: 50% 28%; }

@@ -147,6 +147,15 @@ async function buildAssets() {
   return names;
 }
 
+// 管理ページ（/admin/）：記事の作成・編集・画像・公開を WordPress の REST API で行う（api/admin.js）
+// 検索エンジンには載せない（noindex と robots.txt）。キャッシュ対策にファイルの内容のハッシュを付ける
+async function buildAdmin() {
+  const [html, css, js] = await Promise.all(['index.html', 'admin.css', 'admin.js'].map((f) => readFile(join('src/admin', f), 'utf8')));
+  await write('/admin/admin.css', css);
+  await write('/admin/admin.js', js);
+  await write('/admin/', html.replace(/__V__/g, hash(css + js)));
+}
+
 async function build() {
   const t0 = Date.now();
   const site = await loadSite();
@@ -177,6 +186,7 @@ async function build() {
   await write('/search/', searchPage(site, assets));
   await write('/my-dashboard/', dashboardPage(site, assets));
   await write('/404.html', notFoundPage(site, assets));
+  await buildAdmin();
 
   // 検索・並び替え用の軽い索引（本文は含めない）
   await write('/search-index.json', JSON.stringify(site.posts.map((p) => ({
@@ -187,7 +197,7 @@ async function build() {
   const sm = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${CANONICAL}${href(u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
   await write('/sitemap.xml', sm);
   await write('/robots.txt', INDEXABLE
-    ? `User-agent: *\nAllow: /\nDisallow: /my-dashboard/\nDisallow: /search/\n\nSitemap: ${CANONICAL}/sitemap.xml\n`
+    ? `User-agent: *\nAllow: /\nDisallow: /my-dashboard/\nDisallow: /search/\nDisallow: /admin/\n\nSitemap: ${CANONICAL}/sitemap.xml\n`
     : `# プレビュー環境のため、検索エンジンには登録しない（本番公開時は INDEXABLE=1 でビルド）\nUser-agent: *\nDisallow: /\n`);
 
   console.log(`built ${urls.length + 3} pages — ${site.posts.length} posts, ${site.cats.filter((c) => c.posts.length).length} categories, ${site.pages.length} pages, ranking ${site.popular.length} (${((Date.now() - t0) / 1000).toFixed(1)}s)`);

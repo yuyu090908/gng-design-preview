@@ -5,7 +5,7 @@
   flex: none;
   width: calc(100% + 32px);
   max-width: none;
-  height: clamp(94px, 9vw, 132px);
+  height: clamp(108px, 10vw, 150px);
   margin: -16px -16px 16px;
   object-fit: cover;
   border-radius: calc(var(--r-panel) - 1px) calc(var(--r-panel) - 1px) 0 0;
@@ -27,7 +27,7 @@
   top: 14px;
   left: 14px;
   color: #f2d698;
-  background: #0a111ecc;
+  background: #210f18e6;
   border: 1px solid #d4b57866;
   border-radius: 99px;
   padding: 5px 9px;
@@ -83,4 +83,24 @@
   .area__jp { font-size: 16px; }
   .area__b { padding-inline: 9px; }
   .areas { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
+}
+
+/* ジャンルの写真は中央の被写体を残し、下部の文字の背後に影を置く。 */
+.area--genre .area__img[src*="/panels/"], .mfig--line img[src*="/panels/"] {
+  object-position: 50% 42%;
+}
+.area--genre::after {
+  background: linear-gradient(180deg, transparent 25%, rgba(22,7,16,.35) 54%, rgba(11,6,12,.96) 100%);
+}
+[data-theme="dark"] :is(.lib__p, .step, .dpanel, .faq__i[open], .src, .pn__a, .safe__a) {
+  background: linear-gradient(120deg, #2b1b26, var(--c-panel) 68%);
+  border-color: rgba(236,170,158,.19);
+}
+[data-theme="dark"] :is(.safe__a, .pn__a):hover { border-color: var(--rose); }
+[data-theme="dark"] .pband__en, .gband__en { color: #efb5b2; }
+[data-theme="dark"] .hero__in::before, [data-theme="dark"] .chero__in::before {
+  background: linear-gradient(115deg, rgba(53,16,33,.72), rgba(13,10,22,.36));
+}
+@media (min-width: 768px) {
+  .pband::after { background: linear-gradient(90deg, #170912 0%, rgba(44,10,24,.83) 32%, transparent 68%); }
 }

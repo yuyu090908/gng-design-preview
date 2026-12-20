@@ -23,5 +23,5 @@ const store = {
 };
 // 保存できる値だけを取り出す（XSS 対策：URL はサイト内のパスに限る）
 const safePath = (u) => (typeof u === 'string' && /^\/[^/]/.test(u) && !/[<>"'\s]/.test(u) ? u : null);
-const safeImg = (u) => (typeof u === 'string' && /^(https:\/\/globalnightguide\.com\/|\/_vercel\/image\?|\/assets\/media\/(?:heroes|regions|features|night-passport)\/[a-z0-9-]+\.[0-9a-f]{10}\.webp$)/.test(u) && !/[<>"'\s]/.test(u) ? u : '');
+const safeImg = (u) => (typeof u === 'string' && /^(https:\/\/globalnightguide\.com\/|\/_vercel\/image\?|\/assets\/media\/(?:heroes|regions|features|night-passport|panels)\/[a-z0-9-]+\.[0-9a-f]{10}\.webp$)/.test(u) && !/[<>"'\s]/.test(u) ? u : '');
 const clip = (s, n) => String(s || '').slice(0, n);

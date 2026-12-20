@@ -15,7 +15,7 @@
 
 /* セクション見出し：金の短い線で英字ラベルと和文の強弱をはっきりさせる */
 .sh__t { position: relative; padding-left: 14px; }
-.sh__t::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 1.05em; transform: translateY(-50%); border-radius: 2px; background: linear-gradient(180deg, var(--gold), rgba(212,181,120,.25)); }
+.sh__t::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 1.05em; transform: translateY(-50%); border-radius: 2px; background: linear-gradient(180deg, var(--gold), var(--rose)); }
 
 /* カード：角丸・深いグラデーション・ホバーで浮き上がり金のふち・画像はゆっくり拡大 */
 .area { border-radius: 16px; transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
@@ -30,7 +30,7 @@
 }
 
 /* はじめての方への帯（写真なし）：濃紺から黒のグラデーションと金のふち、3 つの入口 */
-.gband--plain { display: grid; gap: 16px; padding: 24px 18px; background: radial-gradient(120% 140% at 0% 0%, #1A2233 0%, #0C1018 55%, #07090D 100%); border: 1px solid rgba(212,181,120,.28); }
+.gband--plain { display: grid; gap: 16px; padding: 24px 18px; background: radial-gradient(105% 160% at 0% 0%, #502032 0%, #24141F 48%, #100F16 100%); border: 1px solid rgba(212,181,120,.28); }
 .gband--plain::before { display: none; }
 .gband--plain .gband__in { padding: 0; }
 .gband__steps { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }

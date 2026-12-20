@@ -5,18 +5,18 @@
    ========================================================= */
 :root {
   /* 背景 */
-  --c-app: #0B0F15;
-  --c-sidebar: #0E131B;
-  --c-header: #10151D;
-  --c-panel: #151B24;
-  --c-card: #151B24;
-  --c-elev: #1C2430;
-  --c-hover: #232D39;
+  --c-app: #100E15;
+  --c-sidebar: #141119;
+  --c-header: #18141C;
+  --c-panel: #201A23;
+  --c-card: #201A23;
+  --c-elev: #2C232E;
+  --c-hover: #382935;
   /* 金（光彩・グラデーションは使わない） */
   --gold: #D4B578;
   --gold-l: #E8CF99;
   --gold-d: #A88A51;
-  --rose: #D98E96;
+  --rose: #EBA0A6;
   --gold-bg: rgba(212, 181, 120, .10);
   --gold-bd: rgba(212, 181, 120, .50);
   --gold-line: rgba(212, 181, 120, .50);
@@ -33,8 +33,8 @@
   --c-accent-soft: var(--gold-bg);
   --c-on-accent: #1A1408;
   --c-text: #F3F4F6;
-  --c-text-2: #B9C2CE;
-  --c-text-3: #929EAD;
+  --c-text-2: #D0C5CC;
+  --c-text-3: #ADA1AF;
   --c-border: rgba(255, 255, 255, .08);
   --c-border-strong: rgba(255, 255, 255, .14);
   --c-success: #45B985;

@@ -3832,6 +3832,174 @@
      "sha256": "54428df528165167a72193ea52070ac4fc05c76d378d0d6441b53449fe5e7bd4"
     }
    ]
+  },
+  {
+   "id": "GNG-NIGHT-01",
+   "key": "panels/panel-pin",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-pin.webp",
+     "bytes": 53308,
+     "sha256": "054c3be5413d623e4c34f40b3c6ef6b1fdcd6da83f1e92fad8f7a581a7a6a565"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-02",
+   "key": "panels/panel-search",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-search.webp",
+     "bytes": 40334,
+     "sha256": "448bda5163759a64c7e7621d08d709c08718508eaa7513bf820e9e5c9184c90f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-03",
+   "key": "panels/panel-bookmark",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-bookmark.webp",
+     "bytes": 42720,
+     "sha256": "3d3a7e9eff323f7243244fae4e70ec60c36395cab63527b9311bbc5d72774669"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-04",
+   "key": "panels/panel-shield",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-shield.webp",
+     "bytes": 28882,
+     "sha256": "7b80488943e63b479479d274eaa0ae15c066f0492b1fcebcd177ee7a2a4f422c"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-05",
+   "key": "panels/panel-clock",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-clock.webp",
+     "bytes": 35284,
+     "sha256": "5f1beb96d45aa052748b6f5850b3d3838ddc56a8fb36f29bdb28abe13d2bc096"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-06",
+   "key": "panels/panel-folders",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-folders.webp",
+     "bytes": 56808,
+     "sha256": "528c1d5ba4face0cd673dac5c6042965228e2253976ba2501a051a4125bd449c"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-07",
+   "key": "panels/panel-book",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-book.webp",
+     "bytes": 9426,
+     "sha256": "b01982bf5a47fb8deff5353607352305472f17a902f4fbbfc03f1bf91ff310ea"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-08",
+   "key": "panels/panel-help",
+   "type": "image",
+   "page": "案内・ライブラリ・記事",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/panel-help.webp",
+     "bytes": 13664,
+     "sha256": "8aaaae79c62b2a377822820784e3040b825b20facf350a5c3b8e177072e4314f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-09",
+   "key": "panels/lounge",
+   "type": "image",
+   "page": "ジャンル・テーマ",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/lounge-poster-640.webp",
+     "bytes": 21444,
+     "sha256": "5057d3c500572af43d1d87805f7e9cd183c401de129149fa00805e91e366a817"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-10",
+   "key": "panels/encounter",
+   "type": "image",
+   "page": "ジャンル・テーマ",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/encounter-poster-640.webp",
+     "bytes": 15712,
+     "sha256": "5b7420dc25bf370146a14c09206c1c9db81af065fc671b2be53d81332b15c5d1"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-11",
+   "key": "panels/coupe",
+   "type": "image",
+   "page": "ジャンル・テーマ",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/coupe-poster-640.webp",
+     "bytes": 27914,
+     "sha256": "7653fa8c557462ef236ac33aef5fa9342600df67748eda89b7487c1331baf1ea"
+    }
+   ]
+  },
+  {
+   "id": "GNG-NIGHT-12",
+   "key": "panels/street",
+   "type": "image",
+   "page": "ジャンル・テーマ",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "panels/street-poster-640.webp",
+     "bytes": 43908,
+     "sha256": "a95634871d3205a8d04b9b05aa84d5bdf132645dba7e32ef2fe3d4f14362c17a"
+    }
+   ]
   }
  ]
 }

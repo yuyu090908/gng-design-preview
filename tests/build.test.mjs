@@ -133,8 +133,7 @@ test('ジャンルのページはそのジャンルの背景を使い、映像�
   for (const { f, $ } of pages) {
     if ($('[data-listing]').length) assert.ok($('[data-cv]').length <= 1, `${f}: 映像が ${$('[data-cv]').length} 本`);
     const h1 = $('.chero h1').first().text().replace(/（.*$/, '');
-    // 5.0：キャバクラは人物入りの映像（genre-lounge-cast）があればそちらを使う
-    const k = h1 === 'キャバクラ' && has('genre-lounge-cast') ? 'genre-lounge-cast' : want[h1];
+    const k = want[h1];
     if (k && has(k) && $('[data-listing]').length) assert.ok($(`.chero .cv--${k}`).length, `${f}: ${k} の背景がない`);
   }
 });
@@ -154,6 +153,16 @@ test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・�
   }
 });
 
+test('エリア・ジャンルのカードとラウンジ紹介には夜景や店内の素材を使う', () => {
+  for (const { f, $ } of pages) {
+    assert.equal($('.area--art img[src*="/cards/"], .mfig img[src*="lineup-"], .cv--premium-trio').length, 0, f);
+    if ($('.pband').length) assert.ok($('.pband .cv--community').length, f);
+    if ($('.lline').length) {
+      assert.ok($('.lline img[src*="night-live"], .lline img[src*="community-question"]').length, f);
+    }
+  }
+});
+
 test('5.2：ヒーロー・見出しの背景・帯の画像や動画は、ほかのページと重ならない', () => {
   const group = (f) => {
     let p = f.replace(/^dist/, '').replace(/index\.html$/, '');
@@ -170,4 +179,21 @@ test('5.2：ヒーロー・見出しの背景・帯の画像や動画は、ほ�
   }
   const dup = [...use].filter(([, s]) => s.size > 1).map(([k, s]) => `${k}: ${[...s].slice(0, 4).join(', ')}`);
   assert.deepEqual(dup, [], `同じ素材を複数のページで使っている：\n${dup.join('\n')}`);
+});
+
+test('案内とライブラリのパネルには用途に合わせた装飾画像を付ける', async () => {
+  const art = new Set();
+  for (const { f, $ } of pages) {
+    for (const el of $('.step, .lib__p, .safe__a, .gstep, .src__h').toArray()) {
+      const pic = $(el).find('img.panel-art, img.tile-art');
+      assert.equal(pic.length, 1, f);
+      assert.equal(pic.attr('alt'), '', f);
+      art.add(pic.attr('src'));
+    }
+    if ($('.steps').length) {
+      const imgs = $('.step .panel-art').toArray().map((el) => $(el).attr('src').split('/').pop().split('.')[0]);
+      assert.deepEqual(imgs, ['panel-pin', 'panel-search', 'panel-bookmark', 'panel-shield'], f);
+    }
+  }
+  for (const path of art) assert.ok(await exists(join(DIST, path)), path);
 });

@@ -156,9 +156,6 @@
 /* はじめての方へ・よくある質問 */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); }
 .step { position: relative; padding: 16px; border-radius: var(--r-panel); border: 1px solid var(--c-border); background: var(--c-panel); }
-.step__n { position: absolute; top: 12px; right: 14px; font: 700 28px/1 var(--f-serif); color: var(--gold-bg); }
-.step__ic { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--gold-line); color: var(--gold); }
-.step__t { margin: 10px 0 6px; font: 700 16px/1.4 var(--f-serif); }
 .step p { margin: 0; color: var(--c-text-2); font-size: 13px; line-height: 1.8; }
 .step a, .prose a, .faq__a a { color: var(--gold-l); }
 .prose ul { margin: 0 0 8px; padding-left: 1.2em; color: var(--c-text-2); font-size: 14px; line-height: 1.9; }
@@ -411,7 +408,7 @@
 .nf--art { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--r-panel); }
 .nf__bg { opacity: .5; -webkit-mask-image: linear-gradient(0deg, transparent 0, #000 70%); mask-image: linear-gradient(0deg, transparent 0, #000 70%); }
 [data-theme="light"] .nf__bg { opacity: .14; }
-/* キャバクラの紹介：ポートレート・説明・出迎えの画像。人物には必ず「AI生成のイメージモデル」の注記 */
+/* キャバクラの紹介：カウンター席・説明・出迎えの画像 */
 .lintro__grid { display: grid; gap: 16px; }
 .lintro__grid > * { min-width: 0; }
 .lintro__b { display: flex; flex-direction: column; justify-content: center; gap: 12px; }
@@ -420,15 +417,15 @@
 .mfig picture { display: block; width: 100%; height: 100%; }
 .mfig__img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .mfig--portrait { aspect-ratio: 1 / 1; }
-.mfig--portrait .mfig__img { object-position: 50% 18%; }
+.mfig--portrait .mfig__img { object-position: 82% 50%; }
 .mfig--wide { aspect-ratio: 4 / 3; }
 .mfig--wide .mfig__img { object-position: 78% 40%; }
 .mfig__note { position: absolute; left: 8px; right: 8px; bottom: 8px; width: fit-content; padding: 3px 8px; border-radius: 10px; font-size: 11px; line-height: 1.4; color: #f5f7fa; background: rgba(9,11,16,.72); }
 @media (min-width: 640px) and (max-width: 1023px) { .lintro__grid { grid-template-columns: 1fr 1fr; } .lintro__b { grid-column: 1 / -1; grid-row: 1; } }
 @media (min-width: 1024px) {
-  .lintro__grid { grid-template-columns: 240px minmax(0, 1fr) 300px; height: 340px; }
-  .mfig--portrait, .mfig--wide { aspect-ratio: auto; height: 100%; }
-  .mfig--portrait .mfig__img { object-position: 50% 20%; }
+  .lintro__grid { grid-template-columns: 21% minmax(0, 1fr) 26%; min-height: 340px; }
+  .mfig--portrait, .mfig--wide { aspect-ratio: auto; }
+  .lintro__grid picture { position: absolute; inset: 0; }
 }
 .chero__note { display: inline-block; margin: 0 0 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; line-height: 1.5; color: #f5f7fa; background: rgba(9,11,16,.6); }
 
@@ -444,26 +441,26 @@
 
 .pband { position: relative; isolation: isolate; overflow: hidden; margin: 48px 0; min-height: 360px; border-radius: var(--r-card, 14px); background: #07080c; display: flex; align-items: flex-end; }
 .pband .cv { position: absolute; inset: 0; z-index: -2; }
-.pband .cv img, .pband .cv video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.pband::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(5,6,9,.92) 0, rgba(5,6,9,.55) 38%, rgba(5,6,9,0) 70%); }
+.pband .cv img, .pband .cv video { width: 100%; height: 100%; object-fit: cover; object-position: 78% 50%; }
+.pband::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(5,6,9,.92) 0, rgba(5,6,9,.72) 48%, rgba(5,6,9,.48) 70%, transparent 96%); }
 .pband__badge { position: absolute; top: 14px; left: 16px; padding: 3px 12px; border: 1px solid rgba(214,182,110,.7); border-radius: 999px; font-family: var(--f-serif, serif); font-style: italic; font-size: 14px; letter-spacing: .06em; color: #e6c983; background: rgba(9,11,16,.55); }
 .pband__note { top: 14px; bottom: auto; }
-.pband__in { padding: 24px 20px; max-width: 640px; }
+.pband__in { padding: 104px 20px 24px; max-width: 640px; }
 .pband__en { margin: 0 0 6px; font-size: 12px; letter-spacing: .22em; color: #d6b66e; }
-.pband__t { margin: 0 0 10px; font-size: clamp(22px, 4.6vw, 34px); line-height: 1.35; color: #fff; }
+.pband__t { text-wrap: balance; margin: 0 0 10px; font-size: clamp(22px, 4.6vw, 34px); line-height: 1.35; color: #fff; }
 .pband__d { margin: 0 0 16px; font-size: 14px; line-height: 1.8; color: rgba(245,247,250,.82); }
 .pband__act { display: flex; flex-wrap: wrap; gap: 10px; }
-@media (min-width: 768px) { .pband { min-height: 440px; align-items: center; } .pband::after { background: linear-gradient(90deg, rgba(5,6,9,.94) 0, rgba(5,6,9,.7) 34%, rgba(5,6,9,0) 62%); } .pband .cv img, .pband .cv video { object-position: 70% 30%; } .pband__in { padding: 40px; max-width: 46%; } }
+@media (min-width: 768px) { .pband { min-height: 440px; align-items: center; } .pband::after { background: linear-gradient(90deg, rgba(5,6,9,.94) 0, rgba(5,6,9,.7) 34%, rgba(5,6,9,0) 62%); } .pband .cv img, .pband .cv video { object-position: 70% 30%; } .pband__in { padding: 40px; max-width: 52%; } }
 
 .lline__row { display: grid; grid-auto-flow: column; grid-auto-columns: 44%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
 .lline__row > .mfig { scroll-snap-align: start; aspect-ratio: 3 / 4; }
-.mfig--line .mfig__img { object-position: 50% 20%; }
+.mfig--line .mfig__img { object-position: 83% 50%; }
 .mfig--line .mfig__note { font-size: 9.5px; }
 @media (min-width: 640px) { .lline__row { grid-auto-columns: 30%; } }
 @media (min-width: 1024px) { .lline__row { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
 
 .mfig--side { aspect-ratio: 3 / 4; max-width: 320px; margin: 0 auto 20px; }
-.mfig--side .mfig__img { object-position: 50% 20%; }
+.mfig--side .mfig__img { object-position: 80% 50%; }
 @media (min-width: 1024px) { .rd__body .mfig--side { float: right; width: 240px; margin: 0 0 16px 24px; } }
 /* 5.1：見出し・TOP の注記は本文の流れの中に置く（スマホでパンくずや件数と重ならないように） */
 .ph__note, .hero__note { position: relative; right: auto; bottom: auto; top: auto; display: inline-block; margin: 10px 0 0; }

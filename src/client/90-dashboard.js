@@ -50,6 +50,10 @@ if (dash) {
       folders: () => `<ul class="dfold">${(v.folders.length ? v.folders : ['あとで読む']).map((f) => `<li><button class="dfold__b" type="button" data-folder-open="${esc(f)}">${icon('folder', 16)}<span>${esc(f)}</span><span class="chip__n">${v.saved.filter((x) => x.f === f).length}</span></button></li>`).join('')}</ul>`,
     };
     panelBox.innerHTML = shown.length ? shown.map((k, i) => `<section class="panel dpanel" aria-labelledby="dp-${k}"><div class="dpanel__hd"><h2 class="lib__t" id="dp-${k}">${esc(PANELS[k])}</h2><span class="dpanel__act"><button class="ibtn ibtn--sm dpanel__mv" type="button" data-panel-move="${k}" data-dir="-1" aria-label="「${esc(PANELS[k])}」を上へ"${i === 0 ? ' disabled' : ''}>${icon('up', 16)}</button><button class="ibtn ibtn--sm dpanel__mv" type="button" data-panel-move="${k}" data-dir="1" aria-label="「${esc(PANELS[k])}」を下へ"${i === shown.length - 1 ? ' disabled' : ''}>${icon('down', 16)}</button><button class="ibtn ibtn--sm" type="button" data-panel-hide="${k}" aria-label="「${esc(PANELS[k])}」を非表示">${icon('eye', 16)}</button></span></div>${body[k]()}</section>`).join('') : '';
+    for (const k of shown) {
+      const art = document.getElementById(`art-${k}`);
+      if (art) document.getElementById(`dp-${k}`).closest('.dpanel').prepend(art.content.cloneNode(true));
+    }
     panelBox.hidden = !shown.length;
     $$('[data-pct]', panelBox).forEach((b) => { b.firstElementChild.style.width = `${Math.max(2, Math.min(100, Number(b.dataset.pct) || 0))}%`; });
     if (panelOpts) panelOpts.innerHTML = cfg.order.map((k) => `<label class="chip"><input type="checkbox" value="${k}" data-panel-opt${cfg.hidden.includes(k) ? '' : ' checked'}><span>${esc(PANELS[k])}</span></label>`).join('');

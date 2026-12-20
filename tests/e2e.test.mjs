@@ -205,6 +205,7 @@ test('マイページ：パネルの非表示・並び替え・設定からの�
   assert.deepEqual(await titles(), ['続きから読む', '最近保存した記事', 'コレクション']);
   await page.click('[data-panel-move="recent"][data-dir="-1"]');
   assert.deepEqual(await titles(), ['最近保存した記事', '続きから読む', 'コレクション']);
+  assert.match(await page.locator('[data-panels] .dpanel').first().locator('.panel-art').getAttribute('src'), /panel-bookmark\./);
   await page.click('[data-panel-hide="continue"]');
   assert.deepEqual(await titles(), ['最近保存した記事', 'コレクション']);
   await page.reload();
@@ -212,6 +213,7 @@ test('マイページ：パネルの非表示・並び替え・設定からの�
   await page.goto(base + '/my-dashboard/#settings');
   await page.check('[data-panel-opt][value="continue"]', { force: true });
   assert.equal((await titles()).length, 3);
+  assert.match(await page.locator('.dpanel:has(#dp-continue) .panel-art').getAttribute('src'), /panel-clock\./);
   // 閲覧履歴は初期オフ：パネルにもその旨を表示する
   assert.ok((await page.textContent('[data-panels]')).includes('閲覧履歴はオフ'));
   await ctx.close();

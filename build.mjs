@@ -9,15 +9,16 @@
 //   GNG_FIXTURES=dir  ネットワークを使わず、手元の JSON で確認する
 //   GNG_MEDIA_DIR=dir 映像・写真素材を手元のフォルダから読む（テスト用）
 //   GNG_MEDIA=0       映像・写真素材を使わない（従来のイラスト・記事画像で表示）
-import { mkdir, writeFile, readFile, cp, rm, readdir } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, readFile, cp, rm, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { loadSite } from './lib/data.mjs';
 import { makeLinker, href } from './lib/content.mjs';
+import { panelArt } from './lib/panel-art.mjs';
 import { PATHS } from './lib/icons.mjs';
 import { CANONICAL, INDEXABLE } from './lib/components.mjs';
-import { setArt, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
+import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
 
 const OUT = 'dist';
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -72,7 +73,7 @@ async function walkFiles(root, dir = root, out = new Map()) {
 const sha256 = (b) => createHash('sha256').update(b).digest('hex');
 // 5.1：大きな素材は 1 つの tar.gz（src/media/remote.json に URL と SHA-256）で配布し、ビルドの最初に取り込む。
 // 中身は src/media と同じ並びで、manifest.json も含む。Vercel では取り込めなければビルドを止める（古い素材のまま公開しないため）
-async function fetchPacks() {
+async function fetchPacks(dir) {
   let packs;
   try { packs = JSON.parse(await readFile('src/media/remote.json', 'utf8')).packs || []; } catch { return; }
   for (const p of packs) {
@@ -81,9 +82,9 @@ async function fetchPacks() {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const b = Buffer.from(await res.arrayBuffer());
       if (sha256(b) !== p.sha256) throw new Error('SHA-256 が一致しない');
-      const tmp = join(OUT, '..', `.media-pack-${p.sha256.slice(0, 10)}.tar.gz`);
+      const tmp = join(dir, `.media-pack-${p.sha256.slice(0, 10)}.tar.gz`);
       await writeFile(tmp, b);
-      execFileSync('tar', ['-xzf', tmp, '-C', 'src/media']);
+      execFileSync('tar', ['-xzf', tmp, '-C', dir]);
       await rm(tmp);
       console.log(`media: pack ${p.name || p.url} を取り込んだ（${b.length} bytes）`);
     } catch (e) {
@@ -95,15 +96,37 @@ async function fetchPacks() {
 async function loadMedia() {
   if (process.env.GNG_MEDIA === '0') return new Map();
   if (process.env.GNG_MEDIA_DIR) return walkFiles(process.env.GNG_MEDIA_DIR.replace(/\/$/, ''));
-  await fetchPacks();
-  const files = await walkFiles('src/media');
+  // 追加パックで同名の夜景や店内素材、台帳を上書きしない。
+  const localKeys = new Set();
+  const local = await verifiedMedia('src/media', localKeys);
+  const dir = await mkdtemp('.media-pack-');
+  try {
+    await fetchPacks(dir);
+    const extra = await verifiedMedia(dir, localKeys);
+    return new Map([...extra, ...local]);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
+async function verifiedMedia(dir, localKeys = new Set()) {
+  const files = await walkFiles(dir);
   let manifest;
-  try { manifest = JSON.parse(await readFile('src/media/manifest.json', 'utf8')); } catch { return files; }
+  try { manifest = JSON.parse(await readFile(join(dir, 'manifest.json'), 'utf8')); }
+  catch (e) {
+    if (e.code === 'ENOENT' && !files.size) return new Map();
+    throw e;
+  }
   const ok = new Map();
-  for (const a of manifest.assets || []) for (const f of a.files || []) {
-    const b = files.get(f.path);
-    if (b && sha256(b) === f.sha256) ok.set(f.path, b);
-    else console.warn(`media: skip ${f.path}`);
+  // 端末や画面幅で絵柄が変わらないよう、動画と各サイズの画像を一組として扱う。
+  for (const a of manifest.assets || []) {
+    if (dir === 'src/media') localKeys.add(a.key);
+    else if (localKeys.has(a.key)) continue;
+    for (const f of a.files || []) {
+      const b = files.get(f.path);
+      if (b && sha256(b) === f.sha256) ok.set(f.path, b);
+      else console.warn(`media: skip ${f.path}`);
+    }
   }
   return ok;
 }
@@ -126,8 +149,9 @@ async function buildAssets() {
   // ファイル名に内容のハッシュを付ける（長期キャッシュしても差し替えが反映されるように）
   names.art = {};
   await mkdir(join(OUT, 'assets/img'), { recursive: true });
-  for (const f of await readdir('src/img')) {
-    const buf = await readFile(join('src/img', f));
+  const illustrations = new Map(panelArt());
+  for (const f of await readdir('src/img')) illustrations.set(f, await readFile(join('src/img', f)));
+  for (const [f, buf] of illustrations) {
     const [base, ext] = [f.replace(/\.[^.]+$/, ''), f.split('.').pop()];
     const out = `/assets/img/${base}.${hash(buf)}.${ext}`;
     await writeFile(join(OUT, out), buf);
@@ -155,6 +179,8 @@ async function build() {
   await rm(OUT, { recursive: true, force: true });
   const assets = await buildAssets();
   setArt(assets.art, assets.media);
+  // 検索索引・保存・ランキングにも一覧と同じ画像を渡す。
+  for (const p of site.posts) if (!p.thumb) p.thumb = articleCover(p);
 
   const urls = []; // サイトマップ用
   const put = async (path, html, lastmod) => { await write(path, html); urls.push({ path, lastmod }); };

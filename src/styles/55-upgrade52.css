@@ -35,7 +35,6 @@
 .gband--plain .gband__in { padding: 0; }
 .gband__steps { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .gstep { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 14px; border-radius: 14px; color: #F3F4F6; text-decoration: none; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); transition: border-color .3s, background .3s, transform .3s var(--ease); }
-.gstep__ic { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; color: var(--gold); background: rgba(212,181,120,.12); border: 1px solid rgba(212,181,120,.3); }
 .gstep__b { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
 .gstep__t { font-weight: 700; font-size: 14.5px; }
 .gstep__d { font-size: 12px; color: #AEB6C2; }
@@ -62,11 +61,4 @@
   .area, .ac, .gstep, .area img, .ac img { transition: none; }
   .area:hover, .ac:hover, .gstep:hover { transform: none; }
   .area:hover img, .ac:hover img { transform: none; }
-}
-/* 5.2：カード専用の 4:3 画像。横長の枠で顔が切れないよう上寄せ */
-.area img[src*="/cards/"], .area--genre .area__img[src*="/cards/"] { object-position: 50% 28%; }
-/* 5.2：PC の横長の見出しで顔が切れないよう、ガイド・ポリシーの画像は上寄せ */
-@media (min-width: 768px) {
-  .ph__art[src*="/page-guide-"] { object-position: 80% 4%; }
-  .ph__art[src*="/page-policy-"] { object-position: 80% 12%; }
 }

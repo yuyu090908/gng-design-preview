@@ -3807,6 +3807,31 @@
      "sha256": "3be121d1ff3c4cb4ee24f56f4c95976f7b2f0ac3f066eaddf8e4fe082ae72a4b"
     }
    ]
+  },
+  {
+   "id": "GNG-PANEL-001",
+   "key": "heroes/page-guide",
+   "type": "image",
+   "page": "/guide/",
+   "component": "PageHead",
+   "rights": "AI生成（OpenAI）",
+   "files": [
+    {
+     "path": "heroes/page-guide-poster-640.webp",
+     "bytes": 12552,
+     "sha256": "2fbbb786bdcd47a3d5ccc8526e44b0cabeef4379a846e0f0bb1a2f2b1eabc291"
+    },
+    {
+     "path": "heroes/page-guide-poster-960.webp",
+     "bytes": 25686,
+     "sha256": "094d5372de41db55b3c29f149d75b58ca3c16f71856e0874637650776786d769"
+    },
+    {
+     "path": "heroes/page-guide-poster-1280.webp",
+     "bytes": 43424,
+     "sha256": "54428df528165167a72193ea52070ac4fc05c76d378d0d6441b53449fe5e7bd4"
+    }
+   ]
   }
  ]
 }

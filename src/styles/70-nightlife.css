@@ -1,0 +1,40 @@
+/* シリーズは画像に焼き込まず、カード幅に合わせて名前を組む。 */
+.series-art {
+  display: grid; align-items: center; position: relative; isolation: isolate;
+  width: 100%; height: 100%; overflow: hidden; container-type: inline-size;
+  background: #1e1019; color: #fff4db;
+}
+.series-art img, .series-art::before { position: absolute; inset: 0; z-index: -2; }
+.series-art::before { content: ""; z-index: -1; background: linear-gradient(90deg, #120713eb, #1d0b1a96 44%, transparent 90%); }
+.series-art > span { margin-left: 8%; font: italic 600 clamp(14px, 14cqw, 76px)/1.2 Georgia, serif; text-shadow: 0 2px 6px #10050a; }
+.series-art > span::before { content: ""; display: block; width: 1.1em; height: 2px; margin-bottom: .22em; background: #deba80; }
+.rd__img--series { aspect-ratio: 16/9; overflow: hidden; border-radius: var(--r-panel); }
+.rd__img--series img { height: 100%; }
+:is(.rd__img,.ac__media,.rki__img) > img[data-cover]:not([data-cover-state]) { object-fit: contain; object-position: center; transform: none; }
+.ac__media:has(> img[data-cover-state])::after, .rd__img:has(> img[data-cover-state])::after {
+  content: "イメージ"; position: absolute; bottom: 5px; right: 5px; font-size: 11px;
+  background: #110f16d9; color: white; border-radius: 4px; padding: 1px 5px;
+}
+.rd__img { position: relative; }
+.rank-page .rki { grid-template-columns: 28px clamp(160px, 19vw, 230px) minmax(0, 1fr); gap: 16px; }
+.rank-page .rkl--plain .rki { grid-template-columns: clamp(160px, 19vw, 230px) minmax(0, 1fr); }
+.rank-page .rki__img { aspect-ratio: 52/30; }
+.rank-page .rki__t { display: block; font-size: 15px; line-height: 1.65; }
+@media (max-width: 560px) {
+  .rank-page .rki { grid-template-columns: 26px minmax(0, 1fr); gap: 10px; padding-block: 16px; }
+  .rank-page .rki .rk { grid-row: span 2; align-self: start; }
+  .rank-page .rkl--plain .rki { grid-template-columns: minmax(0, 1fr); }
+  .ac--list .ac__title { -webkit-line-clamp: 3; }
+  .chero:has(.cv[class*="cv--country-"]) { min-height: 275px; }
+}
+.chero .cv[class*="cv--country-"] { --cv-pos: 50% 56%; }
+.area--art img[src*="/nightlife/"] { object-position: 50% 65%; }
+.series-art:has(img[src*="/heroes/"]) img { object-position: 75% center; }
+.rd__img--series::after { content: "イメージ"; position: absolute; right: 10px; bottom: 8px; background: #140e17cd; color: white; border-radius: 4px; font-size: 12px; padding: 2px 6px; }
+@media (max-width: 767px) {
+  .chero:has(.cv[class*="cv--country-"]) { padding-top: 130px; }
+  .chero .cv[class*="cv--country-"] { height: 215px; --cv-pos: 50% 85%; }
+  .chero:has(.cv[class*="cv--country-"])::before {
+    background: linear-gradient(180deg, transparent 55px, rgba(8,11,16,.78) 146px, #080b10 215px);
+  }
+}

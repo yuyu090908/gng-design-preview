@@ -15,10 +15,11 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { loadSite } from './lib/data.mjs';
 import { makeLinker, href } from './lib/content.mjs';
+import { prepareSeries } from './lib/series.mjs';
 import { panelArt } from './lib/panel-art.mjs';
 import { PATHS } from './lib/icons.mjs';
 import { CANONICAL, INDEXABLE } from './lib/components.mjs';
-import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
+import { setArt, articleCover, articleFallback, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
 
 const OUT = 'dist';
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -179,8 +180,12 @@ async function build() {
   await rm(OUT, { recursive: true, force: true });
   const assets = await buildAssets();
   setArt(assets.art, assets.media);
+  prepareSeries(site.posts, assets.media);
   // 検索索引・保存・ランキングにも一覧と同じ画像を渡す。
-  for (const p of site.posts) if (!p.thumb) p.thumb = articleCover(p);
+  for (const p of site.posts) {
+    p.fallback = articleFallback(p);
+    if (!p.thumb) p.thumb = articleCover(p);
+  }
 
   const urls = []; // サイトマップ用
   const put = async (path, html, lastmod) => { await write(path, html); urls.push({ path, lastmod }); };
@@ -206,7 +211,7 @@ async function build() {
 
   // 検索・並び替え用の軽い索引（本文は含めない）
   await write('/search-index.json', JSON.stringify(site.posts.map((p) => ({
-    u: href(p.path), t: p.title, e: p.excerpt, c: p.cat?.name || '', k: p.catIds, i: p.thumb, d: p.date, m: p.modified, r: p.readMin,
+    u: href(p.path), t: p.title, e: p.excerpt, c: p.cat?.name || '', k: p.catIds, i: p.thumb, f: p.fallback, series: p.series, d: p.date, m: p.modified, r: p.readMin,
   }))));
 
   // サイトマップと robots.txt

@@ -59,8 +59,11 @@ function cardHTML(p, { level = 3 } = {}) {
   const u = safePath(p.u);
   if (!u) return '';
   const im = safeImg(p.i);
+  const scene = safeImg(p.series?.src);
+  const series = scene && p.series?.label
+    ? `<span class="series-art" aria-hidden="true"><img src="${esc(scene)}" alt="" width="576" height="432" loading="lazy"><span>${esc(p.series.label)}</span></span>` : '';
   const tags = p.c ? `<p class="ac__tags"><span class="tag tag--main">${esc(p.c)}</span></p>` : '';
-  return `<article class="ac ac--grid"><div class="ac__media">${im ? `<img src="${esc(im)}" alt="" width="520" height="293" loading="lazy" decoding="async">` : `<span class="noimg" aria-hidden="true">${icon('globe', 28)}</span>`}</div><div class="ac__body">${tags}<h${level} class="ac__title"><a class="ac__a" href="${esc(u)}">${esc(p.t)}</a></h${level}><p class="ac__meta"><span>${icon('calendar', 13)}<span class="sr">公開日 </span><time>${ymd(p.d)}</time></span>${p.r ? `<span>${icon('clock', 13)}約${Number(p.r) || 1}分</span>` : ''}</p></div><button class="save" type="button" aria-pressed="false" aria-label="保存「${esc(p.t)}」" data-save data-u="${esc(u)}" data-t="${esc(p.t)}" data-i="${esc(im)}" data-c="${esc(p.c || '')}" data-d="${esc(p.d || '')}">${icon('bookmark', 18)}</button></article>`;
+  return `<article class="ac ac--grid"><div class="ac__media">${series || (im ? `<img data-cover="${esc(safeImg(p.f))}" src="${esc(im)}" alt="" width="520" height="293" loading="lazy" decoding="async">` : `<span class="noimg" aria-hidden="true">${icon('globe', 28)}</span>`)}</div><div class="ac__body">${tags}<h${level} class="ac__title"><a class="ac__a" href="${esc(u)}">${esc(p.t)}</a></h${level}><p class="ac__meta"><span>${icon('calendar', 13)}<span class="sr">公開日 </span><time>${ymd(p.d)}</time></span>${p.r ? `<span>${icon('clock', 13)}約${Number(p.r) || 1}分</span>` : ''}</p></div><button class="save" type="button" aria-pressed="false" aria-label="保存「${esc(p.t)}」" data-save data-u="${esc(u)}" data-t="${esc(p.t)}" data-i="${esc(scene || im)}" data-c="${esc(p.c || '')}" data-d="${esc(p.d || '')}">${icon('bookmark', 18)}</button></article>`;
 }
 const skeleton = (n) => `<div class="agrid" aria-hidden="true">${'<div class="sk"><div class="sk__m"></div><div class="sk__l"></div><div class="sk__l sk__l--s"></div></div>'.repeat(n)}</div>`;
 const emptyState = (ic, title, text = '', action = '') => `<div class="state"><span class="state__ic">${icon(ic, 28)}</span><p class="state__t">${esc(title)}</p>${text ? `<p class="state__d">${esc(text)}</p>` : ''}${action}</div>`;

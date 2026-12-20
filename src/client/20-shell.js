@@ -158,3 +158,26 @@ if (totop) {
 }
 
 applySettings();
+
+// 低速回線・遅延読み込みでは待つ。取得が失敗したカードだけローカル素材に切り替える。
+const coverSelector = 'img[data-cover], .pn__a img, .smini img, .mrow__m img, .series-art img, .area > img';
+function recoverCover(image) {
+  if (!(image instanceof HTMLImageElement) || !image.matches(coverSelector)) return;
+  const neutral = $('#content')?.dataset.coverFallback;
+  const topic = safeImg(image.dataset.cover);
+  const next = !image.dataset.coverState && topic.startsWith('/assets/media/') ? topic : neutral;
+  image.removeAttribute('srcset');
+  image.removeAttribute('sizes');
+  image.alt = '';
+  if (!next || image.dataset.coverState === 'last' || image.getAttribute('src') === next) {
+    image.dataset.coverState = 'last';
+    image.style.visibility = 'hidden';
+    return;
+  }
+  image.dataset.coverState = next === neutral ? 'last' : 'topic';
+  image.src = next;
+}
+document.addEventListener('error', (event) => recoverCover(event.target), true);
+$$(coverSelector).forEach((image) => {
+  if (image.complete && !image.naturalWidth && image.getAttribute('src')) recoverCover(image);
+});

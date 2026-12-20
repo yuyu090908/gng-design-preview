@@ -4000,6 +4000,349 @@
      "sha256": "a95634871d3205a8d04b9b05aa84d5bdf132645dba7e32ef2fe3d4f14362c17a"
     }
    ]
+  },
+  {
+   "id": "GNG-SCENE-JAPAN",
+   "key": "nightlife/country-japan",
+   "type": "image",
+   "page": "japan",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-japan-poster-576.webp",
+     "bytes": 43204,
+     "sha256": "ec1beba1d13c0d728cfd9acc5485590042c29d197a1580fed2d0aa8d0b1e031b"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-THAILAND",
+   "key": "nightlife/country-thailand",
+   "type": "video",
+   "page": "thailand",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-thailand-poster-576.webp",
+     "bytes": 47132,
+     "sha256": "388ed3b69001d0a5f3ba4952453c33698d700ba07dd8f216b5aef5777c775e12"
+    },
+    {
+     "path": "nightlife/country-thailand-desktop.mp4",
+     "bytes": 100809,
+     "sha256": "36279ca52c4613b9d13836d8f4352965c56c866a8bc98290ee7f898211f60190"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-KOREA",
+   "key": "nightlife/country-korea",
+   "type": "video",
+   "page": "korea",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-korea-poster-576.webp",
+     "bytes": 27788,
+     "sha256": "102693eb9488f0368ce52d0ad70a149a051d8007ce977819556c2a364c9ef5b0"
+    },
+    {
+     "path": "nightlife/country-korea-desktop.mp4",
+     "bytes": 96029,
+     "sha256": "4a84425cc00b7a72ccd7c1b085fe209902a294b0abf4382a1cbf8d091a603a93"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-TAIWAN",
+   "key": "nightlife/country-taiwan",
+   "type": "video",
+   "page": "taiwan",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-taiwan-poster-576.webp",
+     "bytes": 67848,
+     "sha256": "ed352e05a818042ac163d81379030db017ae1a6b9a809d55388674be723a4566"
+    },
+    {
+     "path": "nightlife/country-taiwan-desktop.mp4",
+     "bytes": 120210,
+     "sha256": "33fcdd70893c0959035257cad24e88e6c8707c1a66aea8fa01c8d5b7c921ed7a"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-VIETNAM",
+   "key": "nightlife/country-vietnam",
+   "type": "video",
+   "page": "vietnam",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-vietnam-poster-576.webp",
+     "bytes": 65872,
+     "sha256": "d58c07cd58d1bfa2d11ea5ac016f4b1ffaca638d35748dd1734a5c7c5fe3445a"
+    },
+    {
+     "path": "nightlife/country-vietnam-desktop.mp4",
+     "bytes": 120801,
+     "sha256": "c44442f253d5615013bd4d12c6a9ea0be7c27281478d5ee4cda9dbcffc1711f4"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-PHILIPPINES",
+   "key": "nightlife/country-philippines",
+   "type": "video",
+   "page": "philippines",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-philippines-poster-576.webp",
+     "bytes": 28136,
+     "sha256": "ce56398ca0b1cc31822d23e968bd2194968e5019d73311b538a9f4f524362d39"
+    },
+    {
+     "path": "nightlife/country-philippines-desktop.mp4",
+     "bytes": 89947,
+     "sha256": "5d41c6ca32b61b92fdadd434a401a7f964f8a82bbc4150c164310599c00be815"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-CAMBODIA",
+   "key": "nightlife/country-cambodia",
+   "type": "video",
+   "page": "cambodia",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-cambodia-poster-576.webp",
+     "bytes": 58366,
+     "sha256": "e0de2fd8569edf523b0f3713b4a33f9a1846e7d91096913c5f7987d34495c992"
+    },
+    {
+     "path": "nightlife/country-cambodia-desktop.mp4",
+     "bytes": 110165,
+     "sha256": "aadb3ae591e1828d4db548656ca35a3e93bab6fbfae495f7bf9c1bfe21b6e98a"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-INDONESIA",
+   "key": "nightlife/country-indonesia",
+   "type": "video",
+   "page": "indonesia",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-indonesia-poster-576.webp",
+     "bytes": 43144,
+     "sha256": "ae17c586e9feec590dc2c4459a38da7deaa98cb1f6eb7bf187f354ba8cb42cbf"
+    },
+    {
+     "path": "nightlife/country-indonesia-desktop.mp4",
+     "bytes": 98358,
+     "sha256": "e2557de572aa6c516083ee56783744beb32731f55c966179dc558e6113a00e19"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-LAOS",
+   "key": "nightlife/country-laos",
+   "type": "image",
+   "page": "laos",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-laos-poster-576.webp",
+     "bytes": 58418,
+     "sha256": "9864a397cbfae2f6a8483ff392099c0276fb02a6e8a9ad6f516e611b74b02a36"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-GERMANY",
+   "key": "nightlife/country-germany",
+   "type": "image",
+   "page": "germany",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-germany-poster-576.webp",
+     "bytes": 63002,
+     "sha256": "03c77a12073f6498ccb4a69d07ff549ea735900a8ae825bd2067fbcdff96c048"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-MONGOLIA",
+   "key": "nightlife/country-mongolia",
+   "type": "image",
+   "page": "mongolia",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-mongolia-poster-576.webp",
+     "bytes": 38250,
+     "sha256": "13effedf7ead21778086a409a71ba91cc84769cca429680c4aaf1f0dd3bf8f8f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-UZBEKISTAN",
+   "key": "nightlife/country-uzbekistan",
+   "type": "image",
+   "page": "uzbekistan",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-uzbekistan-poster-576.webp",
+     "bytes": 59236,
+     "sha256": "9aade6aae90074d0840df5c615c01fea41887f026c70b8a827971d3e96dc8731"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-SINGAPORE",
+   "key": "nightlife/country-singapore",
+   "type": "image",
+   "page": "singapore",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-singapore-poster-576.webp",
+     "bytes": 47380,
+     "sha256": "9adb89f21c15e64faa7fa2c0e6289aa1c204d3716969f926fb7211af60dcac7e"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-MALAYSIA",
+   "key": "nightlife/country-malaysia",
+   "type": "image",
+   "page": "malaysia",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-malaysia-poster-576.webp",
+     "bytes": 45488,
+     "sha256": "68883172cd239acfee372fab6883ad0f38b405df965a2d0af619f8d32c8d96d2"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-MYANMAR",
+   "key": "nightlife/country-myanmar",
+   "type": "image",
+   "page": "myanmar",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/country-myanmar-poster-576.webp",
+     "bytes": 54200,
+     "sha256": "2b6db2cf542cbbbd740fd20ea764698c503a083922724829f693836b15a93cbe"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-OIL",
+   "key": "nightlife/oil",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/oil-poster-576.webp",
+     "bytes": 29654,
+     "sha256": "0ae14998a025e240affff35e4ed12872d6834e0a90b06411283ad450f4950bd9"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-COMPRESS",
+   "key": "nightlife/compress",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/compress-poster-576.webp",
+     "bytes": 44934,
+     "sha256": "f3d93f2a866e039b9619df12e1ca416da7afea1d368b5bc2e07998c75575912f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-BILL",
+   "key": "nightlife/bill",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/bill-poster-576.webp",
+     "bytes": 41544,
+     "sha256": "0188f7442f82fe1d23fa7901160e965043406eecb027b4e778a74519f33f706b"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-ORCHID",
+   "key": "nightlife/orchid",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/orchid-poster-576.webp",
+     "bytes": 37348,
+     "sha256": "f89a84bc031f4e82a5abab0d8631c9bfbda4b4bfa90beaefc496e57d618daf33"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-STONE",
+   "key": "nightlife/stone",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/stone-poster-576.webp",
+     "bytes": 30564,
+     "sha256": "ec44b3cc7ce6e368116f77c0005e24198e2a9dcb776da9209726b3823ac529d9"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-LIME",
+   "key": "nightlife/lime",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/lime-poster-576.webp",
+     "bytes": 38636,
+     "sha256": "f5827a836f8cc50d6ba83b45821f842e8dc72c9f53e31f6644809180e28296b2"
+    }
+   ]
+  },
+  {
+   "id": "GNG-SCENE-ROSE",
+   "key": "nightlife/rose",
+   "type": "image",
+   "page": "記事カード",
+   "rights": "AI生成（OpenAI）・特定の店舗や人物を表さないイメージ",
+   "files": [
+    {
+     "path": "nightlife/rose-poster-576.webp",
+     "bytes": 30220,
+     "sha256": "1b78d6e24ff4af2215d3a823f9e2799608d52b1e226803afeff8d1cccbf1d36c"
+    }
+   ]
   }
  ]
 }

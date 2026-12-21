@@ -6,7 +6,9 @@
     "build": "node build.mjs",
     "test": "node --test tests/build.test.mjs",
     "test:e2e": "node --test --test-concurrency=1 tests/e2e.test.mjs",
-    "check": "node --check build.mjs && for f in lib/*.mjs; do node --check $f; done"
+    "check": "node --check build.mjs && for f in lib/*.mjs api/*.js src/admin/*.js; do node --check $f; done",
+    "test:admin": "node --test --test-concurrency=1 tests/admin.test.mjs",
+    "admin:dev": "WP_MOCK=1 node scripts/admin-dev.mjs"
   },
   "engines": {
     "node": ">=18.17"

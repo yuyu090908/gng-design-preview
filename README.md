@@ -31,6 +31,45 @@
 
 保存記事・履歴・設定はブラウザの localStorage にだけ保存し、外部には送信しません。
 
+## 管理ページ `/admin/`（記事の投稿・更新）
+
+WordPress の管理画面を開かなくても、記事・固定ページ・画像をこのサイトの `/admin/` で作成・編集・公開できます。記事の正本は今までどおり本番の WordPress で、管理ページは WordPress の REST API を通して読み書きします。
+
+| できること | 内容 |
+| --- | --- |
+| 一覧 | 状態（公開中・下書き・予約・レビュー待ち・非公開・ゴミ箱）ごとの件数、タイトル・本文の検索、カテゴリの絞り込み |
+| 記事の作成・編集 | 見出し・太字・リスト・引用・リンク・画像のボタン、HTML 直接編集、プレビュー、カテゴリ・タグ・抜粋・URL・公開日時（予約投稿） |
+| 画像 | アイキャッチの選択・差し替え、本文の画像をクリックして差し替え・説明文・削除、ドラッグでアップロード（大きな写真はブラウザで自動的に縮小） |
+| 公開・下書き | 公開する／下書き保存／公開をやめて下書きへ戻す／ゴミ箱。投稿者の権限の人は「レビュー待ちで送る」になる |
+| サイトへの反映 | 公開中の記事を保存すると、Vercel の Deploy Hook で公開サイトの再ビルドが自動で始まる（3〜5 分）。ヘッダーの「サイトに反映」でも手動で始められる |
+| 安全のため | 書きかけはブラウザに一時保存、保存せずに離れるときは確認、検索エンジンには載せない |
+
+ログインは WordPress のユーザー名と **アプリケーションパスワード**（WordPress の「ユーザー」→「プロフィール」で発行）です。権限は WordPress のまま使います。認証情報は暗号化した HttpOnly の Cookie にだけ入れ、サーバーには保存しません。
+
+### 使い始めるための設定（最初の 1 回）
+
+1. Vercel の Settings → Git → **Deploy Hooks** で、`main` ブランチのフックを作り、URL をコピーする
+2. Vercel の Settings → **Environment Variables** に次を入れて、再デプロイする
+
+| 変数 | 内容 |
+| --- | --- |
+| `ADMIN_SESSION_SECRET` | ログインの Cookie を暗号化する鍵。32 文字以上のランダムな文字列（例：`openssl rand -base64 32`） |
+| `VERCEL_DEPLOY_HOOK_URL` | 1 でコピーした Deploy Hook の URL（無いと自動反映と「サイトに反映」ボタンが出ない） |
+| `WP_ORIGIN` | 省略可。既定は `https://globalnightguide.com` |
+
+3. WordPress で使う人ごとにアプリケーションパスワードを発行し、`/admin/` でログインする
+
+アプリケーションパスワードでログインできないときは、セキュリティ系のプラグイン（SiteGuard など）やサーバーの WAF が REST API の認証を止めていないか確かめてください。
+
+### 手元での確認
+
+```
+npm run build
+npm run admin:dev     # テスト用の WordPress で http://localhost:4321/admin/ を開く（editor / abcd efgh ijkl mnop qrst uvwx）
+npm run test:admin    # API と画面のテスト（本番には接続しない）
+```
+
+
 ## ファイル構成
 
 ```
@@ -44,7 +83,9 @@ scripts/gen-art.mjs  夜景イラストを描くスクリプト
 lib/icons.mjs        Lucide のアイコン
 src/styles/          デザイントークン（00-tokens.css）と各スタイル
 src/client/          ブラウザ側の動き（テーマ、ドロワー、カルーセル、保存、履歴、検索、ダッシュボード）
-tests/               回帰テスト（ビルド検査・Playwright の画面テスト）
+tests/               回帰テスト（ビルド検査・Playwright の画面テスト・管理ページ）
+src/admin/           管理ページの画面（/admin/）
+api/admin.js         管理ページの API（Vercel の関数。中身は lib/admin-api.mjs）
 ```
 
 ## コマンド

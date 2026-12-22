@@ -197,3 +197,25 @@ test('案内とライブラリのパネルには用途に合わせた装飾画�
   }
   for (const path of art) assert.ok(await exists(join(DIST, path)), path);
 });
+
+// 6.0：軌道から路地へ
+test('6.0：衛星マップのピンは記事のある国を指し、NASA の出典を示す', async () => {
+  const area = pages.find((p) => p.f === join(DIST, 'area/index.html'));
+  if (!area.$('.omap').length) return;
+  const links = area.$('.omap__p').toArray().map((a) => area.$(a).attr('href'));
+  assert.equal(links.length, area.$('.areas .area').length, 'カードとピンの国の数が違う');
+  for (const h of links) assert.ok(await exists(join(DIST, decodeURI(h), 'index.html')), h);
+  for (const { f, $ } of pages) for (const el of $('.omap, .sat').toArray()) assert.ok($(el).find('.credit a[href*="science.nasa.gov"]').length, `${f}: 出典がない`);
+});
+test('6.0：国別ページにはその国の衛星画像と時差があり、2 ページ目以降には出さない', () => {
+  for (const { f, $ } of pages) {
+    if (!$('.sat').length) continue;
+    assert.ok(!/page\/\d+\//.test(f), f);
+    const pin = $('.sat__pin').attr('class').match(/sat__pin--(\w+)/)[1];
+    assert.ok($('.sat__img').attr('src').includes(`/sat-${pin}-`), f);
+    assert.match($('.sat [data-tz-diff]').text(), /^日本(と同じ時刻|より.+(早|遅)い)$/, f);
+  }
+});
+test('6.0：1 回だけ再生する映像は TOP のヒーローだけ', () => {
+  for (const { f, $ } of pages) assert.equal($('[data-once]').length, f === join(DIST, 'index.html') && $('.hero [data-cv]').length ? 1 : 0, f);
+});

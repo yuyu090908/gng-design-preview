@@ -1,0 +1,120 @@
+/* ===== 6.0「軌道から路地へ」：全面のヒーロー、衛星マップ、宇宙から見た夜 ===== */
+
+/* ヒーロー：映像を端から端まで見せ、文字の側だけを暗くする（パネルは置かない） */
+.hero__t, .chero__t { text-shadow: 0 1px 24px rgba(6, 8, 22, .7); }
+.hero, .chero { background: #060816; }
+@media (min-width: 768px) {
+  .hero .cv, .chero .cv, .hero__bg, .chero__bg { left: 0; width: 100%; -webkit-mask-image: none; mask-image: none; }
+  .hero::before, .chero::before {
+    background:
+      linear-gradient(90deg, rgba(6, 8, 22, .86) 0%, rgba(6, 8, 22, .6) 34%, rgba(6, 8, 22, .08) 68%, rgba(6, 8, 22, 0) 100%),
+      linear-gradient(0deg, rgba(6, 8, 22, .72) 0%, rgba(6, 8, 22, 0) 46%);
+  }
+  .hero--top { min-height: 420px; align-items: flex-end; }
+  .hero--top .hero__in { padding-bottom: 32px; }
+  .hero--top .hero__t { font-size: 44px; line-height: 1.3; }
+}
+@media (min-width: 1024px) {
+  .hero--top { min-height: 480px; }
+  .hero--top .hero__in { padding: 40px 44px; }
+}
+@media (min-width: 1440px) {
+  .hero--top { min-height: 520px; }
+  .hero--top .hero__t { font-size: 54px; letter-spacing: .02em; }
+}
+@media (max-width: 767px) {
+  .hero--top { min-height: 290px; align-items: flex-end; }
+  .hero--top .hero__t { font-size: clamp(27px, 7.8vw, 34px); }
+  .hero::before, .chero::before { background: linear-gradient(0deg, rgba(6, 8, 22, .92) 0%, rgba(6, 8, 22, .62) 45%, rgba(6, 8, 22, .12) 100%); }
+}
+.cv--home { --cv-pos: 62% 50%; }
+/* スマホでは送りボタンが見出しに重なるので、写真の上側へ寄せる */
+@media (max-width: 767px) { .carousel--area .carousel__btn, .carousel--genre .carousel__btn { top: 30%; } }
+
+/* 現地時刻 */
+.ltime { display: inline-flex; align-items: baseline; gap: 7px; color: #B9E6DB; }
+.ltime b { color: var(--merc); font-variant-numeric: tabular-nums; }
+[data-theme="light"] .ltime b { color: #7FD6C2; }
+
+.credit { margin: 8px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--c-text-3); }
+.credit a { color: inherit; text-underline-offset: 2px; }
+.credit a:hover { color: var(--c-text); }
+
+/* 衛星マップ */
+.omap { margin: 0 0 20px; }
+.omap__scroll { position: relative; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin: 0 calc(-1 * var(--pad)); background: #060816; }
+.omap__scroll::-webkit-scrollbar { display: none; }
+.omap__scroll:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.omap__in { position: relative; width: 900px; aspect-ratio: 2400 / 1120; }
+.omap__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.omap__pins { list-style: none; margin: 0; padding: 0; }
+.omap__p { position: absolute; width: 0; height: 0; color: #fff; text-decoration: none; }
+.omap__p::before { content: ""; position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--merc); background: rgba(6, 8, 22, .55); }
+[data-theme="light"] .omap__p::before { border-color: #7FD6C2; }
+.omap__l { position: absolute; left: 9px; top: -14px; display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 5px; white-space: nowrap; font-size: 13px; font-weight: 700; text-shadow: 0 0 4px #060816, 0 0 10px #060816, 0 1px 2px #060816; }
+.omap__l small { font: 600 11.5px var(--f-en); color: #FFD596; }
+.omap__t { display: none; font: 600 12px var(--f-en); color: #7FD6C2; font-variant-numeric: tabular-nums; }
+.omap__p:hover, .omap__p:focus-visible { z-index: 3; outline: none; }
+.omap__p:hover .omap__l, .omap__p:focus-visible .omap__l { background: #0D1024; border-radius: 6px; box-shadow: 0 0 0 1px #F0B760; }
+.omap__p:focus-visible .omap__l { box-shadow: 0 0 0 2px #F0B760; }
+.omap__p:hover::before, .omap__p:focus-visible::before { background: #F0B760; border-color: #F0B760; }
+@media (hover: hover) { .omap__p:hover .omap__t:not([hidden]) { display: inline; } }
+.omap__p:focus-visible .omap__t:not([hidden]) { display: inline; }
+/* 国が近い東南アジアは、名前を海の側や空いている側へ逃がす */
+.omap__p--thailand .omap__l, .omap__p--myanmar .omap__l, .omap__p--malaysia .omap__l, .omap__p--cambodia .omap__l, .omap__p--korea .omap__l { left: auto; right: 9px; }
+.omap__p--myanmar .omap__l { top: -21px; }
+.omap__p--thailand .omap__l { top: -12px; }
+.omap__p--cambodia .omap__l { top: 3px; right: 6px; }
+.omap__p--laos .omap__l { top: -24px; left: 5px; }
+.omap__p--vietnam .omap__l { top: -10px; }
+.omap__p--japan .omap__l { left: auto; right: -22px; top: 8px; }
+.omap .credit { margin-top: 6px; }
+@media (min-width: 768px) {
+  .omap__scroll { margin: 0; border-radius: var(--r-panel); border: 1px solid var(--c-border); }
+}
+@media (min-width: 1100px) {
+  .omap__scroll { overflow: hidden; }
+  .omap__in { width: 100%; }
+  .omap__l { font-size: 14px; }
+}
+
+/* 宇宙から見た夜（国別ページ） */
+.sat { display: grid; margin: var(--sec-gap) calc(-1 * var(--pad)) 0; background: #060816; color: #F3F4F6; overflow: hidden; }
+.sat__map { position: relative; aspect-ratio: 16 / 9; }
+.sat__map picture, .sat__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sat__pin { position: absolute; width: 0; height: 0; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.sat__pin span { position: absolute; left: 15px; top: -12px; padding: 0 8px; border-radius: 4px; background: rgba(6, 8, 22, .82); line-height: 24px; }
+.sat__pin::before { content: ""; position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #7FD6C2; }
+.sat__b { padding: 18px 16px 20px; }
+.sat__t { margin: 0 0 8px; font: 700 21px/1.45 var(--f-serif); letter-spacing: .02em; color: #fff; }
+.sat__d { margin: 0 0 14px; color: #C6CBE0; font-size: 14px; line-height: 1.85; }
+.sat__dl { display: grid; gap: 0; margin: 0 0 12px; }
+.sat__dl > div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid rgba(198, 203, 224, .16); }
+.sat__dl > div[hidden] { display: none; }
+.sat__dl dt { color: #9AA2C2; font-size: 13px; }
+.sat__dl dd { margin: 0; font-weight: 700; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.sat__dl dd[data-tz-time] { color: #7FD6C2; }
+.sat .credit { color: #9AA2C2; }
+.sat .credit a:hover { color: #fff; }
+@media (min-width: 768px) { .sat { margin-inline: 0; border-radius: var(--r-panel); border: 1px solid var(--c-border); } }
+@media (min-width: 1024px) {
+  .sat { grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); align-items: center; }
+  .sat__b { display: flex; flex-direction: column; justify-content: center; padding: 20px 28px; }
+  .sat__t { font-size: 23px; }
+}
+
+/* エリアのカード：縦を伸ばして景色が分かる大きさに。角丸は一段小さく */
+.area, .ac { border-radius: 10px; }
+.carousel--area .area { height: 168px; }
+.areas .area { height: 150px; }
+@media (min-width: 1024px) { .carousel--area .area { height: 216px; } .areas { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; } .areas .area { height: 190px; } .area__jp { font-size: 19px; } }
+.area--genre { height: 140px; }
+@media (min-width: 1024px) { .area--genre { height: 200px; } }
+
+/* 見出し：飾りの線をやめ、大きさで強弱をつける */
+.sh__t { font-size: 20px; }
+@media (min-width: 1024px) { .sh__t { font-size: 24px; } :root { --sec-gap: 44px; } }
+
+/* はじめての方への帯：面の色だけで区切る */
+.gband--plain { background: #11152F; border-color: var(--c-border); }
+@media (min-width: 1024px) { .ph--bg .ph__d { max-width: 34em; } }

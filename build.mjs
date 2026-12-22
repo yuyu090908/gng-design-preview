@@ -19,6 +19,7 @@ import { panelArt } from './lib/panel-art.mjs';
 import { PATHS } from './lib/icons.mjs';
 import { CANONICAL, INDEXABLE } from './lib/components.mjs';
 import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
+import { geoCss } from './lib/geo.mjs';
 
 const OUT = 'dist';
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -135,7 +136,7 @@ async function buildAssets() {
   await mkdir(join(OUT, 'assets'), { recursive: true });
   const fonts = await buildFonts();
   // コメントと余分な空白を取り除く（簡易的な圧縮）
-  const css = (await concat('src/styles')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\n+/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
+  const css = (await concat('src/styles') + '\n' + geoCss()).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\n+/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
   const icons = `const ICON_PATHS = ${JSON.stringify(PATHS)};\n`;
   const js = `(() => {\n'use strict';\n${icons}${await concat('src/client')}\n})();\n`;
   const boot = await readFile('src/client/_boot.js', 'utf8');

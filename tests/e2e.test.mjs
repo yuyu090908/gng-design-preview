@@ -319,12 +319,12 @@ test('背景映像：ポスターが先に出て、画面内の映像だけが�
   assert.ok(await page.isVisible('.hero .cv__poster'));
   await page.waitForSelector('.hero .cv video.cv__video', { state: 'attached' });
   const v = await page.$eval('.hero .cv video', (el) => ({ muted: el.muted, loop: el.loop, inline: el.playsInline, src: el.getAttribute('src') }));
-  assert.deepEqual([v.muted, v.loop, v.inline], [true, true, true]);
-  assert.match(v.src, /home-(global|tokyo)-desktop\.[0-9a-f]+\.mp4$/);
-  // 地球のパネルは画面外なので、まだ動画を作らない
-  assert.equal(await page.$('.earth .cv video'), null);
-  await page.locator('.earth').scrollIntoViewIfNeeded();
-  await page.waitForSelector('.earth .cv video', { state: 'attached' });
+  assert.deepEqual([v.muted, v.loop, v.inline], [true, false, true]); // TOP は軌道から東京へ降りる映像を 1 回だけ再生する
+  assert.match(v.src, /home-desktop\.[0-9a-f]+\.mp4$/);
+  // PREMIUM の帯は画面外なので、まだ動画を作らない
+  assert.equal(await page.$('.pband .cv video'), null);
+  await page.locator('.pband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.pband .cv video', { state: 'attached' });
   const playing = await page.$$eval('.cv video', (vs) => vs.filter((x) => !x.paused).length);
   assert.ok(playing <= 2, `playing ${playing}`);
   assert.deepEqual(errors, []);
@@ -332,10 +332,10 @@ test('背景映像：ポスターが先に出て、画面内の映像だけが�
 });
 
 test('背景映像：スマホは小さい動画を使い、同時に 1 本まで', { skip: !hasCv && '素材なしのビルド' }, async () => {
-  const { ctx, page } = await open('/area/', { width: 390, height: 844 });
-  await page.locator('.earth').scrollIntoViewIfNeeded();
-  await page.waitForSelector('.earth .cv video', { state: 'attached' });
-  assert.match(await page.getAttribute('.earth .cv video', 'src'), /asia-earth-mobile\./);
+  const { ctx, page } = await open('/', { width: 390, height: 844 });
+  await page.locator('.pband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.pband .cv video', { state: 'attached' });
+  assert.match(await page.getAttribute('.pband .cv video', 'src'), /community-mobile\./);
   await page.waitForTimeout(300);
   const playing = await page.$$eval('.cv video', (vs) => vs.filter((x) => !x.paused).length);
   assert.ok(playing <= 1, `playing ${playing}`);
@@ -376,4 +376,51 @@ test('背景映像：動画が読み込めないときはポスター画像の�
   assert.ok(await page.isVisible('.hero .cv__poster'));
   assert.deepEqual(errors, []);
   await ctx.close();
+});
+
+// ---------- 6.0：軌道から路地へ ----------
+
+test('TOP の映像は最後の場面で止まり、画面外から戻っても再生し直さない', { skip: !hasCv && '素材なしのビルド' }, async () => {
+  const { ctx, page } = await open('/', { width: 1280, height: 700 });
+  await page.waitForSelector('.hero .cv video', { state: 'attached' });
+  if (await page.evaluate(() => !document.createElement('video').canPlayType('video/mp4; codecs="avc1.640028"'))) { await ctx.close(); return; } // H.264 の無いブラウザ
+  await page.waitForFunction(() => document.querySelector('.hero .cv video').readyState >= 3);
+  await page.$eval('.hero .cv video', (v) => { v.currentTime = v.duration - 0.2; });
+  await page.waitForFunction(() => document.querySelector('.hero .cv video').ended);
+  await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
+  await page.waitForTimeout(300);
+  await page.evaluate(() => scrollTo(0, 0));
+  await page.waitForTimeout(400);
+  assert.deepEqual(await page.$eval('.hero .cv', (el) => [el._v.ended, el.classList.contains('is-playing')]), [true, true]);
+  await ctx.close();
+});
+
+test('衛星マップ：スマホでは日本と東南アジアが最初から見え、国名から一覧へ移動できる', async () => {
+  const { ctx, page } = await open('/area/', { width: 390, height: 844 });
+  await page.waitForTimeout(300);
+  for (const k of ['japan', 'thailand', 'philippines', 'indonesia']) {
+    const b = await page.$eval(`.omap__p--${k} .omap__l`, (e) => { const r = e.getBoundingClientRect(); return [r.left, r.right, r.height]; });
+    assert.ok(b[0] >= 0 && b[1] <= 390, `${k}: ${b}`);
+    assert.ok(b[2] >= 24, `${k}: 押せる高さ ${b[2]}`);
+  }
+  await page.click('.omap__p--thailand .omap__l');
+  await page.waitForSelector('.chero .ltime [data-tz-time]:not([hidden])');
+  assert.ok(decodeURI(page.url()).includes('タイ'));
+  assert.match(await page.textContent('.chero .ltime [data-tz-time]'), /^\d{1,2}:\d{2}$/);
+  assert.equal(await page.textContent('.sat [data-tz-diff]'), '日本より2時間遅い');
+  await ctx.close();
+});
+
+test('衛星マップ：国名どうしが重ならない', async () => {
+  for (const width of [390, 1024, 1280, 1920]) {
+    const { ctx, page } = await open('/area/', { width, height: 900 });
+    const hit = await page.$$eval('.omap__l', (els) => {
+      const r = els.map((e) => [e.textContent, e.getBoundingClientRect()]);
+      const out = [];
+      r.forEach(([a, x], i) => r.slice(i + 1).forEach(([b, y]) => { if (Math.min(x.right, y.right) - Math.max(x.left, y.left) > 2 && Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) > 8) out.push(`${a} / ${b}`); }));
+      return out;
+    });
+    assert.deepEqual(hit, [], `@${width}`);
+    await ctx.close();
+  }
 });

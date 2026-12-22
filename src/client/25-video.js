@@ -20,7 +20,7 @@ if (cvs.length) {
     if (!src) return null;
     const v = document.createElement('video');
     v.className = 'cv__video';
-    v.muted = true; v.defaultMuted = true; v.loop = true; v.playsInline = true;
+    v.muted = true; v.defaultMuted = true; v.loop = !('once' in el.dataset); v.playsInline = true;
     v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.setAttribute('tabindex', '-1');
     v.preload = 'auto';
     v.disablePictureInPicture = true;
@@ -31,7 +31,8 @@ if (cvs.length) {
     el._v = v;
     return v;
   };
-  const pause = (el) => { if (el._v && !el._v.paused) el._v.pause(); el.classList.remove('is-playing'); };
+  // 一度だけ再生する映像（data-once）は、最後の場面で止めたまま残す
+  const pause = (el) => { if (el._v && !el._v.paused) el._v.pause(); if (!(el._v && el._v.ended)) el.classList.remove('is-playing'); };
 
   // 表示中の映像のうち、優先度が高く画面に大きく見えているものから順に再生する
   const sync = () => {
@@ -42,6 +43,7 @@ if (cvs.length) {
       if (!play.includes(el)) { pause(el); return; }
       const v = ensureVideo(el);
       if (!v) return;
+      if (v.ended) { el.classList.add('is-playing'); return; }
       const p = v.play();
       if (p && p.catch) p.catch(() => pause(el)); // 自動再生を拒否されたらポスターのまま
     });

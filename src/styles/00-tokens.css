@@ -1,25 +1,27 @@
 /* =========================================================
-   GLOBAL NIGHT GUIDE — DESIGN SYSTEM 3.0 "PREMIUM DARK EDITORIAL"
+   GLOBAL NIGHT GUIDE — DESIGN SYSTEM 6.0「軌道から路地へ」
+   背景は衛星から見た夜の海の藍、主役の色はナトリウム灯の金、補助は水銀灯の青緑
    色・余白・角丸・文字・動きはすべてここで決める（ダーク既定）
    金は「主要操作・選択中・重要情報」だけに使う
    ========================================================= */
 :root {
   /* 背景 */
-  --c-app: #100E15;
-  --c-sidebar: #141119;
-  --c-header: #18141C;
-  --c-panel: #201A23;
-  --c-card: #201A23;
-  --c-elev: #2C232E;
-  --c-hover: #382935;
+  --c-app: #090B1A;
+  --c-sidebar: #0C0E20;
+  --c-header: #0D1024;
+  --c-panel: #131731;
+  --c-card: #131731;
+  --c-elev: #1C2142;
+  --c-hover: #252B52;
   /* 金（光彩・グラデーションは使わない） */
-  --gold: #D4B578;
-  --gold-l: #E8CF99;
-  --gold-d: #A88A51;
-  --rose: #EBA0A6;
-  --gold-bg: rgba(212, 181, 120, .10);
-  --gold-bd: rgba(212, 181, 120, .50);
-  --gold-line: rgba(212, 181, 120, .50);
+  --gold: #F0B760;
+  --gold-l: #FFD596;
+  --gold-d: #B8843A;
+  --rose: #EBA0A6; /* ロゴのハートだけに使う */
+  --merc: #7FD6C2; /* 水銀灯の青緑。時刻・座標などの補助情報 */
+  --gold-bg: rgba(240, 183, 96, .10);
+  --gold-bd: rgba(240, 183, 96, .50);
+  --gold-line: rgba(240, 183, 96, .50);
   --grad-gold: var(--gold);
   --grad-sel: var(--gold-bg);
 
@@ -33,19 +35,19 @@
   --c-accent-soft: var(--gold-bg);
   --c-on-accent: #1A1408;
   --c-text: #F3F4F6;
-  --c-text-2: #D0C5CC;
-  --c-text-3: #ADA1AF;
+  --c-text-2: #C6CBE0;
+  --c-text-3: #9AA2C2;
   --c-border: rgba(255, 255, 255, .08);
   --c-border-strong: rgba(255, 255, 255, .14);
   --c-success: #45B985;
   --c-warning: #E5AD55;
   --c-danger: #E36D6D;
   --c-link: #9CC3FF;
-  --c-mark: rgba(212, 181, 120, .26);
+  --c-mark: rgba(240, 183, 96, .26);
   --c-emph: #FFB4A9;
   --c-overlay: rgba(4, 6, 10, .7);
-  --c-skel: #19202A;
-  --c-skel-2: #232C38;
+  --c-skel: #171B38;
+  --c-skel-2: #20264A;
   --shadow-1: 0 1px 2px rgba(0, 0, 0, .3);
   --shadow-2: 0 8px 20px -12px rgba(0, 0, 0, .6);
   --shadow-3: 0 24px 48px -20px rgba(0, 0, 0, .8);
@@ -96,14 +98,14 @@
 
 /* ライト表示（暖かいオフホワイト＋チャコール。専用トークン） */
 [data-theme="light"] {
-  --c-app: #F6F3EC; --c-sidebar: #EFEBE2; --c-header: #F6F3EC; --c-panel: #FFFDF8; --c-card: #FFFDF8; --c-elev: #FFFFFF; --c-hover: #ECE6DA;
-  --gold: #8A6A2E; --gold-l: #7A5A1E; --gold-d: #6B4E1A; --rose: #A8505C;
-  --gold-bg: rgba(168, 138, 81, .14); --gold-bd: rgba(138, 106, 46, .55); --gold-line: rgba(138, 106, 46, .45);
-  --c-accent-ink: #7A5A1E; --c-on-accent: #FFFFFF;
+  --c-app: #F3F5FB; --c-sidebar: #E9ECF6; --c-header: #F3F5FB; --c-panel: #FFFFFF; --c-card: #FFFFFF; --c-elev: #FFFFFF; --c-hover: #E2E7F4;
+  --gold: #875A12; --gold-l: #744B0B; --gold-d: #603D08; --rose: #A8505C; --merc: #17695A;
+  --gold-bg: rgba(184, 132, 58, .14); --gold-bd: rgba(135, 90, 18, .55); --gold-line: rgba(135, 90, 18, .45);
+  --c-accent-ink: #744B0B; --c-on-accent: #FFFFFF;
   --c-text: #1E2228; --c-text-2: #4A515C; --c-text-3: #5B626D;
   --c-border: rgba(30, 34, 40, .10); --c-border-strong: rgba(30, 34, 40, .18);
-  --c-link: #1F55C2; --c-emph: #B4232F; --c-overlay: rgba(20, 22, 26, .45); --c-mark: rgba(168, 138, 81, .25);
-  --c-skel: #ECE7DD; --c-skel-2: #F4F0E8;
+  --c-link: #1F55C2; --c-emph: #B4232F; --c-overlay: rgba(20, 22, 26, .45); --c-mark: rgba(184, 132, 58, .25);
+  --c-skel: #E2E6F1; --c-skel-2: #EEF1F9;
   --shadow-2: 0 8px 20px -12px rgba(40, 30, 10, .25); --shadow-3: 0 20px 40px -20px rgba(40, 30, 10, .3);
   color-scheme: light;
 }

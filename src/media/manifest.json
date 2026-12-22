@@ -1,6 +1,6 @@
 {
- "version": "5.0",
- "generated": "2026-11-27",
+ "version": "6.0",
+ "generated": "2026-12-22",
  "note": "映像・写真素材の台帳。素材は src/media/<種類>/ に置き、ビルド時に各ファイルの SHA-256 を照合してから dist/assets/media/ に書き出す。",
  "encoding": {
   "video": "H.264 High / yuv420p / 24fps / 2-pass / +faststart / 音声なし",
@@ -3838,112 +3838,160 @@
    "key": "panels/panel-pin",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-pin.webp",
-     "bytes": 53308,
-     "sha256": "054c3be5413d623e4c34f40b3c6ef6b1fdcd6da83f1e92fad8f7a581a7a6a565"
+     "bytes": 54356,
+     "sha256": "c4db35098616d2b7ba0b5009f612985e94e4307e30fe66748f414a5dcc3f10aa"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "3d690c30-5ef4-4606-8994-6673ad92dda9"
+   }
   },
   {
    "id": "GNG-NIGHT-02",
    "key": "panels/panel-search",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-search.webp",
-     "bytes": 40334,
-     "sha256": "448bda5163759a64c7e7621d08d709c08718508eaa7513bf820e9e5c9184c90f"
+     "bytes": 34532,
+     "sha256": "0bdd52eab530515258ca97a6127e3be2c0461552c82e2919822b5820f1c00e3d"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "b60919b6-144d-4ecf-83a7-342ded242df6"
+   }
   },
   {
    "id": "GNG-NIGHT-03",
    "key": "panels/panel-bookmark",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-bookmark.webp",
-     "bytes": 42720,
-     "sha256": "3d3a7e9eff323f7243244fae4e70ec60c36395cab63527b9311bbc5d72774669"
+     "bytes": 30910,
+     "sha256": "6a3907ff1e20089e8cb478f77a566dcb803bd01a48462651316c6c6edc615473"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "40e753ac-c749-4cab-9ae9-9b8bbca7f4fa"
+   }
   },
   {
    "id": "GNG-NIGHT-04",
    "key": "panels/panel-shield",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-shield.webp",
-     "bytes": 28882,
-     "sha256": "7b80488943e63b479479d274eaa0ae15c066f0492b1fcebcd177ee7a2a4f422c"
+     "bytes": 37198,
+     "sha256": "21148ecd8e8ad3571c978edc280983d60a9a96e8c0f7fd398e8e6bb3cb736ce1"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "bf599c75-5333-41b8-842d-8ac86badee79"
+   }
   },
   {
    "id": "GNG-NIGHT-05",
    "key": "panels/panel-clock",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-clock.webp",
-     "bytes": 35284,
-     "sha256": "5f1beb96d45aa052748b6f5850b3d3838ddc56a8fb36f29bdb28abe13d2bc096"
+     "bytes": 14054,
+     "sha256": "41ea4903b2a4f990240dbba26f1f937f4255ce4e26150259da56d55af068f1fe"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "28b3bcc3-1787-49f0-bc3f-8bb72ec5cf8d"
+   }
   },
   {
    "id": "GNG-NIGHT-06",
    "key": "panels/panel-folders",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-folders.webp",
-     "bytes": 56808,
-     "sha256": "528c1d5ba4face0cd673dac5c6042965228e2253976ba2501a051a4125bd449c"
+     "bytes": 10972,
+     "sha256": "a537653dbe52acecad042d05212b787eea0da7c51345792ad25cb645c3deb44f"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "da1f0039-70de-4046-a9e9-a7c4dcb65f3e"
+   }
   },
   {
    "id": "GNG-NIGHT-07",
    "key": "panels/panel-book",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-book.webp",
-     "bytes": 9426,
-     "sha256": "b01982bf5a47fb8deff5353607352305472f17a902f4fbbfc03f1bf91ff310ea"
+     "bytes": 11216,
+     "sha256": "3c2276f541e6e9cc154a8458d36e280bce45cf7efc7b61415a55f0c1735bf458"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "a4fc984e-667c-4c05-9b1b-c95f47ffe6c9"
+   }
   },
   {
    "id": "GNG-NIGHT-08",
    "key": "panels/panel-help",
    "type": "image",
    "page": "案内・ライブラリ・記事",
-   "rights": "AI生成（OpenAI）",
+   "rights": "AI生成（Higgsfield）。人物なし",
    "files": [
     {
      "path": "panels/panel-help.webp",
-     "bytes": 13664,
-     "sha256": "8aaaae79c62b2a377822820784e3040b825b20facf350a5c3b8e177072e4314f"
+     "bytes": 13910,
+     "sha256": "38644c7697976cee195e1c0735180aae0a5d825d195778436eafe2819b8970e4"
     }
-   ]
+   ],
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "938e52d9-3a35-4b83-964c-e6e95066414f"
+   }
   },
   {
    "id": "GNG-NIGHT-09",
@@ -3998,6 +4046,2417 @@
      "path": "panels/street-poster-640.webp",
      "bytes": 43908,
      "sha256": "a95634871d3205a8d04b9b05aa84d5bdf132645dba7e32ef2fe3d4f14362c17a"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-001",
+   "key": "orbit/home",
+   "type": "video",
+   "page": "TOP のヒーロー（1 回だけ再生）",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "seedance_2_6 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "75d00bff-b861-442b-bbac-dd46aecdd096",
+    "videoJob": "fb0b6489-a635-4a72-80b9-f00d602a5fbc",
+    "endStillJob": "d4fab8c0-5e95-482e-a8f5-aca0601adb8f"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/home-desktop.mp4",
+     "bytes": 2108295,
+     "sha256": "cb493caf92dd05a4a56d4e23d0bd11b52d9d634ca47a2d29ca5afda020954efd"
+    },
+    {
+     "path": "orbit/home-mobile.mp4",
+     "bytes": 582162,
+     "sha256": "34ed4862b33dc4a2d28d06959ed81c56ca06a748ce7db40701d445fbc25db666"
+    },
+    {
+     "path": "orbit/home-poster-1280.avif",
+     "bytes": 62870,
+     "sha256": "2196ac62b06a4fc349fc61b3582c7c67c1d33d8e4ad648b888d3f4c02b24f7fa"
+    },
+    {
+     "path": "orbit/home-poster-1280.webp",
+     "bytes": 78856,
+     "sha256": "6c2a88c842b206910b4d633aadf2778967877cb392e92a23507c5b9b63507c8d"
+    },
+    {
+     "path": "orbit/home-poster-1920.avif",
+     "bytes": 138534,
+     "sha256": "a59f7ec9aad1952517e16142648b6d8efb3587f2123c4278e1368cab5349653e"
+    },
+    {
+     "path": "orbit/home-poster-1920.webp",
+     "bytes": 157552,
+     "sha256": "071b6876999244fc1f09fdbf1cb98ad0b5751b77e7e970b495da761821ceb04d"
+    },
+    {
+     "path": "orbit/home-poster-640.avif",
+     "bytes": 18326,
+     "sha256": "1c6025b08c9a8fff124f96133e003b96bb2ce6eb59ead84721f3a8bfaaa90a3a"
+    },
+    {
+     "path": "orbit/home-poster-640.webp",
+     "bytes": 23914,
+     "sha256": "7082c4c01fd2f1c8fc0632de589e2e4e9683c0260aa680571df206bd11b94ae7"
+    },
+    {
+     "path": "orbit/home-poster-960.avif",
+     "bytes": 37828,
+     "sha256": "293811572ed580dee2493803cfdaa80d539eb92fc76f3ffcae03646acc3611f2"
+    },
+    {
+     "path": "orbit/home-poster-960.webp",
+     "bytes": 48202,
+     "sha256": "4553d08fc5891396db0b2f2cded946fe095769e3de59590ac03524282962808c"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-002",
+   "key": "orbit/country-thailand",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "632c7e30-6b12-47c7-99da-2d420c7ab31e",
+    "videoJob": "319f47b9-ab42-42c7-a55c-c836d6227f86"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-thailand-desktop.mp4",
+     "bytes": 1060133,
+     "sha256": "6d592c926d44564c0f8a69434d791c1a55ea7d845eb4783664e9efbcabdd2e87"
+    },
+    {
+     "path": "orbit/country-thailand-mobile.mp4",
+     "bytes": 269314,
+     "sha256": "e2ee9b0ac0758a41ab0cead5d07c19c61953fd198a31df845834189907057832"
+    },
+    {
+     "path": "orbit/country-thailand-poster-1280.avif",
+     "bytes": 79638,
+     "sha256": "a0ce1635f70d3a3c3e7d9f8da9be42d0390b2b77a2d2a4c9ea7452cbfd7ba138"
+    },
+    {
+     "path": "orbit/country-thailand-poster-1280.webp",
+     "bytes": 101670,
+     "sha256": "61bd43b116cf27bd2291080225324f5e9a64d8d5f70cdfd5e3c7c4d856d1938e"
+    },
+    {
+     "path": "orbit/country-thailand-poster-1920.avif",
+     "bytes": 138658,
+     "sha256": "7ab42a61bee35dc80955d248586af004ec1ba752d82da93362bebf44671084b8"
+    },
+    {
+     "path": "orbit/country-thailand-poster-1920.webp",
+     "bytes": 167102,
+     "sha256": "c846342ac111db5ded112ba2c04f338ebd56b83d1281466dde7df7c1cf35fc9c"
+    },
+    {
+     "path": "orbit/country-thailand-poster-640.avif",
+     "bytes": 25220,
+     "sha256": "3a4adaddeef26f5529b136f6ce3f3133932c4ec76bb46347e4068a8aa13d07b4"
+    },
+    {
+     "path": "orbit/country-thailand-poster-640.webp",
+     "bytes": 34022,
+     "sha256": "086fb2b028abe5432b90c82d2b5e5c28cad2be27314dd0b745d836e51671ee26"
+    },
+    {
+     "path": "orbit/country-thailand-poster-960.avif",
+     "bytes": 50774,
+     "sha256": "d2d61b0a1a67ee62fc69baa627487bb3e9b313d2abd4e798d4a371b55e8a32d2"
+    },
+    {
+     "path": "orbit/country-thailand-poster-960.webp",
+     "bytes": 67720,
+     "sha256": "7f2b50c2ce82c8c971b8690b352171887a9477e4e8537bc16ba3ccc1f551cc8a"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-003",
+   "key": "orbit/country-korea",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "ddce2932-d548-4116-8a6b-d5f67618f244",
+    "videoJob": "feaa7f1d-9439-449c-ae24-c4be6088498e"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-korea-desktop.mp4",
+     "bytes": 1168567,
+     "sha256": "ff130125a9db77c8d563f9a0f7b7f0fb38ec6e26e28d092f5074ef25cf8fd797"
+    },
+    {
+     "path": "orbit/country-korea-mobile.mp4",
+     "bytes": 312293,
+     "sha256": "fedbe6c91ba18b176744ca6a5d80f81afd5e56ef486f7c540611c6b010a37f41"
+    },
+    {
+     "path": "orbit/country-korea-poster-1280.avif",
+     "bytes": 82893,
+     "sha256": "32d6cf753813c243c8a968cf1c5832086448c1a79ee2e769420d97c593daf2d7"
+    },
+    {
+     "path": "orbit/country-korea-poster-1280.webp",
+     "bytes": 110064,
+     "sha256": "e5cf3983c1a7dac0863ed10e21f8bcfa38ca515404c5d8be6458ea156a2458b6"
+    },
+    {
+     "path": "orbit/country-korea-poster-1920.avif",
+     "bytes": 141006,
+     "sha256": "2701eba2da141433095dcb6ec92cb2512a1d73b79693880e19fd37ce89895945"
+    },
+    {
+     "path": "orbit/country-korea-poster-1920.webp",
+     "bytes": 174240,
+     "sha256": "8915a9b6c41ca40b4d024baa1a3d5bc28f338e4f78bcc4eb6e08e49d42508d0a"
+    },
+    {
+     "path": "orbit/country-korea-poster-640.avif",
+     "bytes": 27123,
+     "sha256": "f52857cfb0660c517071d60ecd868265607825de5a767c5a2a03f36051452eea"
+    },
+    {
+     "path": "orbit/country-korea-poster-640.webp",
+     "bytes": 39130,
+     "sha256": "96a847351c663982d17ad2f6677fea43b511b05dbeb23266a535683dc37aa095"
+    },
+    {
+     "path": "orbit/country-korea-poster-960.avif",
+     "bytes": 54186,
+     "sha256": "1e63d23f5fb02e7d68ef929dc427d3fd8015584d6ddd5e31a9d4e6add8ed7086"
+    },
+    {
+     "path": "orbit/country-korea-poster-960.webp",
+     "bytes": 74662,
+     "sha256": "12186b0ebb421606ac6a1f4437daf8007997ea40a5be94975de2a0e240db34e6"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-004",
+   "key": "orbit/country-taiwan",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "0ec82edb-87b5-4cbf-a531-6ee3ed326e78",
+    "videoJob": "ccbdffb3-d91e-4160-8cc1-110b320b0262"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-taiwan-desktop.mp4",
+     "bytes": 910536,
+     "sha256": "e0d44218aa750e1aebae8145477e89b92b263b4caa766338ab7b0c72b96ebde8"
+    },
+    {
+     "path": "orbit/country-taiwan-mobile.mp4",
+     "bytes": 229610,
+     "sha256": "6be4a3790a84fbfbbd3bed91f23c12b1523b2412d5be8333f56cd278ee156384"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-1280.avif",
+     "bytes": 72516,
+     "sha256": "82de3d42d575b6c668d9de8a947df261255d0c86a5059b0a26f150ed1ebe88be"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-1280.webp",
+     "bytes": 90456,
+     "sha256": "1024bda73598308f206b1d40f311daa7173eb2cd45d965559a46d8504d430e46"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-1920.avif",
+     "bytes": 127331,
+     "sha256": "c734e8449309cfc01055f37d9c0d1357cd845f95ba6c768bd9ab0e58e66c6727"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-1920.webp",
+     "bytes": 147008,
+     "sha256": "debfc0045fdcdf1abd15dd4eaf876b1ef62680592be4d3ad4aa81a057aa6ce40"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-640.avif",
+     "bytes": 22481,
+     "sha256": "97f7cf7b9275de0577e62de7bb25f100577520a5b24ee7ace5018a8c544301a2"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-640.webp",
+     "bytes": 29464,
+     "sha256": "773279386d5f3614811221ac93b26600c6c88b0a39e3008aa0964cb0ca8e62f2"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-960.avif",
+     "bytes": 46699,
+     "sha256": "48e8fd86376de17bd1a97e0837ecf85dec755022faa6422a2933616982ba7018"
+    },
+    {
+     "path": "orbit/country-taiwan-poster-960.webp",
+     "bytes": 58784,
+     "sha256": "633f5a760015322106663c72f219a3800190f9cb873864fa4491b38d7a00e30e"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-005",
+   "key": "orbit/country-vietnam",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "1c00172c-ad0d-4a2e-95c5-17f04132f009",
+    "videoJob": "48912b88-efb2-446c-b8d9-f8e103e35aaf"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-vietnam-desktop.mp4",
+     "bytes": 1106551,
+     "sha256": "e871135c69155aadb45c3fd12f13fb37442f4705134043e20f22d14dcf6d14ca"
+    },
+    {
+     "path": "orbit/country-vietnam-mobile.mp4",
+     "bytes": 276792,
+     "sha256": "2c7bf95f02e4aad3b0c6ae121b06040dc305cd1a4f303d3eac4f3d7eb936833f"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-1280.avif",
+     "bytes": 75154,
+     "sha256": "672819fa248d36e14e79bd9dd0ac69893f064a91c1263a22af7567727e7384f2"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-1280.webp",
+     "bytes": 95606,
+     "sha256": "ec29fe4334158f35f63773144149ad64346019d1150cda9500c74ca80dc40335"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-1920.avif",
+     "bytes": 128845,
+     "sha256": "77f44707167c52fad078293d1f786963be54952668cf6a31fdb3e70aa88d9b07"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-1920.webp",
+     "bytes": 155588,
+     "sha256": "52252e0554ab954cdbe91e218aaf7118aa4b2985a542fa8ab7120f3c1c4073be"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-640.avif",
+     "bytes": 23983,
+     "sha256": "ac3218bced1d68bb05c4a669e5b86dd6aea950f9881cdadb1c499f164136a93e"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-640.webp",
+     "bytes": 32070,
+     "sha256": "cf902955bd34db6f6f36ecf8a2660ee1d214cf73f1dcdc117dee33170294d89b"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-960.avif",
+     "bytes": 47659,
+     "sha256": "19fc214a3787fd5bf4d5e1ca48119fdd1b072b13338bdddc847c9b9d02060c54"
+    },
+    {
+     "path": "orbit/country-vietnam-poster-960.webp",
+     "bytes": 63120,
+     "sha256": "636375f282bd6b6388c17f87bd6248ff9c7b30d7225b19513485931dde164cdd"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-006",
+   "key": "orbit/country-philippines",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "cdafa429-e6e7-4730-9041-2533b3f77a7b",
+    "videoJob": "b5372612-2598-4c13-bb30-79b2c487bfd3"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-philippines-desktop.mp4",
+     "bytes": 885888,
+     "sha256": "0fc29f44af4e88859913544da3ca98ebd422a80ddd671cae54569eb84ad2b97c"
+    },
+    {
+     "path": "orbit/country-philippines-mobile.mp4",
+     "bytes": 213313,
+     "sha256": "ff9701e4f184fe549dac9d25fdb4e303b31c598f4e2f2f69af139d1f6cc88380"
+    },
+    {
+     "path": "orbit/country-philippines-poster-1280.avif",
+     "bytes": 62128,
+     "sha256": "df81dbf43a512bbf0eccd9c509f18a2c0f2bce264966b810fcb87a08a2a235b8"
+    },
+    {
+     "path": "orbit/country-philippines-poster-1280.webp",
+     "bytes": 78848,
+     "sha256": "359a83bb3b1b89daf889b3df25eb57d15c3ed63402a5fc9414b4df52baaf5eb7"
+    },
+    {
+     "path": "orbit/country-philippines-poster-1920.avif",
+     "bytes": 107624,
+     "sha256": "f88428243350735b2d944bc98c8805e75bbbda46cab4a5bfd4111caba0403ceb"
+    },
+    {
+     "path": "orbit/country-philippines-poster-1920.webp",
+     "bytes": 127114,
+     "sha256": "0345747562164adf6f053c4bcb1e802d9ab75bca53d376ecdbe10ae5cd08517f"
+    },
+    {
+     "path": "orbit/country-philippines-poster-640.avif",
+     "bytes": 19319,
+     "sha256": "87fdca31e50408acbe85c34a684f6de4c86c6074a39c882d5b2c0725dacc3979"
+    },
+    {
+     "path": "orbit/country-philippines-poster-640.webp",
+     "bytes": 26370,
+     "sha256": "78dd1a32546d02f4705b8ecae8e2e1b913bfb0e3c591a1a2bc5dc1fe8e23de0c"
+    },
+    {
+     "path": "orbit/country-philippines-poster-960.avif",
+     "bytes": 39095,
+     "sha256": "3a51a72f31244b3878c066b2d0cedeba15ce3604a6c4ca94f2b68824d7490bad"
+    },
+    {
+     "path": "orbit/country-philippines-poster-960.webp",
+     "bytes": 51906,
+     "sha256": "7e0d09b105672f3f5e5c84acdfbbf80abc56f8d8ba49eb0a30a8083e36d14f96"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-007",
+   "key": "orbit/country-cambodia",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "8e1080fb-0c0d-4aec-82f5-af79e85fc3b5",
+    "videoJob": "986fb10a-6528-43db-80d4-22f9e195db07"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-cambodia-desktop.mp4",
+     "bytes": 808882,
+     "sha256": "72f81af74801c1656e1b6170f3fed367f787ff73d7f659dd96017083172890bb"
+    },
+    {
+     "path": "orbit/country-cambodia-mobile.mp4",
+     "bytes": 206476,
+     "sha256": "7b93dda96ea2b688491fe6326aadf1a8dee97a52f6bdac46bdc736304225abbc"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-1280.avif",
+     "bytes": 53705,
+     "sha256": "6a3eb17cb25e79c782d9655e78730a8572e2a7dd1c56957a1f205922a473801c"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-1280.webp",
+     "bytes": 66522,
+     "sha256": "6d184641383a358eab9687bbe12054f8d594072a0ed586ce8bf687af32d80462"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-1920.avif",
+     "bytes": 93435,
+     "sha256": "ab9cbac0d6a55d1574cf48b23f3d3755072f746c252be78014b917bc82e07bbd"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-1920.webp",
+     "bytes": 107042,
+     "sha256": "146973dac5888f462e6b79baa1ee0cd4f9a2f69a1c874721bc8d5a61b3723712"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-640.avif",
+     "bytes": 17674,
+     "sha256": "7b663989658c511b9e06ea07cd719645868d5bda84ddb7348ca75095c1db7727"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-640.webp",
+     "bytes": 23462,
+     "sha256": "13b18ccf1ae2e4a0077880486ffc1e221adbc7453ee694993f9fa3a61fa65f4b"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-960.avif",
+     "bytes": 34812,
+     "sha256": "22825e96301478c2f71c05a6ee6aae538cd527a58b73ed32417e7977d881951c"
+    },
+    {
+     "path": "orbit/country-cambodia-poster-960.webp",
+     "bytes": 44388,
+     "sha256": "1ab833d07b7b121dd2a84d4deb065d9ec5bf0ed92ba6044b50ddf498a52b5c06"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-008",
+   "key": "orbit/country-indonesia",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "a41020f1-8455-4c49-9c64-d38b5ed4f74b",
+    "videoJob": "01ef5013-8758-4deb-b0df-d1dea815897a"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-indonesia-desktop.mp4",
+     "bytes": 1425191,
+     "sha256": "087d06eef7a526e5d7e201968e7b3ea96059cebd254e273dd88da095c2940136"
+    },
+    {
+     "path": "orbit/country-indonesia-mobile.mp4",
+     "bytes": 362612,
+     "sha256": "98a09a1eea59b660aec17a408ec22f57f8decc3fbf3c8a3ec0350d08467684d7"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-1280.avif",
+     "bytes": 84644,
+     "sha256": "3c07ee80c43cfa5ea3fbaa873dcb75ab5ba47786ada9266598c9746990abc9b2"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-1280.webp",
+     "bytes": 110278,
+     "sha256": "1855c6577ab48ebb5d0fc7ef8f0d7b07cedde24ff1862bf553b3390bf9ce9565"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-1920.avif",
+     "bytes": 144978,
+     "sha256": "87f49098144b5bb45b10519853e80c51900d731d24b94528d25cf26384b3ae12"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-1920.webp",
+     "bytes": 176548,
+     "sha256": "6831abb8176fa94675dfb6a9b86a326234692cc30b10e70c0aff2efb3a9a268d"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-640.avif",
+     "bytes": 27603,
+     "sha256": "0e295b89cb68f4bbdf74c0a7f3512889413155b618ce40b4fe2a1c0081c2d9ec"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-640.webp",
+     "bytes": 38398,
+     "sha256": "de369e98214d80ffba2a677ac70ad55d849ab804e5ded44f89a0b0094ab61266"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-960.avif",
+     "bytes": 54885,
+     "sha256": "9c7ef78b842f8174050a3939ee580667672f99990cf830e1935d8cac71db9e7e"
+    },
+    {
+     "path": "orbit/country-indonesia-poster-960.webp",
+     "bytes": 74404,
+     "sha256": "b7c5127760e6bc9dc551351809803922438a7c4b814e3d72baf41d411a0a50af"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-009",
+   "key": "orbit/country-singapore",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "1115ab73-160f-4430-b010-3149624d83f9",
+    "videoJob": "4a384530-803d-4e79-8e4f-721c17030209"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-singapore-desktop.mp4",
+     "bytes": 634534,
+     "sha256": "57fe51a13f9f24bffbb40c1a6a250ae934d915616f9e927f44a10b4afa5c3098"
+    },
+    {
+     "path": "orbit/country-singapore-mobile.mp4",
+     "bytes": 168988,
+     "sha256": "fcf49f5a2061547532105e158764f56c9378ad9167e9465e752cdd5e169e2305"
+    },
+    {
+     "path": "orbit/country-singapore-poster-1280.avif",
+     "bytes": 58046,
+     "sha256": "eb14dc02caf6b0cc1316545856383c39cde855c556ee4a417d3f6a9d04a8990f"
+    },
+    {
+     "path": "orbit/country-singapore-poster-1280.webp",
+     "bytes": 72318,
+     "sha256": "397283f0697c61ec1267a847fcee49a1a6efabd630ec802e19723dc99e18ffb9"
+    },
+    {
+     "path": "orbit/country-singapore-poster-1920.avif",
+     "bytes": 100337,
+     "sha256": "6e988cab6fb20eca95a9746f3ecfe53a44e01d3d7a783cb29856109b915b33fe"
+    },
+    {
+     "path": "orbit/country-singapore-poster-1920.webp",
+     "bytes": 120090,
+     "sha256": "e8d25ce71bede0bd9a29509fbeedc2caeb9e0c5eb0f65b1eefba955aaa7ba45d"
+    },
+    {
+     "path": "orbit/country-singapore-poster-640.avif",
+     "bytes": 18510,
+     "sha256": "6e6948daaf17dc11c33d57ea1a1a419bb7f516b8aded44fef2e45f2e509d71b8"
+    },
+    {
+     "path": "orbit/country-singapore-poster-640.webp",
+     "bytes": 24382,
+     "sha256": "42ea1c4f9b4e5c63d4807ec4042845fac49cfcbd120fc45c9d05be0eac51ab1b"
+    },
+    {
+     "path": "orbit/country-singapore-poster-960.avif",
+     "bytes": 37816,
+     "sha256": "a1f07b717cda852f2e3776056d3e28c0faf71009b520d9c84254faec7b932c9f"
+    },
+    {
+     "path": "orbit/country-singapore-poster-960.webp",
+     "bytes": 48034,
+     "sha256": "60f19b9a2928f7aa3dc46701073906a763caa509e4d3dcdb3be66d559a4fde61"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-010",
+   "key": "orbit/country-malaysia",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "b0bfccc6-72df-4a46-a21e-aa170e2a5990",
+    "videoJob": "f24341ba-df0b-47d7-8d06-06ec396dc2d4"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-malaysia-desktop.mp4",
+     "bytes": 1031813,
+     "sha256": "8a522c316f0b7be3df714e41defd642e55795a389db6d1e63eb237e0fba952c2"
+    },
+    {
+     "path": "orbit/country-malaysia-mobile.mp4",
+     "bytes": 265404,
+     "sha256": "ff85ab3a1123b4c8ced3a588c8a9a704acd731ada975c5ccae3215f36fb86149"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-1280.avif",
+     "bytes": 80310,
+     "sha256": "5ba5bf9f5dc8d0bb3c59f89ba4958c4198b0d4830c80669fc0027f035ece4ec9"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-1280.webp",
+     "bytes": 102344,
+     "sha256": "b624ffd23f8d1065401bd33941c1b9e76c13971a5d109912b4622cfb63e3129c"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-1920.avif",
+     "bytes": 140015,
+     "sha256": "fa03dfbacde05e41909383334d903a53583cbe0895cdee00877450e31aaba3b6"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-1920.webp",
+     "bytes": 167992,
+     "sha256": "69418f8a37980536f7f0ba787c6f59da5912e5709e53cc02f2c55aa7f7d5683c"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-640.avif",
+     "bytes": 25022,
+     "sha256": "41e9b0d67eb85552382ae68dcf5aa0cd6b15bf60b91ce5bb85f2a72e953b7e9f"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-640.webp",
+     "bytes": 33284,
+     "sha256": "d90d4f6fa3af752f5948cd0836b22607362f941c5f2c28c2feb5c24a2fd88511"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-960.avif",
+     "bytes": 51184,
+     "sha256": "3130c97951fabcd719710a2b74c10eb85d58127db1d589b249d72fa71ed137ff"
+    },
+    {
+     "path": "orbit/country-malaysia-poster-960.webp",
+     "bytes": 67648,
+     "sha256": "ee48827770c310b06546d77e48eeb51374f97f58fc1b1c1bd8cc21076b6d00e7"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-011",
+   "key": "orbit/country-germany",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "86b66064-051e-4da6-8960-eab2681cb4bb",
+    "videoJob": "2acee27b-77bb-49aa-af63-56d2e48dc42f"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-germany-desktop.mp4",
+     "bytes": 1060178,
+     "sha256": "bddbbaaf88629ecb670c5cc3bc8e629470199d0a4009fbe8aab9c22995217ec5"
+    },
+    {
+     "path": "orbit/country-germany-mobile.mp4",
+     "bytes": 273674,
+     "sha256": "32e85fe052f04b997353841760ae09d7ce4c0bb51fd7a4ebb5af7773d21ac54d"
+    },
+    {
+     "path": "orbit/country-germany-poster-1280.avif",
+     "bytes": 69366,
+     "sha256": "2b1307127718540dbc5084758376c0c552b90adcc1516419bc8fa72fc551424c"
+    },
+    {
+     "path": "orbit/country-germany-poster-1280.webp",
+     "bytes": 86404,
+     "sha256": "635d2bee7d984b53e07593b8ee0ef0e3fbb480183782e758e06c0f4fd9ad93dd"
+    },
+    {
+     "path": "orbit/country-germany-poster-1920.avif",
+     "bytes": 118508,
+     "sha256": "3db2263b926bb0151f0575d5ab9a2687b0e605c2e451fd6e391f953e1955387e"
+    },
+    {
+     "path": "orbit/country-germany-poster-1920.webp",
+     "bytes": 137756,
+     "sha256": "761e3c55d94466a04d91407c58aa259c96379e172ef13b3b1964dd0eaea5b61d"
+    },
+    {
+     "path": "orbit/country-germany-poster-640.avif",
+     "bytes": 22597,
+     "sha256": "118ad84f9bee0dc460a324b6177f91df6c343a667c66b5440d0ff21614be6bff"
+    },
+    {
+     "path": "orbit/country-germany-poster-640.webp",
+     "bytes": 30690,
+     "sha256": "ebb3e15af1970aa10511209cca082f636d38744684a65104e8dcba236c409ea9"
+    },
+    {
+     "path": "orbit/country-germany-poster-960.avif",
+     "bytes": 45472,
+     "sha256": "e4c1fac721661a78c62f86cc4c16f288301a631e63640dbd973ee158822ec32b"
+    },
+    {
+     "path": "orbit/country-germany-poster-960.webp",
+     "bytes": 58992,
+     "sha256": "8936f01c59f16a4c95c5b4511ae198264b690c5ca6438fd06773239bf9a6d548"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-012",
+   "key": "orbit/country-myanmar",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "fe9f648f-79f2-4dbc-9af5-3a2a4fb54888",
+    "videoJob": "30a4c958-571a-4666-a840-ffef248349af"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-myanmar-desktop.mp4",
+     "bytes": 854084,
+     "sha256": "f440b00968c3526e55221d82f4b3349390fdc02befa987abbd6432b17be72280"
+    },
+    {
+     "path": "orbit/country-myanmar-mobile.mp4",
+     "bytes": 219983,
+     "sha256": "17d4f160704b2a30120b9803aa3c39c29841e41e8826472518022e9a05e72c26"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-1280.avif",
+     "bytes": 55562,
+     "sha256": "a8537785ae37991bb2d437730db375c99102ad9c5516a576b7520bdc80e4ee15"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-1280.webp",
+     "bytes": 62688,
+     "sha256": "a2f76dd7610e0b4c2c50cb150e6ba12e08c71b7e01fadc4cc25b8286702c7917"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-1920.avif",
+     "bytes": 95061,
+     "sha256": "65c949615e5d091aea5f45f147c659f07f7c9181b2d872aaeb9ee41a801afb45"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-1920.webp",
+     "bytes": 101530,
+     "sha256": "dd9722efe453e7822c856a42d36227c66d89daffa67652659367c9bbfa8fd964"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-640.avif",
+     "bytes": 18630,
+     "sha256": "ac4e71b6a527c4efa6c68285e3a15d5da10ef77127e18f462cdb30f63332b893"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-640.webp",
+     "bytes": 22964,
+     "sha256": "48994e89f5a272bb70a4910c67401172733d0ed689d0063528a6e595b545f6cc"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-960.avif",
+     "bytes": 36442,
+     "sha256": "7b088b652792c3413cf669ed617365f577d45832a522c6bd1ac8b38f94b4958b"
+    },
+    {
+     "path": "orbit/country-myanmar-poster-960.webp",
+     "bytes": 42630,
+     "sha256": "e77c94c63de0074f60693fc571985dc1a33f7ba178501e8834c0df9fbdaddefb"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-013",
+   "key": "orbit/country-mongolia",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "b466942f-363d-4606-9e61-f8f8b84b29e9",
+    "videoJob": "19f1cca1-393d-4ec4-b55c-e221058c3625"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-mongolia-desktop.mp4",
+     "bytes": 790004,
+     "sha256": "66023e6b1cbc01bb47b44f6979346a91990a3a84577787d6e8806c9f2769601d"
+    },
+    {
+     "path": "orbit/country-mongolia-mobile.mp4",
+     "bytes": 188564,
+     "sha256": "e408bfe42e26f697d911dc24c7cef6ad4d8070d0c02a0af498bdeec265cf10ae"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-1280.avif",
+     "bytes": 51000,
+     "sha256": "518e0a00738347662e3b87d1072ce905384027e64714ed78ae071c5174c7c770"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-1280.webp",
+     "bytes": 60030,
+     "sha256": "f5fb1698e1495c20169566c057f7154c171e492aafabb40a8d3091acac48e9ea"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-1920.avif",
+     "bytes": 88959,
+     "sha256": "bc5f6391a40fecddc2a07e05fab8b5cd4657f8b8240d13f77700ef9b2e524e83"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-1920.webp",
+     "bytes": 98474,
+     "sha256": "f39edf032f6ee90c03134926c5e2f490222382d798359d436350962ac8bf5cea"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-640.avif",
+     "bytes": 16594,
+     "sha256": "3631c23193a5cdc5857b2cef4a86c71d9a8100d7e9d0587066666ff340d46eb1"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-640.webp",
+     "bytes": 20724,
+     "sha256": "d874e6cde5bba4655189add92ea90c72cd4e42e750568a265e90dfb68aa0817e"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-960.avif",
+     "bytes": 32678,
+     "sha256": "3e2e2ac4d555b24a5bbf13792273f1346e90010de63703faa7b48a9672b89298"
+    },
+    {
+     "path": "orbit/country-mongolia-poster-960.webp",
+     "bytes": 39894,
+     "sha256": "315546a6b56354ecddcef9f13b9ea264af1b0d7689a0db19b87333c25515eb0f"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-014",
+   "key": "orbit/country-laos",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "51d7bb92-0a9a-4731-ab30-b2fb959f9aef",
+    "videoJob": "b38c88a0-e589-4f32-933a-1272737b6bd2"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-laos-desktop.mp4",
+     "bytes": 745483,
+     "sha256": "ec207566e8591b7bbb48c9c75dfb79f73e4a4881a52d7bbe5f05068f2729bce6"
+    },
+    {
+     "path": "orbit/country-laos-mobile.mp4",
+     "bytes": 192203,
+     "sha256": "15502fa4eba03e14c1faee3e4b513cde757489c020530d2de0c010a255bebe41"
+    },
+    {
+     "path": "orbit/country-laos-poster-1280.avif",
+     "bytes": 53442,
+     "sha256": "cfa37fa5e75788a727de4e390f6f696ea272d945f14388e40470219bcd4b7178"
+    },
+    {
+     "path": "orbit/country-laos-poster-1280.webp",
+     "bytes": 62126,
+     "sha256": "16e03e9e6d015a6d462a324a40f8b98b647f5da8e59e974e8f1ab1a07414ed51"
+    },
+    {
+     "path": "orbit/country-laos-poster-1920.avif",
+     "bytes": 91673,
+     "sha256": "bdf9137d183a51876befe523d2bf4a94a58d9eed53e8003e1c8cd3fd2d764ec5"
+    },
+    {
+     "path": "orbit/country-laos-poster-1920.webp",
+     "bytes": 100592,
+     "sha256": "2bc8cf85a1a089248e6554c0d394d7e94d9bf388b948d3cccc5aecfe7bfac01f"
+    },
+    {
+     "path": "orbit/country-laos-poster-640.avif",
+     "bytes": 18314,
+     "sha256": "540ea6bee01d53a980b41de133912e95725c1b65d80de66bb7c21a1b7dfab262"
+    },
+    {
+     "path": "orbit/country-laos-poster-640.webp",
+     "bytes": 22856,
+     "sha256": "8ffe891433653bc6146d982eb63fce24a6b261e6d2a935f51c252c33444b1451"
+    },
+    {
+     "path": "orbit/country-laos-poster-960.avif",
+     "bytes": 35363,
+     "sha256": "f82092c586d26db3421f3d05cc25f01aef212cccafdaab1ab7ef0bac748c1e5b"
+    },
+    {
+     "path": "orbit/country-laos-poster-960.webp",
+     "bytes": 41948,
+     "sha256": "9d9b95e02834b1a7bfb9b25fd3b4e1cc5631f0bb1ca2ad99286acdfc3aff034d"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-015",
+   "key": "orbit/country-uzbekistan",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "6bd484cd-1b98-44bb-a51d-40c1a6d6dec9",
+    "videoJob": "a2839d46-04d2-480c-9895-8700daa8bbd7"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/country-uzbekistan-desktop.mp4",
+     "bytes": 884258,
+     "sha256": "1d017c8857610530ee85470878f0d7725615521272596af77fd74f553dff4e0c"
+    },
+    {
+     "path": "orbit/country-uzbekistan-mobile.mp4",
+     "bytes": 220991,
+     "sha256": "264d8902322865f320ad7564f7c098aeef46b429194b0a49253ef14d4e92a399"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-1280.avif",
+     "bytes": 64154,
+     "sha256": "4e317716186ff442eb6ea9ebc4c8911581ac81a4cc1d3a94809dc7d115faad3a"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-1280.webp",
+     "bytes": 78208,
+     "sha256": "aba128498912ca65b7dda08d0f51068e1ba21f35109525d424dba92f30eae09a"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-1920.avif",
+     "bytes": 112291,
+     "sha256": "3e9c783b818d26e0c302d04d9df30de226a7f493b237f72c1c2b192fdb904c96"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-1920.webp",
+     "bytes": 126298,
+     "sha256": "dce063c6dbb7f7f81e46bc610da81e8794b50ebcb5b0257b8f8ad3b977a50d37"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-640.avif",
+     "bytes": 21539,
+     "sha256": "93e42255499f4565499df8419a0a7a3a75a07c8c20f4616f2ba2302d27231f49"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-640.webp",
+     "bytes": 27738,
+     "sha256": "13caba965b347f0fd34267c021f806e5cf4621a10db7f344705bf24397a9f97c"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-960.avif",
+     "bytes": 41551,
+     "sha256": "faea2cf94f77a086ae87ebb4589c7bb9692242f8d82455d20b37441a5f8027d5"
+    },
+    {
+     "path": "orbit/country-uzbekistan-poster-960.webp",
+     "bytes": 52408,
+     "sha256": "c754088935724162f454e2dabc2f7874b051f9f00ba8ea1a40de578df666af9a"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-016",
+   "key": "orbit/domestic",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "e789aa3e-ed45-4053-a376-4c40dbd5ae61",
+    "videoJob": "722e17f8-6a91-4512-a0fb-e0ccb8ecabd5"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/domestic-desktop.mp4",
+     "bytes": 1111529,
+     "sha256": "76b2e7b10f7b2bd31fc022020e19a77e5b6195f03f89766df2f8c0441c34df72"
+    },
+    {
+     "path": "orbit/domestic-mobile.mp4",
+     "bytes": 288495,
+     "sha256": "7685e2e3e84b9631812340d8f6f0171c5bd342470a862f5bc485bb440d9a216d"
+    },
+    {
+     "path": "orbit/domestic-poster-1280.avif",
+     "bytes": 88081,
+     "sha256": "d97b725094d857553fe676af1c73f7b82bce18164b41ea51fdad3c4b95c6580a"
+    },
+    {
+     "path": "orbit/domestic-poster-1280.webp",
+     "bytes": 118152,
+     "sha256": "547e14c866d09bef769a80b85042561f8b12416cc90aad49723256bf093c44aa"
+    },
+    {
+     "path": "orbit/domestic-poster-1920.avif",
+     "bytes": 151351,
+     "sha256": "5bbd8e01f5788628b59361cedbfd6ebdf3fb5f5c26588f13445137d87d1f72e5"
+    },
+    {
+     "path": "orbit/domestic-poster-1920.webp",
+     "bytes": 189296,
+     "sha256": "487f9e5b07cc1ad4636f7ea1583f0d3117f5fb0896d1e2ed6214e6e9b2b726de"
+    },
+    {
+     "path": "orbit/domestic-poster-640.avif",
+     "bytes": 29791,
+     "sha256": "b694c720e9c6aeb36657e7587a07f766484fd13d03e46bdd2beadbae2f12c4d0"
+    },
+    {
+     "path": "orbit/domestic-poster-640.webp",
+     "bytes": 41670,
+     "sha256": "199990d0edc083063bc8ef80ab0c0d47f09e9eef9c5c0ddd08c025d088cd0870"
+    },
+    {
+     "path": "orbit/domestic-poster-960.avif",
+     "bytes": 57366,
+     "sha256": "a8da64576d5f7ecf26f938477387798c2de89884ba1677ae80bcb185dd39dd72"
+    },
+    {
+     "path": "orbit/domestic-poster-960.webp",
+     "bytes": 79730,
+     "sha256": "96db447c99400684b64eb93fb454b01890c1188c4070ed4ea74a715aaf8ddf2b"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-017",
+   "key": "orbit/overseas",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "af903d00-e411-4b69-a5d8-b274fccf37f2",
+    "videoJob": "61fea914-a262-49cd-a0d7-76fa0ea760b3"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/overseas-desktop.mp4",
+     "bytes": 518671,
+     "sha256": "af659e9fe8e2d0be2fa17499267b63507dba9ffc34ed262cd1c492c88580cf5d"
+    },
+    {
+     "path": "orbit/overseas-mobile.mp4",
+     "bytes": 147112,
+     "sha256": "30db940d51c740910bdfeed606e962b11818921bf1bb15d4e7be99d888d053d6"
+    },
+    {
+     "path": "orbit/overseas-poster-1280.avif",
+     "bytes": 50260,
+     "sha256": "020c74aec89eace7bba98bd67a09cdcd14235f080663920d61ab92dcfad0353d"
+    },
+    {
+     "path": "orbit/overseas-poster-1280.webp",
+     "bytes": 55034,
+     "sha256": "1382aa59cd16d77331b3ded2a54d6583ca29659c9d29a1ee420701a8658318a4"
+    },
+    {
+     "path": "orbit/overseas-poster-1920.avif",
+     "bytes": 83056,
+     "sha256": "079f6e7d3456bdf9a4867cadcb63a62286e2ce75abd8b219c6684a2c997abced"
+    },
+    {
+     "path": "orbit/overseas-poster-1920.webp",
+     "bytes": 86120,
+     "sha256": "1d77e35d44894d596ac11e54571dedf2a78f0c0e474d95e25df28265fcfca758"
+    },
+    {
+     "path": "orbit/overseas-poster-640.avif",
+     "bytes": 18312,
+     "sha256": "97554b0c6a375bc750d1b38635aa1342758909c2d6cf6f19b22aebb25f0a4ffc"
+    },
+    {
+     "path": "orbit/overseas-poster-640.webp",
+     "bytes": 21556,
+     "sha256": "4dfc13abfa32990e749fc978f0e6f739923cd2a60ec263a81b0f8d46044ed911"
+    },
+    {
+     "path": "orbit/overseas-poster-960.avif",
+     "bytes": 33764,
+     "sha256": "26c98d7f0686c48009720f02d13ecac7a4622df17f449353e43705c79fd6c12e"
+    },
+    {
+     "path": "orbit/overseas-poster-960.webp",
+     "bytes": 38632,
+     "sha256": "536fef15369d044b195f50439a7da185b903f158f01a6f43a4713bbe35f13af9"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-018",
+   "key": "orbit/new",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "80947af6-ff8f-4e03-8d93-052aeebca916",
+    "videoJob": "e3953a59-e2fb-46d8-b1ad-5f3b69081c33"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/new-desktop.mp4",
+     "bytes": 848953,
+     "sha256": "5f0831247032bc97abb3a65461735bd03483ab05d2a6dc6c6ad5aadf2a9a0446"
+    },
+    {
+     "path": "orbit/new-mobile.mp4",
+     "bytes": 214161,
+     "sha256": "49692ea014064ec4b6ea7752f67309881996c25c1a14a9db7946b38242143acf"
+    },
+    {
+     "path": "orbit/new-poster-1280.avif",
+     "bytes": 69805,
+     "sha256": "ad920f21d31877a0d054fa9cd97132679eb1a87ba18c317e5619fe1fe4f86da9"
+    },
+    {
+     "path": "orbit/new-poster-1280.webp",
+     "bytes": 83896,
+     "sha256": "77a22a9f48c193b8f2e572539172cfa925b198c6197d7e69f7f25fcb178afc2a"
+    },
+    {
+     "path": "orbit/new-poster-1920.avif",
+     "bytes": 122988,
+     "sha256": "9e40ed9c6beaa77fec9964db608f19018248703f8e6da70cb215d7dcc9be52b2"
+    },
+    {
+     "path": "orbit/new-poster-1920.webp",
+     "bytes": 138948,
+     "sha256": "bed01cc84505287528f0131a8bc6973c7defc2240f6f0b2c895f8c91e4b3bf76"
+    },
+    {
+     "path": "orbit/new-poster-640.avif",
+     "bytes": 21938,
+     "sha256": "cb06108579273893660aff933b95051f6c9b97cba528b737555a5933ab684bcc"
+    },
+    {
+     "path": "orbit/new-poster-640.webp",
+     "bytes": 29776,
+     "sha256": "e69158061b0936d2ba0718a0727a2827ab0e6fb5443117e872831443ee1953d3"
+    },
+    {
+     "path": "orbit/new-poster-960.avif",
+     "bytes": 44270,
+     "sha256": "3769f726b838fbfa11dafbf1df6cbf584671eb3a08abfb5544f5391fdf3844bc"
+    },
+    {
+     "path": "orbit/new-poster-960.webp",
+     "bytes": 56882,
+     "sha256": "1a543537073fc2e4b56836b348389046913a065002d49695bf7bda373aad8523"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-019",
+   "key": "orbit/genre-soap",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "5ae7459f-e7c7-403d-90b9-7c576246fc3d",
+    "videoJob": "2fb52131-13f5-4227-9c3b-a700baaf5872"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/genre-soap-desktop.mp4",
+     "bytes": 500643,
+     "sha256": "9f0189b73f554086a543b2b65167fd03f61393a904e413836300c4a1125870f7"
+    },
+    {
+     "path": "orbit/genre-soap-mobile.mp4",
+     "bytes": 114661,
+     "sha256": "8b155d71ac2f45cc895ba18dc092a32def8a8c32754df09a78407a17036fc4ad"
+    },
+    {
+     "path": "orbit/genre-soap-poster-1280.avif",
+     "bytes": 36767,
+     "sha256": "ce3cd0bfe12f4d536f43d2b8ccaaa6010046aa24568d0909a29beeea0e14d4a8"
+    },
+    {
+     "path": "orbit/genre-soap-poster-1280.webp",
+     "bytes": 36450,
+     "sha256": "c7e2d3bb426b1782bdf097f6cd0c3072bbf13be1d872abfa8ea3869ebc88d3f3"
+    },
+    {
+     "path": "orbit/genre-soap-poster-1920.avif",
+     "bytes": 66918,
+     "sha256": "fff9d652cbb515c5b87e5b6963ba166573235519f9a0c34be56837f1edf4b697"
+    },
+    {
+     "path": "orbit/genre-soap-poster-1920.webp",
+     "bytes": 63288,
+     "sha256": "5db7f29b2a125c4b32bccd32c5533f40dea01177c2f0329104cb2612483bd5d6"
+    },
+    {
+     "path": "orbit/genre-soap-poster-640.avif",
+     "bytes": 11577,
+     "sha256": "dce5ddfcaa1b320dcf061dbe1c4a1f81e254b40ab08911aafc832bf3dc495e5b"
+    },
+    {
+     "path": "orbit/genre-soap-poster-640.webp",
+     "bytes": 12944,
+     "sha256": "9e732f221453439c9d14763e299e057a2572ab16af7f873933f6922b4c5af79c"
+    },
+    {
+     "path": "orbit/genre-soap-poster-960.avif",
+     "bytes": 22762,
+     "sha256": "a67af48c9dd9fe5320cbceac16a777e2c3f0708dfed04afa55ac58dfd52d0b34"
+    },
+    {
+     "path": "orbit/genre-soap-poster-960.webp",
+     "bytes": 23740,
+     "sha256": "748b3793f060f77a1f0608717a1664af2baaee99f7a4a14e7f32994c022cbc22"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-020",
+   "key": "orbit/genre-luxury",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "169de4f3-0075-4d25-b6fb-6a9f0902ccbd",
+    "videoJob": "2b7f537a-03f5-4780-bf3b-24a3e2080220"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/genre-luxury-desktop.mp4",
+     "bytes": 506627,
+     "sha256": "3fad04142358044b7154f5d47c8ad0acae47d05a5c836453471ec9ce52a4ed26"
+    },
+    {
+     "path": "orbit/genre-luxury-mobile.mp4",
+     "bytes": 141065,
+     "sha256": "7b77790da9280199e4e7b41beb13108e060f4dba36cd13107f4df7d5ce60c78f"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-1280.avif",
+     "bytes": 31534,
+     "sha256": "482c5f2ac55f703cc60cd6a5fcb9ac9999a32b4af42b29657c7714519d44875d"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-1280.webp",
+     "bytes": 34006,
+     "sha256": "4cfbe5a88f0bd9604ac65231dc69cc27d16df9dceeac03817617ffff83c2d745"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-1920.avif",
+     "bytes": 54323,
+     "sha256": "cdf3b70766bc3ff2a35698520abddf7eb5e545f02e8991a8de8581d782ff90d5"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-1920.webp",
+     "bytes": 54672,
+     "sha256": "c07781cfdda0b60c8733e9cf08be8fce03b987669189cd063d4046f82887142e"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-640.avif",
+     "bytes": 12049,
+     "sha256": "1a8f18b1adac1d1a323c574628b72cf2b0851ae0e3fc8b0ff357b75fa8bf412e"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-640.webp",
+     "bytes": 13862,
+     "sha256": "356c36c25dec9c42f615a760bd8206f3b8dfb093c5b39a4b2bcb277eb1770d1f"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-960.avif",
+     "bytes": 21456,
+     "sha256": "4bde9b163359eeb1ab745197c22ccd8082f786f988eb0fae88ff1bd903314eec"
+    },
+    {
+     "path": "orbit/genre-luxury-poster-960.webp",
+     "bytes": 23628,
+     "sha256": "b002bf7ae67c77ab74cb7956c823fe34b3fd3c8b52ab64e4506aa9fdd97f9d47"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-021",
+   "key": "orbit/genre-lounge",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "caf00316-502c-46d4-aeba-b5c8ae78fb2b",
+    "videoJob": "1e5255e6-f7c7-4c1c-b5be-faeb6b72275b"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/genre-lounge-desktop.mp4",
+     "bytes": 536827,
+     "sha256": "8d19de4d1d0789c9418f1683d2fb1a7f86a4149d3f16ebcd38c1b44879ee3644"
+    },
+    {
+     "path": "orbit/genre-lounge-mobile.mp4",
+     "bytes": 132262,
+     "sha256": "8ae4a01835005af6a2db15a651a86ee59cc279fc921b7497ede831be24cf69f0"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-1280.avif",
+     "bytes": 37204,
+     "sha256": "e71c4c77f8435f26d8cf553ab6d91dc587909441016efa5d59594d6d0db3a071"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-1280.webp",
+     "bytes": 39816,
+     "sha256": "3e5d5848fe4e8b8a69ea3e20d19dfc9a47d529881862b0d242b5166a9a338ce3"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-1920.avif",
+     "bytes": 63348,
+     "sha256": "d8e89baea22e117432ed3890000baca5bd287499a4e6b5580d4a058edf2e7fe7"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-1920.webp",
+     "bytes": 65294,
+     "sha256": "88ff7d39733cb23507d78f6a10964bf097d9cb37fd9db395c1f80d4cf33fadde"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-640.avif",
+     "bytes": 12546,
+     "sha256": "2944bf0015ff81bff1c0146b83da473e12b33a37ea72a69984aa0cecbfd73df5"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-640.webp",
+     "bytes": 14330,
+     "sha256": "affcf3f094451b493baa3124675116b0428c12bd23f2b39404173c508b0915dd"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-960.avif",
+     "bytes": 24275,
+     "sha256": "979b756d0ca43fc778abc73a49dffee52e94db8a58c26a0a79ed2af7aaefb76d"
+    },
+    {
+     "path": "orbit/genre-lounge-poster-960.webp",
+     "bytes": 26730,
+     "sha256": "51e67a0bf3e93a567c96b784549307add65f865cb7e792876676d007242ea9ff"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-022",
+   "key": "orbit/genre-casual",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "1e86182d-196c-47fc-8e0d-a3869eedc6dd",
+    "videoJob": "fa3738ab-384e-4c1f-a2e2-ede4bbced0af"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/genre-casual-desktop.mp4",
+     "bytes": 684525,
+     "sha256": "5dcef381a43a398f37fe33dd7ae6a0e1bbbeeb60a3429bcc464c2eb922f1ed74"
+    },
+    {
+     "path": "orbit/genre-casual-mobile.mp4",
+     "bytes": 158171,
+     "sha256": "1691fae2f6ff0184f013882a6ab446c8b4fe26ed1bee1174c62ddf504156208a"
+    },
+    {
+     "path": "orbit/genre-casual-poster-1280.avif",
+     "bytes": 58333,
+     "sha256": "f777fbcd077a202ae094127642c4b8aef7fedfa942007499e3ef92ae1c556bff"
+    },
+    {
+     "path": "orbit/genre-casual-poster-1280.webp",
+     "bytes": 65172,
+     "sha256": "1feea8e78ef2924e760288b08a7a0decb423ccc2ac41367de56db48ba6e67f40"
+    },
+    {
+     "path": "orbit/genre-casual-poster-1920.avif",
+     "bytes": 107828,
+     "sha256": "202e72441e49ea081bccad2113b56d9764e197dbd99bb072525d03a6f67f4c5e"
+    },
+    {
+     "path": "orbit/genre-casual-poster-1920.webp",
+     "bytes": 113916,
+     "sha256": "f4ae3898a97c73bffe0add0631566774bb04b6346845e922a500061d5918cb51"
+    },
+    {
+     "path": "orbit/genre-casual-poster-640.avif",
+     "bytes": 17212,
+     "sha256": "48b223bbe52522f191a83aadad6e6dd557ee92c0bd3901b56c0d6de5274656f5"
+    },
+    {
+     "path": "orbit/genre-casual-poster-640.webp",
+     "bytes": 20870,
+     "sha256": "d3e6ab2b2d51d633d6fd50649ce317e78095013b070e62c2d5c7debe684c19c7"
+    },
+    {
+     "path": "orbit/genre-casual-poster-960.avif",
+     "bytes": 35353,
+     "sha256": "944f894eeaae336a97456798de8163fcef62f873834d3557d9f0ce0cc443aded"
+    },
+    {
+     "path": "orbit/genre-casual-poster-960.webp",
+     "bytes": 42106,
+     "sha256": "312ca8d13f43775b2bb7d240fb794afa906f595fe5bdc3cee09e5e9624e038d2"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-023",
+   "key": "orbit/theme-encounter",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "914c026f-a318-4457-9e96-b3c7bb26b288",
+    "videoJob": "b7d8f0dc-cc67-4446-925e-5b200d911e5d"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/theme-encounter-desktop.mp4",
+     "bytes": 649451,
+     "sha256": "e2cd60fac9a9d28399f70edbc3c745b6984622394a2cbe5821d57d35288e1f77"
+    },
+    {
+     "path": "orbit/theme-encounter-mobile.mp4",
+     "bytes": 172536,
+     "sha256": "05c7a49987c0a566c0b8ead4b8902be8d672b2fc8e80190efcbf1f856570a4c3"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-1280.avif",
+     "bytes": 46607,
+     "sha256": "2bda3f8f2d9419396d3c166d9428e3a09e24744036f9c28fa7b7cc1aa05c21be"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-1280.webp",
+     "bytes": 49148,
+     "sha256": "983ce9eaf2acacb3bcb4960db6ab3488f34b8a20458a434889e8ad729ae3ab93"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-1920.avif",
+     "bytes": 78486,
+     "sha256": "db93f3db19bc6e4299c4ea9bc17f183a039cdacf09de84c104e6ee53a0d0f61c"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-1920.webp",
+     "bytes": 79352,
+     "sha256": "f0df71e98069b6ba3bfdabd33f04313bf23bfb6836e60ea319c9bc493c26231e"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-640.avif",
+     "bytes": 16831,
+     "sha256": "90a705b0c62ac2b80f82166075c547e0d37338388df2d740a27b8adf4652d2f8"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-640.webp",
+     "bytes": 19664,
+     "sha256": "f95e021975f507b3dd080364235579ff70680c0a87f4c88adab5727e2d67d3bb"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-960.avif",
+     "bytes": 31529,
+     "sha256": "69751ab34653c22cf088b101fe98965fe800c68f4b89fea6077fc2e3f2383934"
+    },
+    {
+     "path": "orbit/theme-encounter-poster-960.webp",
+     "bytes": 34158,
+     "sha256": "c39eaf0f6f940b67ba2d3bcdb7e494b1debfbc03a6d57b102aff99e55a3ef1b0"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-024",
+   "key": "orbit/theme-wellness",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "d3f86635-3be0-4c71-98c0-1e871a77ac6f",
+    "videoJob": "00979926-3998-4ee8-8823-44c8f579964e"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/theme-wellness-desktop.mp4",
+     "bytes": 531044,
+     "sha256": "854d274dbd26ea12a7929b1388c3528125ae8c78fa1b7bf9f0d7661a4673b599"
+    },
+    {
+     "path": "orbit/theme-wellness-mobile.mp4",
+     "bytes": 142615,
+     "sha256": "19d78900d2757638e7392568cb523d23973cadacbc763750ca31c269cee29757"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-1280.avif",
+     "bytes": 38270,
+     "sha256": "06fccae023e9854a4cd8c20c72934b274ef8b7db0afb0bc495ccf3531fd4c02a"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-1280.webp",
+     "bytes": 42340,
+     "sha256": "812128677f917ccc57e7355e6cec21ec0d1634b7602bfe6ca2754f78aa34a6e0"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-1920.avif",
+     "bytes": 64100,
+     "sha256": "80036dd934d1d983bae5e92610c25aae07ad8b2a93967f937d847d54c91386eb"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-1920.webp",
+     "bytes": 69522,
+     "sha256": "68f7d632a0cadd8dfa8a39744aeb39f4a33ad76a5fc1ac62db428eb652c17770"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-640.avif",
+     "bytes": 13561,
+     "sha256": "0cb98490cfaa8205d39763569c54ff8c8d048635883c3e1c1e738343e46a1dc9"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-640.webp",
+     "bytes": 16020,
+     "sha256": "0e412ea6d18580d0e040d88519ece4b801c1f7235b562f1893e6a0d73335b6a3"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-960.avif",
+     "bytes": 25391,
+     "sha256": "6186b977df37537e90286de83c856b0ae938ab0bbdbdd3e9d1f1f38a7a3e04d9"
+    },
+    {
+     "path": "orbit/theme-wellness-poster-960.webp",
+     "bytes": 29292,
+     "sha256": "4f255029c1cc5a549242bd3da459a6c179a128240b155fcd372a40071dc3b8b1"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-025",
+   "key": "orbit/theme-guide",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "760849fe-00f9-4e15-aabf-dbf71c2482fc",
+    "videoJob": "9fcc1af9-1d1b-4ebd-86cc-deb589f58a6a"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/theme-guide-desktop.mp4",
+     "bytes": 624189,
+     "sha256": "03632ddf8e291f838835eb406bf362db317093729ecbe2eadea054a6a73c8356"
+    },
+    {
+     "path": "orbit/theme-guide-mobile.mp4",
+     "bytes": 151567,
+     "sha256": "1c47260b03a8168491293215f480bda507ff393327f96ce38234312282ae6153"
+    },
+    {
+     "path": "orbit/theme-guide-poster-1280.avif",
+     "bytes": 40092,
+     "sha256": "6d33de579c7b71eb35337dc6a42a9d944efcc0565f487d3f97f1974fb2526773"
+    },
+    {
+     "path": "orbit/theme-guide-poster-1280.webp",
+     "bytes": 43904,
+     "sha256": "f8da7190aac18e09401f24973b7f7e0d92d16f3e1252ab05382457b1d1f84665"
+    },
+    {
+     "path": "orbit/theme-guide-poster-1920.avif",
+     "bytes": 69975,
+     "sha256": "7ccddaa5716310c37be478feceb5553aa0abd73819ddf28b567026daa6a352f1"
+    },
+    {
+     "path": "orbit/theme-guide-poster-1920.webp",
+     "bytes": 74292,
+     "sha256": "4a00a889a188c881cc5b9b14dc806b8dcabf32938594d33174119e99ba49e4eb"
+    },
+    {
+     "path": "orbit/theme-guide-poster-640.avif",
+     "bytes": 12933,
+     "sha256": "9b94675ea45bc2dcd176429b1b819405e2926cd49638f5d0f8239112abd17784"
+    },
+    {
+     "path": "orbit/theme-guide-poster-640.webp",
+     "bytes": 15176,
+     "sha256": "02e2b6f0e1deca38dd6d132ddca42ad38ae2d8b51fde2905fc32d7926f50e649"
+    },
+    {
+     "path": "orbit/theme-guide-poster-960.avif",
+     "bytes": 25679,
+     "sha256": "8af05f1a3c0ebcc79b05d3721ab7bd81b336abfd5e2f89987d9140d520e11f13"
+    },
+    {
+     "path": "orbit/theme-guide-poster-960.webp",
+     "bytes": 28568,
+     "sha256": "7369b32157559c53d1850f2334ddeef1c4f80a121e1d9b1e16d7beae822778fd"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-026",
+   "key": "orbit/misc",
+   "type": "video",
+   "page": "ヒーロー",
+   "model": {
+    "still": "nano_banana_3 (Higgsfield)",
+    "video": "magi_2 1080p (Higgsfield)"
+   },
+   "source": {
+    "stillJob": "049df8ff-e852-4032-9aff-d7fa78fcc95e",
+    "videoJob": "8578acac-e8e3-4eb5-9b74-66f307a578ca"
+   },
+   "rights": "AI生成（Higgsfield）。人物なし",
+   "files": [
+    {
+     "path": "orbit/misc-desktop.mp4",
+     "bytes": 836505,
+     "sha256": "94700fac0c756525981ffe39509f9d46a2da18f1732cdbfdf4b742f868008a76"
+    },
+    {
+     "path": "orbit/misc-mobile.mp4",
+     "bytes": 215516,
+     "sha256": "c110cafa63901da8209e6e61bfe38764e4e89ce5956ecaf4087bcd021290f5a8"
+    },
+    {
+     "path": "orbit/misc-poster-1280.avif",
+     "bytes": 30334,
+     "sha256": "8968a49b3c6b2cc7b3a9189d97a869172ce33b069df636b0bbbecb216e04a0d9"
+    },
+    {
+     "path": "orbit/misc-poster-1280.webp",
+     "bytes": 32348,
+     "sha256": "d8d8bf62b025dfd91472d25bdbb4f1eab061238ef13d9115a7919bea1acd5736"
+    },
+    {
+     "path": "orbit/misc-poster-1920.avif",
+     "bytes": 52297,
+     "sha256": "6734bd6c49268415b17e7a579ece1c1d91d590ab5c8c3500e1cd0aabcdf08a24"
+    },
+    {
+     "path": "orbit/misc-poster-1920.webp",
+     "bytes": 53788,
+     "sha256": "bcd6bb9b32b9668c716bf9348a17ebf2231751cc96ec5079ab57ffebfc9d8a05"
+    },
+    {
+     "path": "orbit/misc-poster-640.avif",
+     "bytes": 10747,
+     "sha256": "ab1e78a8fd768187a9be56fef657746984dbac9a44593aa012f5cf790608afb9"
+    },
+    {
+     "path": "orbit/misc-poster-640.webp",
+     "bytes": 12620,
+     "sha256": "f32bd04b4abf905443a436a4b320b35bcf37480121b104cca1a29ae29275b9ca"
+    },
+    {
+     "path": "orbit/misc-poster-960.avif",
+     "bytes": 19665,
+     "sha256": "6cd013202f4b9d6d7a083efd62eafde99f7d3b145783228337e7aaa08d2607e8"
+    },
+    {
+     "path": "orbit/misc-poster-960.webp",
+     "bytes": 22250,
+     "sha256": "e72b9da4c11a1173242ecedc39a97a086a1e7f3727474de9ec4cb8f7e0696b6c"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-027",
+   "key": "orbit/sat-cambodia",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-cambodia-poster-1280.avif",
+     "bytes": 60892,
+     "sha256": "01e73d24f045cc66f19291ba381cfd8e7c3880c1612884cbd5e00c5f660e2fda"
+    },
+    {
+     "path": "orbit/sat-cambodia-poster-1280.webp",
+     "bytes": 65024,
+     "sha256": "b9c9b2533f68c1cf65d53f491f63f92a1983ce7cf9839c80456badc23db0ad62"
+    },
+    {
+     "path": "orbit/sat-cambodia-poster-640.avif",
+     "bytes": 18706,
+     "sha256": "a0a0799bd465fcd24736136db8584d9ffaf1d8cb614354cca0cf81156ac82546"
+    },
+    {
+     "path": "orbit/sat-cambodia-poster-640.webp",
+     "bytes": 20570,
+     "sha256": "5d992f25871eef2068b1abb9dbb9295135017f600bc3a249ea9908ea902b919e"
+    },
+    {
+     "path": "orbit/sat-cambodia-poster-960.avif",
+     "bytes": 36924,
+     "sha256": "9a05565fdd2a01f7ffdf188f9bee3136a3c1299325347371756784c3c51b3019"
+    },
+    {
+     "path": "orbit/sat-cambodia-poster-960.webp",
+     "bytes": 40018,
+     "sha256": "37782422695ed7e5e0ed185e779aeeda4f298aeba34d3969655e7a0149d10f30"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-028",
+   "key": "orbit/sat-germany",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-germany-poster-1280.avif",
+     "bytes": 106453,
+     "sha256": "fc735add37e22f31507928c513958c534bc7e95cf9ba40983350ea7edff56b40"
+    },
+    {
+     "path": "orbit/sat-germany-poster-1280.webp",
+     "bytes": 116450,
+     "sha256": "c8aadc8a110dab9f4c80bab57a2c511e210a43c4c862dd315655ea3d214fec91"
+    },
+    {
+     "path": "orbit/sat-germany-poster-640.avif",
+     "bytes": 33516,
+     "sha256": "83ce29248ea9b5713c1580d901425021e4c280ea898277ef22d669c51784227c"
+    },
+    {
+     "path": "orbit/sat-germany-poster-640.webp",
+     "bytes": 40056,
+     "sha256": "d631df049f1410ca209bc362613636faf404bd58d329f866228af62b741b8385"
+    },
+    {
+     "path": "orbit/sat-germany-poster-960.avif",
+     "bytes": 66110,
+     "sha256": "55e843815240eaecb9e354d4f16a657aec879441193fd2872c8f3cc37f61108b"
+    },
+    {
+     "path": "orbit/sat-germany-poster-960.webp",
+     "bytes": 76020,
+     "sha256": "0ff559c06bc132855c183ff01b927d538ad5858fbe71d5de4412a1b6b9d01050"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-029",
+   "key": "orbit/sat-indonesia",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-indonesia-poster-1280.avif",
+     "bytes": 39930,
+     "sha256": "8fe858a713da6c330b0ba7827fc9abe3694feeb7eeeb69d9c221be81ad892674"
+    },
+    {
+     "path": "orbit/sat-indonesia-poster-1280.webp",
+     "bytes": 45312,
+     "sha256": "59439af214780f24da7d54a7f64c327ad0823ad781a13a00e52de5cfd061adcc"
+    },
+    {
+     "path": "orbit/sat-indonesia-poster-640.avif",
+     "bytes": 12770,
+     "sha256": "a49d03894fb19fc365711257db3f103aed357b47b5701f967af4ffa74663b9a2"
+    },
+    {
+     "path": "orbit/sat-indonesia-poster-640.webp",
+     "bytes": 14538,
+     "sha256": "237a8db602773d53a9e7045d61b9324deb49636eda10be67518e4b549deff9ce"
+    },
+    {
+     "path": "orbit/sat-indonesia-poster-960.avif",
+     "bytes": 23658,
+     "sha256": "3c4773133df074af33f0fffd6a8ceed6bb5813cf53615f749571df61f7730e04"
+    },
+    {
+     "path": "orbit/sat-indonesia-poster-960.webp",
+     "bytes": 28042,
+     "sha256": "791a7a815345a7b17f06a937a3479d97852dd6167d2a710e66270636d60c7991"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-030",
+   "key": "orbit/sat-japan",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-japan-poster-1280.avif",
+     "bytes": 55460,
+     "sha256": "1ee19dc876f19410232a8390ba58351b8cb60424e011b441e8e80ecf9255022b"
+    },
+    {
+     "path": "orbit/sat-japan-poster-1280.webp",
+     "bytes": 66234,
+     "sha256": "2a35856720825c60c7006b451a759f02b97bd1f7699faf7aaef6512b468d0e10"
+    },
+    {
+     "path": "orbit/sat-japan-poster-640.avif",
+     "bytes": 17005,
+     "sha256": "4255c9dacf8790c878be3e002ded7bc4662b985c09e9e6b9cb40e0e2265d875d"
+    },
+    {
+     "path": "orbit/sat-japan-poster-640.webp",
+     "bytes": 20896,
+     "sha256": "ac5da43b890be15d00f30649c7a79b94a17b42a0fc37dac12c9bef9a771c7647"
+    },
+    {
+     "path": "orbit/sat-japan-poster-960.avif",
+     "bytes": 33844,
+     "sha256": "487db2971dfa28d362e97f27ec0543f67f4dd79e88302f25c9f0132975d45ac8"
+    },
+    {
+     "path": "orbit/sat-japan-poster-960.webp",
+     "bytes": 40692,
+     "sha256": "6c205d5ca187d3e4ed4fa9506660f4dd1aec50671f18a689c58d68db28284f3d"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-031",
+   "key": "orbit/sat-korea",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-korea-poster-1280.avif",
+     "bytes": 59403,
+     "sha256": "813a617efecbb2996f2aa001f0e7cdf6b574905bec5ad433b99750c5f5f039f9"
+    },
+    {
+     "path": "orbit/sat-korea-poster-1280.webp",
+     "bytes": 75570,
+     "sha256": "0dda790c716ae9896eba478b4f986e8213d5f0f608eb8abc30f671c76a85bc4d"
+    },
+    {
+     "path": "orbit/sat-korea-poster-640.avif",
+     "bytes": 18878,
+     "sha256": "2c4105a93c68d0d7d973dfa88081f65097ee8bff27264eb772771ce565e4b8d3"
+    },
+    {
+     "path": "orbit/sat-korea-poster-640.webp",
+     "bytes": 23996,
+     "sha256": "ec545583cd1cd49a6062203daf5a2b3b28f1ee3d8af79a0b3656ca4d3f2e7460"
+    },
+    {
+     "path": "orbit/sat-korea-poster-960.avif",
+     "bytes": 35413,
+     "sha256": "08c597eb1d837d90fe677b09e607a81bf3562c6250a35ca4a239d07d0834c595"
+    },
+    {
+     "path": "orbit/sat-korea-poster-960.webp",
+     "bytes": 46528,
+     "sha256": "360697bd06c7b2dfe768495e8c11b6927fa9b8ac557f6ef1319927701a98b0ab"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-032",
+   "key": "orbit/sat-laos",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-laos-poster-1280.avif",
+     "bytes": 69542,
+     "sha256": "bd47d03d374b3067aee014a7a843a1a0568ec28bcc6c7749d1952a79deff2966"
+    },
+    {
+     "path": "orbit/sat-laos-poster-1280.webp",
+     "bytes": 69206,
+     "sha256": "23a6a795e8722d9dd7b46c428d569bfb2b48a96f24ca8366a629353be6b4644f"
+    },
+    {
+     "path": "orbit/sat-laos-poster-640.avif",
+     "bytes": 21282,
+     "sha256": "d3dfcd4e21a0accf5881ee40545ac7611d5eab6c5c15cd42d2b56ec608d732d3"
+    },
+    {
+     "path": "orbit/sat-laos-poster-640.webp",
+     "bytes": 22584,
+     "sha256": "dff95e77fc1d58dbf1f3ab7f2f06d6adba269161d8d826001a1fb4a0274318fa"
+    },
+    {
+     "path": "orbit/sat-laos-poster-960.avif",
+     "bytes": 42520,
+     "sha256": "6dbfd8518620fdd8438cabc85ab220cbdbe79600777581434f4216ee95296998"
+    },
+    {
+     "path": "orbit/sat-laos-poster-960.webp",
+     "bytes": 43462,
+     "sha256": "0584ad18e626801ed2df4a98750b5b883a5698a002df3924d08037d2f6154ac4"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-033",
+   "key": "orbit/sat-malaysia",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-malaysia-poster-1280.avif",
+     "bytes": 52388,
+     "sha256": "13cfdb175d8dca6bfab902b7aa3ac0c513397d48ef8f3fae2a9a6be27a8176f9"
+    },
+    {
+     "path": "orbit/sat-malaysia-poster-1280.webp",
+     "bytes": 57480,
+     "sha256": "dbfda5268c83c102749d41b73349d184c70f50ba11641f9e00365e11907202a9"
+    },
+    {
+     "path": "orbit/sat-malaysia-poster-640.avif",
+     "bytes": 17176,
+     "sha256": "d71fd840f842482f7088c76ba26cda4a500274b429c01e7f20f361cf4da394ab"
+    },
+    {
+     "path": "orbit/sat-malaysia-poster-640.webp",
+     "bytes": 18776,
+     "sha256": "efa4ba15a57d6f5e8857aa6de3ec48242ccf2e6fa46d1da0330c79f5cb6511d1"
+    },
+    {
+     "path": "orbit/sat-malaysia-poster-960.avif",
+     "bytes": 32428,
+     "sha256": "64259a49b23b438b909e45f766084d8c6211784fb22efcf05d2fdf1f7411e79d"
+    },
+    {
+     "path": "orbit/sat-malaysia-poster-960.webp",
+     "bytes": 35690,
+     "sha256": "5d7ef0d7523e5e7f0fd65aa40d97d2b5ce40081bc208685c4c7cba3657afadc9"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-034",
+   "key": "orbit/sat-mongolia",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-mongolia-poster-1280.avif",
+     "bytes": 19353,
+     "sha256": "43977586970f675512232a1732b143bcc69c3063972f96a9743d72f5ca467356"
+    },
+    {
+     "path": "orbit/sat-mongolia-poster-1280.webp",
+     "bytes": 14278,
+     "sha256": "510f22ecbadd988fe598e88de422063593b91c27e2f5ba9c2b6a44893d6dadb9"
+    },
+    {
+     "path": "orbit/sat-mongolia-poster-640.avif",
+     "bytes": 5761,
+     "sha256": "a2ffd8046abfaf1f88d7beb692be6791fa8eb606ea4be93699cf1c7dba7957e9"
+    },
+    {
+     "path": "orbit/sat-mongolia-poster-640.webp",
+     "bytes": 4146,
+     "sha256": "0448e22619621c8483f0eaf22ddd521ef4823993a00f0aa7175b6b73699d0304"
+    },
+    {
+     "path": "orbit/sat-mongolia-poster-960.avif",
+     "bytes": 11961,
+     "sha256": "84f7ecce91057c8429f145bc670f83b2935674dd87531569ebdbf9762c35d5a7"
+    },
+    {
+     "path": "orbit/sat-mongolia-poster-960.webp",
+     "bytes": 8422,
+     "sha256": "db617836897b01aaec1ed8c9e9cc5f416c6349202dcb15bd954da7414754faa2"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-035",
+   "key": "orbit/sat-myanmar",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-myanmar-poster-1280.avif",
+     "bytes": 43599,
+     "sha256": "34daf0d5fbfd561ea7cc236c4472211f1da0932b6cf06d90384139e96929629d"
+    },
+    {
+     "path": "orbit/sat-myanmar-poster-1280.webp",
+     "bytes": 41808,
+     "sha256": "39f0f9a153c2e71a309054dc660358b33b3cd91a22761b6ad4f92d93d5111b55"
+    },
+    {
+     "path": "orbit/sat-myanmar-poster-640.avif",
+     "bytes": 13643,
+     "sha256": "1e5ce255dd65adc7ec756cf0c7593a9c06a81687688557da0c6a61a7fecd5215"
+    },
+    {
+     "path": "orbit/sat-myanmar-poster-640.webp",
+     "bytes": 13408,
+     "sha256": "6b6dae2a8a7319fe88b3a240bf3b66827f8a5b04eaf56c8a408500523c759951"
+    },
+    {
+     "path": "orbit/sat-myanmar-poster-960.avif",
+     "bytes": 27037,
+     "sha256": "fa83a3609a7345df3fe5f2518dfa96cd1c06ecd50ef9ae35b00aee806e934c0a"
+    },
+    {
+     "path": "orbit/sat-myanmar-poster-960.webp",
+     "bytes": 25658,
+     "sha256": "e20fd65fe0cd9ffbfbfa17f8ce023284ca5ccd2d570fd4e3c8936e8ff1f871ee"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-036",
+   "key": "orbit/sat-philippines",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-philippines-poster-1280.avif",
+     "bytes": 22127,
+     "sha256": "7c119025baec1e5e49d97571a47fbce20eb75c04d454663cf63a1c68a16af6b3"
+    },
+    {
+     "path": "orbit/sat-philippines-poster-1280.webp",
+     "bytes": 21182,
+     "sha256": "00fef7895dff0a888e0f820cfcadcfff69592106960a4b6b1718e04aa562bb49"
+    },
+    {
+     "path": "orbit/sat-philippines-poster-640.avif",
+     "bytes": 7066,
+     "sha256": "05d75b75dc840af206670eda065e8d0f52688931714983e7823fb74411b90336"
+    },
+    {
+     "path": "orbit/sat-philippines-poster-640.webp",
+     "bytes": 7104,
+     "sha256": "390513d158b4d948d9e5970f724f6492fc13002cd87c333f980d0680f51f3de6"
+    },
+    {
+     "path": "orbit/sat-philippines-poster-960.avif",
+     "bytes": 13502,
+     "sha256": "f657f3cf73cc2344e93bf5d6d74205258d816844959426b34cf2e7a34716662c"
+    },
+    {
+     "path": "orbit/sat-philippines-poster-960.webp",
+     "bytes": 13264,
+     "sha256": "d6eb94380704d2402773d12794825791f05d660153bff4103e805f49d73695cc"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-037",
+   "key": "orbit/sat-singapore",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-singapore-poster-1280.avif",
+     "bytes": 41867,
+     "sha256": "4a06399cc0fe089facaf8c8a98edbf87088f598a540662fd4b1bd41c1f19dc55"
+    },
+    {
+     "path": "orbit/sat-singapore-poster-1280.webp",
+     "bytes": 44704,
+     "sha256": "1a9a9f4790853dad7172a58135bb71fc9c82eb26e5fdf8428dca10589f5d8e4c"
+    },
+    {
+     "path": "orbit/sat-singapore-poster-640.avif",
+     "bytes": 13530,
+     "sha256": "d33293d1e99f574039211f44f89554a63e3216e252e3058c70e632401532b177"
+    },
+    {
+     "path": "orbit/sat-singapore-poster-640.webp",
+     "bytes": 14624,
+     "sha256": "7919de3d5a46fefbcd3387bd4aa3c29a5248d2c2def8233b736d92ecc56a9b01"
+    },
+    {
+     "path": "orbit/sat-singapore-poster-960.avif",
+     "bytes": 25984,
+     "sha256": "890e8674ab826761c03665845d0e894126323080aa713f41cf41f02d3713da98"
+    },
+    {
+     "path": "orbit/sat-singapore-poster-960.webp",
+     "bytes": 27714,
+     "sha256": "d4fe663c62c4984655a7ab2cedf54dafabc0844720ea590f3993a0b829820c16"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-038",
+   "key": "orbit/sat-taiwan",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-taiwan-poster-1280.avif",
+     "bytes": 37256,
+     "sha256": "8d18b721f2ed275003fb0a9edcc45ce725bb535868d47ba4d6d031535d02655b"
+    },
+    {
+     "path": "orbit/sat-taiwan-poster-1280.webp",
+     "bytes": 41832,
+     "sha256": "859893a40082d94ade4c1fdfce71641854bdb127a5bc25efd7ca448c2b032f83"
+    },
+    {
+     "path": "orbit/sat-taiwan-poster-640.avif",
+     "bytes": 11985,
+     "sha256": "b35dabf51b5f89547284a4bf6a7833e8e9c2e9d30f920426471e45bc18a99583"
+    },
+    {
+     "path": "orbit/sat-taiwan-poster-640.webp",
+     "bytes": 14164,
+     "sha256": "e5cb766475a3b7cf6ac1c114b0c97d926a4612bda63fc1d11357c1b44915afc6"
+    },
+    {
+     "path": "orbit/sat-taiwan-poster-960.avif",
+     "bytes": 22178,
+     "sha256": "1b2e3b4341ecbb98167d3ffaf0fc1a3865ffe77f4fac00efda52da7c6fb94860"
+    },
+    {
+     "path": "orbit/sat-taiwan-poster-960.webp",
+     "bytes": 26454,
+     "sha256": "ac71f6a8a912727008018b4b810e7cf5aa6f64f2019d4ccf2941b65092b571ec"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-039",
+   "key": "orbit/sat-thailand",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-thailand-poster-1280.avif",
+     "bytes": 68272,
+     "sha256": "1727f47775686959a3470c2450fc77e1742d713184c4ebf86fefe9f56d2ccd89"
+    },
+    {
+     "path": "orbit/sat-thailand-poster-1280.webp",
+     "bytes": 77306,
+     "sha256": "4726a71a98288895647d7d67c51854216f6332365ec847e7739199c08b986039"
+    },
+    {
+     "path": "orbit/sat-thailand-poster-640.avif",
+     "bytes": 20366,
+     "sha256": "c64102147056d97e141a2a55427c38705b2863118bf0a53ee7395817ec21a822"
+    },
+    {
+     "path": "orbit/sat-thailand-poster-640.webp",
+     "bytes": 23762,
+     "sha256": "c6edae6d3ab69dd7f125d44f6d2f36edb5eb8f090edb62890f0401d4fbcad17a"
+    },
+    {
+     "path": "orbit/sat-thailand-poster-960.avif",
+     "bytes": 41486,
+     "sha256": "c50968cc6e244a1cfb402aa8cdc5c3906abdb3661052881d35d4f4f7ce2fbd6d"
+    },
+    {
+     "path": "orbit/sat-thailand-poster-960.webp",
+     "bytes": 47556,
+     "sha256": "185b3b728728ea26acf3d4600a81969e3ad0557f6fdc388f7f479790b9f57cf2"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-040",
+   "key": "orbit/sat-uzbekistan",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-uzbekistan-poster-1280.avif",
+     "bytes": 52888,
+     "sha256": "c54ded19142e722aa1b2b1587565283af64c559667e6c4d57a2655839df0f75f"
+    },
+    {
+     "path": "orbit/sat-uzbekistan-poster-1280.webp",
+     "bytes": 50918,
+     "sha256": "385f56283f68c3d1e72f69c1add86add007b7f3e6a7b58f9a80253a65cfcba35"
+    },
+    {
+     "path": "orbit/sat-uzbekistan-poster-640.avif",
+     "bytes": 17268,
+     "sha256": "dff5179ee3279f9be81965bcb61e9db805d677902f10a0ca85a502aa86afd6a7"
+    },
+    {
+     "path": "orbit/sat-uzbekistan-poster-640.webp",
+     "bytes": 17374,
+     "sha256": "4ec9851908790088f540f7f0cc2c529712d52713772a52f4b9534fc46c8a8044"
+    },
+    {
+     "path": "orbit/sat-uzbekistan-poster-960.avif",
+     "bytes": 33697,
+     "sha256": "26b2ec5f590e922e564245eafb9c58bb04acee4f6f75eee7ae7b58ebecab2721"
+    },
+    {
+     "path": "orbit/sat-uzbekistan-poster-960.webp",
+     "bytes": 32364,
+     "sha256": "f263935df75524410788c07af836ec060fc248c9b6be01e6040c6ea446bb1f7c"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-041",
+   "key": "orbit/sat-vietnam",
+   "type": "image",
+   "page": "国別ページ「宇宙から見た夜」",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/sat-vietnam-poster-1280.avif",
+     "bytes": 50123,
+     "sha256": "7a24b88e5bed1d4610c045c1da723a0ca984a307888d24ba7d112ed26a29adc5"
+    },
+    {
+     "path": "orbit/sat-vietnam-poster-1280.webp",
+     "bytes": 51582,
+     "sha256": "3122ae7dce7418b5266d059589a5fd624caded10d9e77290e767bca7dad2ff96"
+    },
+    {
+     "path": "orbit/sat-vietnam-poster-640.avif",
+     "bytes": 15636,
+     "sha256": "6a71999f2fc4e00e2b43887c12d7a0d5efaf7ba6cd80ec3dad4c8537930baee9"
+    },
+    {
+     "path": "orbit/sat-vietnam-poster-640.webp",
+     "bytes": 16490,
+     "sha256": "e9bc555f4f98a88e62193152692bd521d78d7b27d34e813381485d5bf1a6b49c"
+    },
+    {
+     "path": "orbit/sat-vietnam-poster-960.avif",
+     "bytes": 30941,
+     "sha256": "ea25bb7090bcd2b742a3be67c14bd7329ca229ee0518c1a9d5cb598fa484f81e"
+    },
+    {
+     "path": "orbit/sat-vietnam-poster-960.webp",
+     "bytes": 31980,
+     "sha256": "e0718e9253dedaa00303140194e42049508ef6fe2a95e81c3440e046564aa0a1"
+    }
+   ]
+  },
+  {
+   "id": "GNG60-042",
+   "key": "orbit/world",
+   "type": "image",
+   "page": "衛星マップ",
+   "source": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps",
+    "title": "Black Marble 2016"
+   },
+   "rights": "NASA Earth Observatory（実際の衛星画像。切り出しと明るさの調整のみ）",
+   "files": [
+    {
+     "path": "orbit/world-1600.webp",
+     "bytes": 91246,
+     "sha256": "c616855d0662f68d13e595cd1ed3918131b919bee6dce4091fcdaa939659fef5"
+    },
+    {
+     "path": "orbit/world-2400.webp",
+     "bytes": 199606,
+     "sha256": "d53f2fe5ebf4836ac6b191272da202fce3331b22cd91fd70530d5f3434256e4f"
     }
    ]
   }

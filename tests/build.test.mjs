@@ -156,7 +156,7 @@ test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・�
 test('エリア・ジャンルのカードとラウンジ紹介には夜景や店内の素材を使う', () => {
   for (const { f, $ } of pages) {
     assert.equal($('.area--art img[src*="/cards/"], .mfig img[src*="lineup-"], .cv--premium-trio').length, 0, f);
-    if ($('.pband').length) assert.ok($('.pband img[src*="banner-premium"]').length, f);
+    if ($('.pband').length) assert.ok($('.pband img[src*="stage-premium"]').length, f);
     if ($('.lline').length) {
       assert.ok($('.lline img[src*="night-live"], .lline img[src*="community-question"]').length, f);
     }
@@ -246,4 +246,15 @@ test('7.0：検索データの話題と種類は、画面の選択肢にある�
   const g = opts('g'), y = opts('y');
   assert.ok(g.size > 1 && y.size > 1);
   for (const p of idx) { assert.ok(g.has(p.g), `${p.u}: ${p.g}`); assert.ok(y.has(p.y), `${p.u}: ${p.y}`); }
+});
+
+test('7.1：話題のパネルの件数は検索データと一致し、立体文字は中身の文字と同じ', () => {
+  const { $ } = pages.find((p) => p.f === join(DIST, 'index.html'));
+  const tp = $('.tp').toArray();
+  assert.ok(tp.length >= 6);
+  for (const el of tp) {
+    const k = new URL($(el).attr('href'), 'https://x').searchParams.get('g');
+    assert.equal(parseInt($(el).find('.tp__n').text(), 10), index.filter((p) => p.g === k).length, k);
+  }
+  for (const { f, $: q } of pages) q('.lx').each((_, el) => assert.equal(q(el).attr('data-t'), q(el).text(), f));
 });

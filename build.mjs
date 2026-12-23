@@ -52,8 +52,8 @@ async function buildFonts() {
   // フォントは font-display: optional（間に合わなければ端末のフォントで表示し、
   // 2 ページ目以降でキャッシュから使う）。表示の遅れとレイアウトのずれを防ぐ
   for (const w of [400, 700]) await take('noto-sans-jp', `${w}.css`);
-  // 見出し用の明朝（Noto Serif JP 700）
-  await take('noto-serif-jp', '700.css');
+  // 見出し用の明朝（700）と、立体文字用の太い明朝（900）
+  for (const w of [700, 900]) await take('noto-serif-jp', `${w}.css`);
   css = css.replace(/font-display: swap/g, 'font-display: optional');
   return { css, interPreload: '/assets/fonts/inter-latin-400-normal.woff2' };
 }

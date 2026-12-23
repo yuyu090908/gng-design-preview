@@ -9,7 +9,7 @@ def go(f):
     n=f[:-4];im=Image.open(R+f)
     if n.startswith('cut-'):
         im=im.convert('RGBA');a=im.getchannel('A').point(lambda v:255 if v>40 else 0);b=a.getbbox();im=im.crop((b[0],b[1],b[2],im.height if b[3]>im.height-40 else b[3]))
-        if n=='cut-japan': im=im.crop((0,0,im.width,int(im.width*1.62)))
+        if n=='cut-japan': im=im.crop((0,0,im.width,min(im.height,int(im.width*1.62))))
         for w in(420,760): sv(im,n,w,80)
         return n,im.size
     im=im.convert('RGB')

@@ -1,5 +1,5 @@
 {
- "version": "7.1",
+ "version": "7.2",
  "generated": "2026-12-22",
  "note": "映像・写真素材の台帳。素材は src/media/<種類>/ に置き、ビルド時に各ファイルの SHA-256 を照合してから dist/assets/media/ に書き出す。",
  "encoding": {
@@ -6470,13 +6470,13 @@
    "files": [
     {
      "path": "g7/cover-bar-1-480.webp",
-     "bytes": 12932,
-     "sha256": "eb1b765b08187e49f05fe4a9e3dc3a69711b0e931f0f832fdb220f091970e779"
+     "bytes": 18306,
+     "sha256": "b5da5138fd03dfb1b4de5079c00abcfe7e445b1523c8f68606f5eeb5d99af4a8"
     },
     {
      "path": "g7/cover-bar-1-960.webp",
-     "bytes": 30596,
-     "sha256": "2f77318a4dcdd9dd5e033e9dcacb3f16741ea8274c6fc641957959c2bd397c5e"
+     "bytes": 43280,
+     "sha256": "58646a9d40450f12165357fce6a9998bbe394ba8a8b160346003ad17e562a930"
     }
    ]
   },
@@ -6510,13 +6510,13 @@
    "files": [
     {
      "path": "g7/cover-bar-3-480.webp",
-     "bytes": 11522,
-     "sha256": "458f4dd88768b1cbfab4ad1368ea559a272ca555d5c2246c08ca811b5ec7cc44"
+     "bytes": 13590,
+     "sha256": "03129c7959daa0ab705bfa345b86d5f3d698b8d4392907801b3f34ee25d51940"
     },
     {
      "path": "g7/cover-bar-3-960.webp",
-     "bytes": 29110,
-     "sha256": "09f7b741a0a51d55928abf65987a0a4486c2f0a530b188d789766c8a8d290911"
+     "bytes": 32630,
+     "sha256": "c6581023de157b3e12552f664b5f08d2938cfdd57e60d485f343f4d30c0e8276"
     }
    ]
   },
@@ -6530,13 +6530,13 @@
    "files": [
     {
      "path": "g7/cover-bar-4-480.webp",
-     "bytes": 14286,
-     "sha256": "e852b4a799ae701562b54f2c4e0fd2c170dc9563cf1350adbb8a7329d51e93a7"
+     "bytes": 20064,
+     "sha256": "4451a9f2c0161769f1a305cd2a9be551aa110ce2fcb899ba0e96d32e1bb314e6"
     },
     {
      "path": "g7/cover-bar-4-960.webp",
-     "bytes": 33258,
-     "sha256": "e57aed62cdbc6970b3154594e416c50c3157c21a9c6998db8487c56da6e74222"
+     "bytes": 48236,
+     "sha256": "6761709b2e506bd7855f59a511e1c62a489119dd78b57c0efb2e8e08de0ef352"
     }
    ]
   },
@@ -6550,13 +6550,13 @@
    "files": [
     {
      "path": "g7/cover-bar-5-480.webp",
-     "bytes": 9282,
-     "sha256": "0eee2a748a87799e87676984d37ed577d96a80cf1758ae4d1d6f50f0ba1513b0"
+     "bytes": 10142,
+     "sha256": "23e721e44f57652afdc2e4b12d9964681d26db90dd993f60b5c544fbd7936e33"
     },
     {
      "path": "g7/cover-bar-5-960.webp",
-     "bytes": 24334,
-     "sha256": "98dfea2f005b76a40ff0306ed1301fd1267e5eb1cd7f9211649da09230559857"
+     "bytes": 25054,
+     "sha256": "b32cffdb4a67014aba74e648cbc7ae9190ba4435d60ed573b1b61bcd73d7f71d"
     }
    ]
   },
@@ -6570,13 +6570,13 @@
    "files": [
     {
      "path": "g7/cover-bar-6-480.webp",
-     "bytes": 18674,
-     "sha256": "741f72ba2c6ffb00b1a08f93c40e2228d2869ea1396e6b34e7c3017111f15bc7"
+     "bytes": 22594,
+     "sha256": "cc4b785e71dc9ae02eb839f61f6cdd9c7bafa9e1f743d9276c5d2ba2aa5036c8"
     },
     {
      "path": "g7/cover-bar-6-960.webp",
-     "bytes": 45476,
-     "sha256": "35845e9b4ad49fb7086c4ef71785289e9c12139f899c897619b857a6c3e06f53"
+     "bytes": 54374,
+     "sha256": "74ea7cd373aeed3b229e636b1d92788e078881be0b04e219af4656aea7708b37"
     }
    ]
   },
@@ -6590,13 +6590,13 @@
    "files": [
     {
      "path": "g7/cover-barber-1-480.webp",
-     "bytes": 12982,
-     "sha256": "0bbc4c2db593652c960008689840f371fcb706063efad8f7be82d15030324319"
+     "bytes": 16796,
+     "sha256": "b717816432b443164797e20793bc31c1239ac493bda9f5213e325c02ae578c6f"
     },
     {
      "path": "g7/cover-barber-1-960.webp",
-     "bytes": 29598,
-     "sha256": "199b9341c6e5a1a65beb62f1e013528d53c2941f12822db808a99cdf0ec6f57d"
+     "bytes": 41506,
+     "sha256": "80ee1ee915e9a40c18ea95d2ce3440270377d3b08a96ca6209a813623bfca713"
     }
    ]
   },
@@ -6630,13 +6630,13 @@
    "files": [
     {
      "path": "g7/cover-cabaret-2-480.webp",
-     "bytes": 7808,
-     "sha256": "d759a1b5da94f36a5d0671869031691757eb4fc67fd0a5fd51e12517ee353d94"
+     "bytes": 17642,
+     "sha256": "cfa901f9a7b01dd69407506c167810645d2cc9b359ec093266bd27fe3682037d"
     },
     {
      "path": "g7/cover-cabaret-2-960.webp",
-     "bytes": 19078,
-     "sha256": "2ba7b9cf3307e9e16e115f303aca72e33828fa04941544aff3120fa3728b1ce5"
+     "bytes": 45672,
+     "sha256": "16a6e3c6f7c054871a0151b254c0e220bb02f8b9d6c38daeea794d60641801d9"
     }
    ]
   },
@@ -6650,13 +6650,13 @@
    "files": [
     {
      "path": "g7/cover-cabaret-3-480.webp",
-     "bytes": 11016,
-     "sha256": "8d2b4d11b2430aa67ccdbe416b977ba6758da8b2860fa60e3bc67de758070500"
+     "bytes": 24672,
+     "sha256": "25a418cdae4419a78f282e5f41a0afbc327d55b9ee77e9cc00a03b8f6d9beaa0"
     },
     {
      "path": "g7/cover-cabaret-3-960.webp",
-     "bytes": 28448,
-     "sha256": "f4bc0bdc57efb890c851aab821e21a87fa9baa9f1b58bb4b92071b347aa2ffd0"
+     "bytes": 64726,
+     "sha256": "d2d4f8f3c1141df13b693e4d2e2e2d8dcc5eb3f51d00b7077f510decb4fb2b4d"
     }
    ]
   },
@@ -6670,13 +6670,13 @@
    "files": [
     {
      "path": "g7/cover-cafe-1-480.webp",
-     "bytes": 7558,
-     "sha256": "a6ec8bc688837b9242fb73b3f851a8b9a10d75a88ed484f9a91f860cc7c89bee"
+     "bytes": 8682,
+     "sha256": "dd58140645e9c7d0f4cc1458c48ce6ff05de25b58946fbdcec612ff8e2a9fafb"
     },
     {
      "path": "g7/cover-cafe-1-960.webp",
-     "bytes": 19394,
-     "sha256": "2f0b064ad6fb17c9234f562f95b784a5431b6cb89d2b21972939a4d60caec778"
+     "bytes": 19738,
+     "sha256": "d7569abd7ad7a11426d7a1e869e237421311ba7abc4b97da3cd6ae2ac466b842"
     }
    ]
   },
@@ -6690,13 +6690,13 @@
    "files": [
     {
      "path": "g7/cover-city-1-480.webp",
-     "bytes": 8122,
-     "sha256": "43c61395e752b13a07dbf869fab8d6b927ee2510d0029a2a604ff05051d7983f"
+     "bytes": 20134,
+     "sha256": "a73d1d073c96be5ff3d98e0ecc27d12e92c89103a315f9d7670ff3794f77e957"
     },
     {
      "path": "g7/cover-city-1-960.webp",
-     "bytes": 19322,
-     "sha256": "32cb271217634a8f25d393e59c311bc1e9fca2be556f8ab8d2c3081689269dbb"
+     "bytes": 46720,
+     "sha256": "a365cddd0352f4a6049d0462eff5096f3d1660a30c1d7e915445daf7463c6d66"
     }
    ]
   },
@@ -6710,13 +6710,13 @@
    "files": [
     {
      "path": "g7/cover-city-2-480.webp",
-     "bytes": 13048,
-     "sha256": "bd11c2e6d0f22692aa7ca3d72b61a4cdac8b084aba5001082dfbec5c68f2be4e"
+     "bytes": 15762,
+     "sha256": "01b27c37480671636d0029e639826e4675d0e2515308b28e81025db7024cea18"
     },
     {
      "path": "g7/cover-city-2-960.webp",
-     "bytes": 29736,
-     "sha256": "482bc3db9debcaf794f51c6fde365bfb52c9b62c504617f87c8f75dac5598032"
+     "bytes": 37874,
+     "sha256": "22872f81213e6d9bda531c41d51d36494c4e565575e33700571bdbc9035b128c"
     }
    ]
   },
@@ -6730,13 +6730,13 @@
    "files": [
     {
      "path": "g7/cover-city-3-480.webp",
-     "bytes": 12648,
-     "sha256": "04a3059721b6c12058d1c5f5398a2b562cb58f70be3079cbf74b8612381b1eb2"
+     "bytes": 20590,
+     "sha256": "9e577f4cfbad85680c4f96783e4e6381684fb183630ee8415cd27f60dde62197"
     },
     {
      "path": "g7/cover-city-3-960.webp",
-     "bytes": 30540,
-     "sha256": "d7b7dfc248748b24f14815bdd32fa77011bc4e2d2fc82fe428872fdc466b7685"
+     "bytes": 55550,
+     "sha256": "0cdba5da853db2041225e01c5fb0388e1cb4ea393fbd60c0b09f947016d6b3e2"
     }
    ]
   },
@@ -6770,13 +6770,13 @@
    "files": [
     {
      "path": "g7/cover-city-5-480.webp",
-     "bytes": 12704,
-     "sha256": "6af4fb612884124bc87224a67b35c47f32fd4aabbb71cf9836d9a5a42e515702"
+     "bytes": 22568,
+     "sha256": "4f5b78b5b6ad9cfe8713dd3cb08d9bff5880ebbf4a682b424afd4fd16292f87f"
     },
     {
      "path": "g7/cover-city-5-960.webp",
-     "bytes": 31434,
-     "sha256": "0404cf159647c13752b151842c39e65aab661880ae300dee133f818221d89c38"
+     "bytes": 55876,
+     "sha256": "18a812213cfce761f46184a2bfc973b7bb2d7c4645874b8981257ce8c4f95d3a"
     }
    ]
   },
@@ -6790,13 +6790,13 @@
    "files": [
     {
      "path": "g7/cover-city-6-480.webp",
-     "bytes": 12532,
-     "sha256": "b478a9eaa98bd7cd6d38011503ca52c5a752835c8150d6b3199f5c4be1c2f13c"
+     "bytes": 15370,
+     "sha256": "9136331a944dca80bd33ed2333b9e2c548db8ab49a2d501bb655985ef53225a1"
     },
     {
      "path": "g7/cover-city-6-960.webp",
-     "bytes": 28522,
-     "sha256": "b307ba8c35d8bbee1cefcc767725f411032b5dbd12d47fbca563ad22dca284dd"
+     "bytes": 35472,
+     "sha256": "72474c61df5c2ce6d69adbdfcd7ec60ce57fcabaa3fadafdd91d9a8329834902"
     }
    ]
   },
@@ -6830,13 +6830,13 @@
    "files": [
     {
      "path": "g7/cover-city-8-480.webp",
-     "bytes": 10308,
-     "sha256": "bc0f2739e48e9282210bf4e24d5510f7f5269efac8e85ad4cc503131d1e6fd10"
+     "bytes": 16576,
+     "sha256": "b16080c85bcf490e93e35785a64cd06284f725f3a6e2ef62b25fccdb77cf6b34"
     },
     {
      "path": "g7/cover-city-8-960.webp",
-     "bytes": 24746,
-     "sha256": "adb4892a99b6adfaca22901a8b03142a81358b10838cc771bcf8f601b1eb6199"
+     "bytes": 40650,
+     "sha256": "7ee3266a938a0b1756d94f2e94b1e1ffbea6b7fb3aa76c3bdf1a4f780c3a31e6"
     }
    ]
   },
@@ -6850,13 +6850,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-1-480.webp",
-     "bytes": 7336,
-     "sha256": "0aec43d42cf924cd960f3f7bb57e68561163efe545dd249bc98f2ccc6ba241ec"
+     "bytes": 7866,
+     "sha256": "887b4f1aee23304370b015b9341b274d0aa40eb81433968ba45ceb905b8855c7"
     },
     {
      "path": "g7/cover-delivery-1-960.webp",
-     "bytes": 16712,
-     "sha256": "075d21c8c41cc1b02e6f2a670219db4a9e3c1a7025f68e99def8b1a59f6f70a5"
+     "bytes": 18362,
+     "sha256": "a27e0e232e4865287ec8b66c9b3b1e68bd611533f6e31a6d5082abc63509b13b"
     }
    ]
   },
@@ -6870,13 +6870,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-10-480.webp",
-     "bytes": 12152,
-     "sha256": "54735734fd9556157dc165937c3a5b2242deff04260dccc2532fb7b59298d123"
+     "bytes": 11242,
+     "sha256": "de015fe968cb749b05de5125eba195f77a8c15248bb851596483556ead325d6f"
     },
     {
      "path": "g7/cover-delivery-10-960.webp",
-     "bytes": 28642,
-     "sha256": "043f47fe2d199569455e97cee975eacbec681c1201a7efec91b6e7e884f66858"
+     "bytes": 25834,
+     "sha256": "e60598895ead4005ecc200ece4cffdffef095921ea1f92a4f41572b81041243c"
     }
    ]
   },
@@ -6910,13 +6910,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-12-480.webp",
-     "bytes": 12556,
-     "sha256": "9a6831574fbefb3a241721d4e46640c3afaec88d3a3ba68a73f4f5b3d606e6b9"
+     "bytes": 14866,
+     "sha256": "2beda458598a862f664584235564fe46baf7d8106b14ac6b585b50032d361649"
     },
     {
      "path": "g7/cover-delivery-12-960.webp",
-     "bytes": 32052,
-     "sha256": "6c6ac45c9559ea5e74f9685f302bb992ee27bbda812501a1de814c9f941af815"
+     "bytes": 38534,
+     "sha256": "5282eb375609ea76ff194c95add44611eef3c0b37cb64ee8b8b7540143d439ec"
     }
    ]
   },
@@ -6930,13 +6930,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-13-480.webp",
-     "bytes": 15148,
-     "sha256": "752a817948ae39a674ac1d2acb9a1d0193b8b2c4d93a32ef88189adf620ecb51"
+     "bytes": 14914,
+     "sha256": "226ee98e7ca159dcba24219af72970d3684bd1ca7800a35b780dacedcd6e7fa6"
     },
     {
      "path": "g7/cover-delivery-13-960.webp",
-     "bytes": 36688,
-     "sha256": "a44e0ecb7a609ae926bbe14d904bdfd485af2a3864e150cd57d3998b9ebea094"
+     "bytes": 37244,
+     "sha256": "6734d1e203444cdf4fa2da964809bbb8336abfbf38b2668d539f14ee85de86e3"
     }
    ]
   },
@@ -6950,13 +6950,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-14-480.webp",
-     "bytes": 27162,
-     "sha256": "27ac3b7e4eacc5f4b214ecf1a64514e148fb5827288c699e8ffafef69e995044"
+     "bytes": 37264,
+     "sha256": "c893fdbe678dce17da1146ba649874917719cd10578d0d88e88f166eb8f54b39"
     },
     {
      "path": "g7/cover-delivery-14-960.webp",
-     "bytes": 63800,
-     "sha256": "f10342f57666c6afc9a8d6e41d896ccab4c877a4a10bdc9041a206f683eff25b"
+     "bytes": 99010,
+     "sha256": "f4a0c26b5360dbd6e62df84a29ba7021f9e4c4398c8700ecf0866cfeea796e46"
     }
    ]
   },
@@ -6990,13 +6990,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-3-480.webp",
-     "bytes": 10506,
-     "sha256": "6465c987ba26cbb7e9282b5b624d6b427c9cd48c4cca3c88f2e1aacf87b058f1"
+     "bytes": 16078,
+     "sha256": "81d0ba03939d41925724f20c4f7d59f651d43ab62a83ba6d8b824715256323cb"
     },
     {
      "path": "g7/cover-delivery-3-960.webp",
-     "bytes": 23668,
-     "sha256": "08509a512572c794dc79dc1baf466bf26c776bc67f834cb9e9d8684d3253b20e"
+     "bytes": 37552,
+     "sha256": "86ac255a848ffaf93447c4f872b9d2a89a4c06da16a23686e4fcf769334591fb"
     }
    ]
   },
@@ -7010,13 +7010,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-4-480.webp",
-     "bytes": 8274,
-     "sha256": "b8c8281b39538b3b794dd304ff7b194bf1aaa0f297f1d79f6b5acb49bf30f5cd"
+     "bytes": 16368,
+     "sha256": "4b627df99bd5baa19184d348adf839b4e68909be70ab2e5f476c78b35b0f341a"
     },
     {
      "path": "g7/cover-delivery-4-960.webp",
-     "bytes": 19706,
-     "sha256": "929905019cfa44a57d0a5894e575ea5430a8fb9c911ce206a6e8a22e7bd2fc83"
+     "bytes": 38814,
+     "sha256": "a7f2e9a755b3a8234aed2b9eb4e7909342ca5fe1e93cf54bf9949e7e629c7469"
     }
    ]
   },
@@ -7030,13 +7030,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-5-480.webp",
-     "bytes": 12280,
-     "sha256": "cc8efdcd1bb94f2efecc41bb4dbc8fed868583553e28c7f7bf05fc351756468a"
+     "bytes": 13350,
+     "sha256": "d75ffb97b97cb9f162931fb312133b6597f017bcb381820fe2cb517bfaf7a00b"
     },
     {
      "path": "g7/cover-delivery-5-960.webp",
-     "bytes": 30610,
-     "sha256": "c16edacbb7dfa9c38a398b038f99f4fe0f5f8082ba07b7053b260b37a2da016c"
+     "bytes": 32730,
+     "sha256": "17a4554fc8c24faeffefa80fa6ca176cd94c1caa00df16b0086483c05eb32be0"
     }
    ]
   },
@@ -7070,13 +7070,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-7-480.webp",
-     "bytes": 13592,
-     "sha256": "943d84e0aec27b193ff137baf3a43e6ef203989a64a6bd68fc2b7d099d1a3462"
+     "bytes": 9760,
+     "sha256": "5f06f2723c93f794f008e078a3b27d2965dc39915eabdefa0df96890a2de193f"
     },
     {
      "path": "g7/cover-delivery-7-960.webp",
-     "bytes": 32930,
-     "sha256": "a46a183d4d579b46bcb6504fe642e4b148483f49cb6aab71eab41ce4f650172f"
+     "bytes": 24316,
+     "sha256": "919a877198a16cfae59b61a26e851d103a353458c62db4f6a32f3c4a14ab9a86"
     }
    ]
   },
@@ -7110,13 +7110,13 @@
    "files": [
     {
      "path": "g7/cover-delivery-9-480.webp",
-     "bytes": 8708,
-     "sha256": "6d3e84497cfa6ac7b13f59e22385083aaa55e43ed60727a7b1b430e9ccc70997"
+     "bytes": 17518,
+     "sha256": "768125539dfb17b57f218019fa9f75e00b24c25458d718374b5c7211cc40c4b1"
     },
     {
      "path": "g7/cover-delivery-9-960.webp",
-     "bytes": 20832,
-     "sha256": "902e9cda894529bd0f3624b3cb87b752fd4b4d7ba49ae6bbcf3b07f806023799"
+     "bytes": 41422,
+     "sha256": "888a991b6ae1d8da7483f5c3e7de92f10a56e65a591c55bd58d15b87a445abd4"
     }
    ]
   },
@@ -7130,13 +7130,13 @@
    "files": [
     {
      "path": "g7/cover-encounter-1-480.webp",
-     "bytes": 9920,
-     "sha256": "3750d22cfa1a8e5372c9a17b4079e4ad2457a7333c2e1b1a1f96c686f46f2e4f"
+     "bytes": 10244,
+     "sha256": "fa5c4fe029ab39230d47bd1305998898222a78e4f00bb9aaf105823ee922200a"
     },
     {
      "path": "g7/cover-encounter-1-960.webp",
-     "bytes": 22988,
-     "sha256": "9ab7ea974419a75cefbd9a7d5c14f2b6820d202bd6ac2fa4f848875a2ce6f0d7"
+     "bytes": 24334,
+     "sha256": "f732ec34e1d3f92e3ae80785aef8e7b0ed2190e1f62bfc2ebf0a2d19b6672733"
     }
    ]
   },
@@ -7150,13 +7150,13 @@
    "files": [
     {
      "path": "g7/cover-encounter-2-480.webp",
-     "bytes": 7404,
-     "sha256": "6435763330a6bc38f946be9f9ec93c6d9e65f8a90afda4eab5e89d029c882b86"
+     "bytes": 12366,
+     "sha256": "e3337b36a6ce7681bc757f591aec7ad38029b0715127ba8f5bffe33d502264fa"
     },
     {
      "path": "g7/cover-encounter-2-960.webp",
-     "bytes": 17644,
-     "sha256": "ecfea6c174337931a28bf774de9fbb8766962209e6bc9c79ff497ebc16d8891a"
+     "bytes": 29526,
+     "sha256": "059df480947bf0008ccf40a6d977d9079b554a45627f67a7e2ef998763d3ebe1"
     }
    ]
   },
@@ -7190,13 +7190,13 @@
    "files": [
     {
      "path": "g7/cover-encounter-4-480.webp",
-     "bytes": 8420,
-     "sha256": "f156b84634ec3af5fe623436c04304d68a2d4b05049b9d94cd248e089890497f"
+     "bytes": 13804,
+     "sha256": "c16d8bc2b819647511e46ccbc5856ba48dd35426baf707f14e215be58039d677"
     },
     {
      "path": "g7/cover-encounter-4-960.webp",
-     "bytes": 21550,
-     "sha256": "0697321888949552158e3a126c76b98a76bc40c990ce037ed5550c2e25e2697b"
+     "bytes": 37564,
+     "sha256": "9c0b932dae9ab4f578a9e981b9aa4a5ac58cd9e025e62d5463891946d89bf0d5"
     }
    ]
   },
@@ -7210,13 +7210,13 @@
    "files": [
     {
      "path": "g7/cover-encounter-5-480.webp",
-     "bytes": 9152,
-     "sha256": "18f982e88ddf6ab55a6d0926b29536365544cd00a1caba1cb18e9b1550a1f739"
+     "bytes": 22490,
+     "sha256": "d1a7a3b61ab4e6345ac9470c63906a72bf83f304ba27b4668c9d8898b1e6c51f"
     },
     {
      "path": "g7/cover-encounter-5-960.webp",
-     "bytes": 20832,
-     "sha256": "10596f6c9c706e1a06fc3b2325add06e244bb1a0c279cd9a96eeda8037c67831"
+     "bytes": 53652,
+     "sha256": "77103b9f779a1723f749a057da364c8cb80173bac975b23dadf54f84cd8b4d5d"
     }
    ]
   },
@@ -7230,13 +7230,13 @@
    "files": [
     {
      "path": "g7/cover-encounter-6-480.webp",
-     "bytes": 16056,
-     "sha256": "7eba65f1dd268a5dbf406e5cf34931573eabfaa176420c8d28e79dd4688cc98d"
+     "bytes": 15852,
+     "sha256": "19ea4ae1ac837f7b1280498b3bfac095723d9529a742cb614d3ec4795e234573"
     },
     {
      "path": "g7/cover-encounter-6-960.webp",
-     "bytes": 38834,
-     "sha256": "6b95d3103a18ecb1eae3ac38a227374d9a885eb257b3766b7f7bcd0d1613873a"
+     "bytes": 39016,
+     "sha256": "d8b332638e3d5fa8b2ea1a51bf3a76e937ccd66f9f3417cb80c59fa2de406d5b"
     }
    ]
   },
@@ -7250,13 +7250,13 @@
    "files": [
     {
      "path": "g7/cover-escort-1-480.webp",
-     "bytes": 11474,
-     "sha256": "a336a084f88002b81b7f14c9529cca0d2315a924620039235c4743328669dbd8"
+     "bytes": 14306,
+     "sha256": "6667db2b4462d9c61615e5d6c9e1a437ba11eadb3c6dcd24c138d6818f2b4ad0"
     },
     {
      "path": "g7/cover-escort-1-960.webp",
-     "bytes": 26118,
-     "sha256": "e3efbde26d4a52a965790e97e9710b0796747863049c5b14cb704ec3438a00c6"
+     "bytes": 32978,
+     "sha256": "474ecc1b68dd53a177eaf8724f9034f743c945b7537fe46d862619955578afe7"
     }
    ]
   },
@@ -7290,13 +7290,13 @@
    "files": [
     {
      "path": "g7/cover-escort-3-480.webp",
-     "bytes": 12176,
-     "sha256": "f7fc646743a219f1ec3bb258d5f083ecba210b2419505770049907fda22323b5"
+     "bytes": 20492,
+     "sha256": "57ba20aa86d302e9aa052adc0f28ade3bcf1c7c4ecb065a7c2749e1d9b1611ba"
     },
     {
      "path": "g7/cover-escort-3-960.webp",
-     "bytes": 30572,
-     "sha256": "fa3839e88dace5ec46fd817210d5bddadec6da2d0b3436c49384fbaa475fb7a7"
+     "bytes": 52412,
+     "sha256": "d98e79db3b3398257b5b9799745353f14e82317c8c99f7e09d71d343a72a9568"
     }
    ]
   },
@@ -7330,13 +7330,13 @@
    "files": [
     {
      "path": "g7/cover-escort-5-480.webp",
-     "bytes": 11946,
-     "sha256": "22fd1da3b935977ed0f1d8385b2c35334b56e5dce075f62520ff73ecf74b39ec"
+     "bytes": 21186,
+     "sha256": "5126028b5bf3ac8764d088aea6072e0c14de2fefc4105e6743def2a108dbc5af"
     },
     {
      "path": "g7/cover-escort-5-960.webp",
-     "bytes": 27454,
-     "sha256": "0487b18659aed0a9dc093128fb29501f0d7b8004400e7b74042713bb8942bd09"
+     "bytes": 50448,
+     "sha256": "71bc06368f72f2edb4f04eb77c024e6ed8e0fe5f1d877ed06e5ea2b048d1482c"
     }
    ]
   },
@@ -7350,13 +7350,13 @@
    "files": [
     {
      "path": "g7/cover-ktv-1-480.webp",
-     "bytes": 10374,
-     "sha256": "1e1a1622bcef39a4301fb5c26455ca2077f0f2eaf801941856013a6456b48705"
+     "bytes": 12644,
+     "sha256": "dc97b9e4eb344983bfc76ca362ed5c5ccf05ee7054e12e76bb214d4b0ec221a2"
     },
     {
      "path": "g7/cover-ktv-1-960.webp",
-     "bytes": 28724,
-     "sha256": "6dbad6426a0c42f03065d3ac5523879933c50b6589826e898c8c66461da64500"
+     "bytes": 35436,
+     "sha256": "7dd1eab364f90a7ecec1dd1f08e4b0c62a670964e5cae09f7d9830bacb69b04a"
     }
    ]
   },
@@ -7390,13 +7390,13 @@
    "files": [
     {
      "path": "g7/cover-ktv-3-480.webp",
-     "bytes": 8508,
-     "sha256": "d0a09d116665ee906e82db7624c5b30b0db825c661b06bee8e1515250405614f"
+     "bytes": 13172,
+     "sha256": "c79e2a254ff843b9ab77b97f9e632945bdefaa7d2a1b07d7daab9575f9d5afd0"
     },
     {
      "path": "g7/cover-ktv-3-960.webp",
-     "bytes": 23210,
-     "sha256": "14be0e4646739c1da4d318f02e309a9b83d9f5c611b71bbd4d48612dc7ef0942"
+     "bytes": 38966,
+     "sha256": "cd4683589cde39313b24c84b2e4a24022d20949010a9a1ceb3093e1ec0342e88"
     }
    ]
   },
@@ -7410,13 +7410,13 @@
    "files": [
     {
      "path": "g7/cover-ktv-4-480.webp",
-     "bytes": 11444,
-     "sha256": "c73271bc69914593d061381da591c1029b0f93c6ac16abbfc9c560400b811cf4"
+     "bytes": 16510,
+     "sha256": "b12aa2d8c4081169d8f9d24a7ee7db0b0d8959e22f10e65ba802aea844099e9a"
     },
     {
      "path": "g7/cover-ktv-4-960.webp",
-     "bytes": 27252,
-     "sha256": "b3cf0b1af5f4edd793bafcb4c9ced5b65bb8d749f2ae86515ed74152b508a3cc"
+     "bytes": 44614,
+     "sha256": "44d270ba5d62fbfb5f9e0f0d8a58a225efaaab6c904c869d3200edcf83442e4c"
     }
    ]
   },
@@ -7430,18 +7430,58 @@
    "files": [
     {
      "path": "g7/cover-ktv-5-480.webp",
-     "bytes": 22568,
-     "sha256": "8347b8c2e043e834b9a07477725dbedb41117c85cbb1abd156f18ff49b840bd5"
+     "bytes": 19914,
+     "sha256": "27be2a9f1d4e751a2887fd1958cf911ab19a0e6da60b2ba4d81a22f53e3012ec"
     },
     {
      "path": "g7/cover-ktv-5-960.webp",
-     "bytes": 62622,
-     "sha256": "93008a51aabf92f55978d19c441ec2de087409dbaf1a526d4326ffe9ad1f5004"
+     "bytes": 51512,
+     "sha256": "7abaa639a1886848b3061b1b9dcadb3bedfbceeefbe4b1c215a1bda6a5cd8f88"
     }
    ]
   },
   {
    "id": "GNG70-050",
+   "key": "g7/cover-lounge-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-lounge-1-480.webp",
+     "bytes": 21994,
+     "sha256": "62da013a7ee3584caf735d060fa339b945c2de3a5f98112025058db78727c306"
+    },
+    {
+     "path": "g7/cover-lounge-1-960.webp",
+     "bytes": 57102,
+     "sha256": "eec54fa715803a79dc593edbd62b8fc98e09897f4fea1d6ae561d6f55fb4a4c0"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-051",
+   "key": "g7/cover-lounge-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-lounge-2-480.webp",
+     "bytes": 14506,
+     "sha256": "6992f67f57c15e14fac504f613043cc6a4c31eb4a5355651400f503713a6647e"
+    },
+    {
+     "path": "g7/cover-lounge-2-960.webp",
+     "bytes": 33586,
+     "sha256": "e4c1049e6575513f8122967e093b5d4a4cf8bcce3744bc9a7c1a119bc6fc18de"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-052",
    "key": "g7/cover-massage-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7450,18 +7490,18 @@
    "files": [
     {
      "path": "g7/cover-massage-1-480.webp",
-     "bytes": 11268,
-     "sha256": "281fd3d7c8e2deda1ca0f8f51d0f9a86c4ec5e5fd487dd8c9a96f88e0601648c"
+     "bytes": 9782,
+     "sha256": "6ffe7646c6f6790e7708467bc259f7955d139b48fc4e5ed53deca78cde82d92d"
     },
     {
      "path": "g7/cover-massage-1-960.webp",
-     "bytes": 25920,
-     "sha256": "90a354fba6d8e171775ee7c614f73771c9c4542c3624e6950a20ec986d5287b8"
+     "bytes": 23206,
+     "sha256": "363851ad462136129967dbf94291b538e02945403a1048d56bfb0d85abe89891"
     }
    ]
   },
   {
-   "id": "GNG70-051",
+   "id": "GNG70-053",
    "key": "g7/cover-massage-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7481,7 +7521,7 @@
    ]
   },
   {
-   "id": "GNG70-052",
+   "id": "GNG70-054",
    "key": "g7/cover-massage-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7490,18 +7530,18 @@
    "files": [
     {
      "path": "g7/cover-massage-3-480.webp",
-     "bytes": 9230,
-     "sha256": "e986bb16f2bbe6211b0b3d717acd10aa33a89ebf96585b3c7f3082382b47fc29"
+     "bytes": 13744,
+     "sha256": "d89d6c5984bc3e223e01a843ed436e049acf34fa86496f92c77fbfc0e61a0ad6"
     },
     {
      "path": "g7/cover-massage-3-960.webp",
-     "bytes": 22022,
-     "sha256": "33888d7563e0b7fb7b1306ce730edd42593dd60f56deaef585bdd9b3c09b90fa"
+     "bytes": 34690,
+     "sha256": "830f05756239b69b821a4b1caa244098fe92f641b6c144e366476c82d143cc29"
     }
    ]
   },
   {
-   "id": "GNG70-053",
+   "id": "GNG70-055",
    "key": "g7/cover-massage-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7521,7 +7561,7 @@
    ]
   },
   {
-   "id": "GNG70-054",
+   "id": "GNG70-056",
    "key": "g7/cover-massage-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7530,18 +7570,18 @@
    "files": [
     {
      "path": "g7/cover-massage-5-480.webp",
-     "bytes": 7740,
-     "sha256": "e4af79bb3b4bb260af9f7757001d755256c742313f523918a3653909a5f282ef"
+     "bytes": 13260,
+     "sha256": "58bf11c541ca23f6cb69c7da2dbb3b5b55dfad74fb3d4fb07d553e58bc617c18"
     },
     {
      "path": "g7/cover-massage-5-960.webp",
-     "bytes": 18154,
-     "sha256": "b61be5da1c54f43f070301f3186fb9ca65b23b4f4f1b4df1e1dd0d9a33b4fd38"
+     "bytes": 31598,
+     "sha256": "8d95e9f16764eada0626cb73439d539d3a793e89aba4503329a0c2675c6f0864"
     }
    ]
   },
   {
-   "id": "GNG70-055",
+   "id": "GNG70-057",
    "key": "g7/cover-massage-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7550,18 +7590,18 @@
    "files": [
     {
      "path": "g7/cover-massage-6-480.webp",
-     "bytes": 16844,
-     "sha256": "5603ef213ddfd88144dc2a46e7f12134d58f68580e8b6957de7ef926b47fd116"
+     "bytes": 15412,
+     "sha256": "ae354aedbd73c2b09bb200f4d8e6ce35a8514d673dc0879af4dd1a008a7f0f9f"
     },
     {
      "path": "g7/cover-massage-6-960.webp",
-     "bytes": 38974,
-     "sha256": "8759292e4689d5a64b1ef7d99687d1977aea915f4260062c5e764f4bb2439d3b"
+     "bytes": 36124,
+     "sha256": "48b582e78bffc186ff54cf1cf156b9fd5a80ea47730a54d75b04bc5ba995e279"
     }
    ]
   },
   {
-   "id": "GNG70-056",
+   "id": "GNG70-058",
    "key": "g7/cover-massage-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7570,18 +7610,18 @@
    "files": [
     {
      "path": "g7/cover-massage-7-480.webp",
-     "bytes": 17722,
-     "sha256": "db8b6f2af47a1ffba8d287551577c2e0869d1f21d86e713c7ef359343a3db697"
+     "bytes": 18258,
+     "sha256": "1dc342e6425da25b31ef0d68e7d252dac98bce4fbcf42fa04ab20e21488b2128"
     },
     {
      "path": "g7/cover-massage-7-960.webp",
-     "bytes": 42840,
-     "sha256": "8c918fb5f18e25a5b921b16a2788a06914ea5f10a17104d0a0074e21af071a36"
+     "bytes": 47478,
+     "sha256": "0896a4caf7da548221be6a349311e757f959454da09e21dc62c32591abf6b61d"
     }
    ]
   },
   {
-   "id": "GNG70-057",
+   "id": "GNG70-059",
    "key": "g7/cover-sauna-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7601,7 +7641,7 @@
    ]
   },
   {
-   "id": "GNG70-058",
+   "id": "GNG70-060",
    "key": "g7/cover-sauna-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7610,18 +7650,18 @@
    "files": [
     {
      "path": "g7/cover-sauna-2-480.webp",
-     "bytes": 10984,
-     "sha256": "044dd57b30d1bb9831a88bfde81eb6cfca5c51b978f788e5d85508a9a643f0a5"
+     "bytes": 12506,
+     "sha256": "f2b011722c20e03d0b46d423f99e5e0b56adab29a865db73ab176bcbe0833ed5"
     },
     {
      "path": "g7/cover-sauna-2-960.webp",
-     "bytes": 25458,
-     "sha256": "7f439c93bc24e5a2b8adf7414ab1829d2e626761c60c76f74712a33479cdf738"
+     "bytes": 28968,
+     "sha256": "fec299d6bf616232de1595d9e8b8b843667299ff28ee5c748fe25e0a45e9e0f4"
     }
    ]
   },
   {
-   "id": "GNG70-059",
+   "id": "GNG70-061",
    "key": "g7/cover-sauna-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7641,7 +7681,7 @@
    ]
   },
   {
-   "id": "GNG70-060",
+   "id": "GNG70-062",
    "key": "g7/cover-sauna-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7661,7 +7701,7 @@
    ]
   },
   {
-   "id": "GNG70-061",
+   "id": "GNG70-063",
    "key": "g7/cover-soap-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7681,7 +7721,7 @@
    ]
   },
   {
-   "id": "GNG70-062",
+   "id": "GNG70-064",
    "key": "g7/cover-soap-10",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7690,18 +7730,18 @@
    "files": [
     {
      "path": "g7/cover-soap-10-480.webp",
-     "bytes": 7848,
-     "sha256": "8de6dbf0dd38e91bbdd980c470c7d9189edfcc1f30dc688c224ec97392167307"
+     "bytes": 8782,
+     "sha256": "788fdd982402b9f08e229f66c23e784aac17367f527f0941e38256b75d4fcf51"
     },
     {
      "path": "g7/cover-soap-10-960.webp",
-     "bytes": 18832,
-     "sha256": "4ebd9f93263abf509a875d9a1efc7c2a1293f3687faacd6cba5d400fba0ee619"
+     "bytes": 21230,
+     "sha256": "8af0614457a41ccc903218c678ded4e2c4a5728f00e5dd5a3cc1aa2067046588"
     }
    ]
   },
   {
-   "id": "GNG70-063",
+   "id": "GNG70-065",
    "key": "g7/cover-soap-11",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7721,7 +7761,7 @@
    ]
   },
   {
-   "id": "GNG70-064",
+   "id": "GNG70-066",
    "key": "g7/cover-soap-12",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7741,7 +7781,7 @@
    ]
   },
   {
-   "id": "GNG70-065",
+   "id": "GNG70-067",
    "key": "g7/cover-soap-13",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7750,18 +7790,18 @@
    "files": [
     {
      "path": "g7/cover-soap-13-480.webp",
-     "bytes": 15924,
-     "sha256": "dedc2e7ba3c8105956cd177974b5a33ab864fe995503deb6302c440b707682a0"
+     "bytes": 19322,
+     "sha256": "ad8adc62c68cf65af630630a175f6e298512ef2609862932a336049d92d0720a"
     },
     {
      "path": "g7/cover-soap-13-960.webp",
-     "bytes": 40736,
-     "sha256": "560327e7b598b002a794555d07d2a27d6294abb24885d9694c8e3dc7c18bd912"
+     "bytes": 50758,
+     "sha256": "7fb4f667e0592d9d51bacad149d9c157e42e77d8ca66505025c9c4ace5700465"
     }
    ]
   },
   {
-   "id": "GNG70-066",
+   "id": "GNG70-068",
    "key": "g7/cover-soap-14",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7781,7 +7821,7 @@
    ]
   },
   {
-   "id": "GNG70-067",
+   "id": "GNG70-069",
    "key": "g7/cover-soap-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7790,18 +7830,18 @@
    "files": [
     {
      "path": "g7/cover-soap-2-480.webp",
-     "bytes": 7126,
-     "sha256": "337bc1a7073c463c4d43b33d7c3711363408200f99614c43ff2d25687bf7374c"
+     "bytes": 8580,
+     "sha256": "2a88d33513bab9bec53f65f81060754a1f8457b1b1a0c513ec4020debb7157b2"
     },
     {
      "path": "g7/cover-soap-2-960.webp",
-     "bytes": 16610,
-     "sha256": "21f77a655b3d1259fa86d0cdbd6e63c45f63132f4dc74461236f758ede5657fe"
+     "bytes": 20054,
+     "sha256": "9d7af3f04e141508388a28478a7cff084c1e8b6c1291c831983f1361f9849395"
     }
    ]
   },
   {
-   "id": "GNG70-068",
+   "id": "GNG70-070",
    "key": "g7/cover-soap-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7821,7 +7861,7 @@
    ]
   },
   {
-   "id": "GNG70-069",
+   "id": "GNG70-071",
    "key": "g7/cover-soap-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7830,18 +7870,18 @@
    "files": [
     {
      "path": "g7/cover-soap-4-480.webp",
-     "bytes": 10664,
-     "sha256": "eb384269fcdb3c3e90682b2db397e92d3459f83c4d60fb01c17e37dc41e4faff"
+     "bytes": 16364,
+     "sha256": "90587aedc3a14ad7211bec6aa0215e1dbdd2a6ee351c1e4bfdebde01ca530436"
     },
     {
      "path": "g7/cover-soap-4-960.webp",
-     "bytes": 25678,
-     "sha256": "412c8800477ae9ad7a45f4f89b312e66ab72d0d78a12416cf910687dd79d1d5e"
+     "bytes": 43262,
+     "sha256": "f44236918433cc192e4e8d7527b0b8d684dbde23f720b8a3d804527ea608650c"
     }
    ]
   },
   {
-   "id": "GNG70-070",
+   "id": "GNG70-072",
    "key": "g7/cover-soap-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7861,7 +7901,7 @@
    ]
   },
   {
-   "id": "GNG70-071",
+   "id": "GNG70-073",
    "key": "g7/cover-soap-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7870,18 +7910,18 @@
    "files": [
     {
      "path": "g7/cover-soap-6-480.webp",
-     "bytes": 10562,
-     "sha256": "9898d4ad524d16f64547a1395a1323c464008489718aac85ccc61723734daf6d"
+     "bytes": 28542,
+     "sha256": "5b60c57b1eb36b674a0c81b26b46be51fe1e8e135ae9dcc03ea58acc6e5064ad"
     },
     {
      "path": "g7/cover-soap-6-960.webp",
-     "bytes": 24536,
-     "sha256": "ad4435210c1731455ded8f52795595a1b05b9069cfc4dd8877280c5c86d1a78f"
+     "bytes": 73104,
+     "sha256": "f5c6ac3bf2945b064ded37a10dd434527fa52049830386c8e85b9cc3d8ed264b"
     }
    ]
   },
   {
-   "id": "GNG70-072",
+   "id": "GNG70-074",
    "key": "g7/cover-soap-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7901,7 +7941,7 @@
    ]
   },
   {
-   "id": "GNG70-073",
+   "id": "GNG70-075",
    "key": "g7/cover-soap-8",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7910,18 +7950,18 @@
    "files": [
     {
      "path": "g7/cover-soap-8-480.webp",
-     "bytes": 13410,
-     "sha256": "0cc6d6a8f3a18de6c0fef7a87554c5d348b6deacc20afdcacfd0b522a722e0a2"
+     "bytes": 14596,
+     "sha256": "826845699d3358ae9b5126dbf9d0b039da96adbc28c786646ee577a51f58e57f"
     },
     {
      "path": "g7/cover-soap-8-960.webp",
-     "bytes": 32072,
-     "sha256": "7b0e86650eb318c405b718d797622016371f833aecaa6c73f550fd3622cf4fa2"
+     "bytes": 36026,
+     "sha256": "a532ed5261947fa6b99668e9ad9a7f0aaef02388613d999c28262bcc786b1ed1"
     }
    ]
   },
   {
-   "id": "GNG70-074",
+   "id": "GNG70-076",
    "key": "g7/cover-soap-9",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7941,7 +7981,7 @@
    ]
   },
   {
-   "id": "GNG70-075",
+   "id": "GNG70-077",
    "key": "g7/cover-street-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7961,7 +8001,7 @@
    ]
   },
   {
-   "id": "GNG70-076",
+   "id": "GNG70-078",
    "key": "g7/cover-street-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7970,18 +8010,18 @@
    "files": [
     {
      "path": "g7/cover-street-2-480.webp",
-     "bytes": 10966,
-     "sha256": "268f3c35c7c3f332c33a15b8597a2bf3f85918bd25d0c1e2e07adc339fad65a8"
+     "bytes": 22252,
+     "sha256": "40e8ff29887bf4b6a599141f18c7a2cba6b97d7ea17f41595fcf6861eea04249"
     },
     {
      "path": "g7/cover-street-2-960.webp",
-     "bytes": 25544,
-     "sha256": "a36d013b21fab03a5f7f4826113042a206a6db84a0dfde925648f420f823fe13"
+     "bytes": 52886,
+     "sha256": "349f9aba2c09e62bad52463bf306a68ff86879fb284b6755c20dff75fb6e0baf"
     }
    ]
   },
   {
-   "id": "GNG70-077",
+   "id": "GNG70-079",
    "key": "g7/cover-street-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8001,7 +8041,7 @@
    ]
   },
   {
-   "id": "GNG70-078",
+   "id": "GNG70-080",
    "key": "g7/cover-street-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8021,7 +8061,7 @@
    ]
   },
   {
-   "id": "GNG70-079",
+   "id": "GNG70-081",
    "key": "g7/cover-street-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8041,7 +8081,7 @@
    ]
   },
   {
-   "id": "GNG70-080",
+   "id": "GNG70-082",
    "key": "g7/cover-travel-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8061,7 +8101,7 @@
    ]
   },
   {
-   "id": "GNG70-081",
+   "id": "GNG70-083",
    "key": "g7/cover-travel-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8070,18 +8110,18 @@
    "files": [
     {
      "path": "g7/cover-travel-2-480.webp",
-     "bytes": 7674,
-     "sha256": "a684e91b4a244e08898670ff23a0ea07d6ec5d315e5b89cfb264fbb41372b638"
+     "bytes": 9838,
+     "sha256": "3a69b82d58f8742dcdbd6167bddbcda54f9a02d59d86ded6dee72a3d308184f4"
     },
     {
      "path": "g7/cover-travel-2-960.webp",
-     "bytes": 17394,
-     "sha256": "384571faffe3d75f594ba72eb8c8ed14f86618d64322a9828f6fe775f875e4d3"
+     "bytes": 22646,
+     "sha256": "3dc830ea5e247640a2cc0f8b9babdb86056367035e55bde34dd68b150d8e337d"
     }
    ]
   },
   {
-   "id": "GNG70-082",
+   "id": "GNG70-084",
    "key": "g7/cover-wellness-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8101,7 +8141,7 @@
    ]
   },
   {
-   "id": "GNG70-083",
+   "id": "GNG70-085",
    "key": "g7/cover-wellness-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8121,7 +8161,7 @@
    ]
   },
   {
-   "id": "GNG70-084",
+   "id": "GNG70-086",
    "key": "g7/cover-wellness-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8141,7 +8181,7 @@
    ]
   },
   {
-   "id": "GNG70-085",
+   "id": "GNG70-087",
    "key": "g7/cover-wellness-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8161,7 +8201,7 @@
    ]
   },
   {
-   "id": "GNG70-086",
+   "id": "GNG70-088",
    "key": "g7/cut-cambodia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8170,18 +8210,18 @@
    "files": [
     {
      "path": "g7/cut-cambodia-420.webp",
-     "bytes": 53728,
-     "sha256": "177c63481f34e9e50519c74cfc66776f66eda7fc3239737941da673d1c01abb6"
+     "bytes": 49222,
+     "sha256": "37dbf8b3b624792cfe951517ea59057644ad7ed293893f10fa20632e6035b06c"
     },
     {
      "path": "g7/cut-cambodia-760.webp",
-     "bytes": 136258,
-     "sha256": "0d0ea3f9090a656e51a64a5ae07c60163f1d6d93f4c095327008a88f065b2336"
+     "bytes": 126176,
+     "sha256": "caf4c5da36ae0a6c386c598e23741fe038a05b8b790a966e49f97bd3d8cd5a05"
     }
    ]
   },
   {
-   "id": "GNG70-087",
+   "id": "GNG70-089",
    "key": "g7/cut-g-casual",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8190,18 +8230,18 @@
    "files": [
     {
      "path": "g7/cut-g-casual-420.webp",
-     "bytes": 42910,
-     "sha256": "cf9b231a45a22d0165c910eb6d285da4ccba02599e4f926ab5b62814b3639773"
+     "bytes": 43470,
+     "sha256": "877a9aa630a6641f18d51e9d32a3375bf39ae763b1954ecc5f134508b3c04da8"
     },
     {
      "path": "g7/cut-g-casual-760.webp",
-     "bytes": 106230,
-     "sha256": "e58ade15bcb4ee83e06968498ee363dba4f05816500b0a452aebc844706243e5"
+     "bytes": 110708,
+     "sha256": "99367c8c59c31b376ffc2b4aef0eb5172010cccd2b324f8f21ffdd0163c6ebf6"
     }
    ]
   },
   {
-   "id": "GNG70-088",
+   "id": "GNG70-090",
    "key": "g7/cut-g-encounter",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8210,18 +8250,18 @@
    "files": [
     {
      "path": "g7/cut-g-encounter-420.webp",
-     "bytes": 40824,
-     "sha256": "2dd2b178084ffe80a7875ebd38f7448fd2e9902d0c3aecdd79bc538fd2e21cf5"
+     "bytes": 51914,
+     "sha256": "215c2f9bbfe2876ac9ed30e1563f48e0a28128b589ce72566e284a5aedbd1aca"
     },
     {
      "path": "g7/cut-g-encounter-760.webp",
-     "bytes": 100992,
-     "sha256": "74579bd1a7985476ad8e278399daae11b1c5cf461d2313e575d4d52ac2a2849a"
+     "bytes": 126214,
+     "sha256": "b3f459a4525986bf80821386ed3e81346c4e73631d3fa6acc72716c28c8e9672"
     }
    ]
   },
   {
-   "id": "GNG70-089",
+   "id": "GNG70-091",
    "key": "g7/cut-g-guide",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8230,18 +8270,18 @@
    "files": [
     {
      "path": "g7/cut-g-guide-420.webp",
-     "bytes": 39626,
-     "sha256": "0876317ced0b06273b70b4fdad5886122f103f0f4ebcb0229042f4a8b53feb04"
+     "bytes": 38394,
+     "sha256": "843342b448b9a459c6d8568fab2356ec9b16437fd90c2d495f334a0599b64d4c"
     },
     {
      "path": "g7/cut-g-guide-760.webp",
-     "bytes": 93524,
-     "sha256": "1f05e4409ea1646e43e072c54b941bb4b40b2d3cba401186fbaaed45a667d3cb"
+     "bytes": 86048,
+     "sha256": "d3077b5376ff6d3ece3f78cad7dcad5338c0567c66d659e04cf5445f13a6b6c3"
     }
    ]
   },
   {
-   "id": "GNG70-090",
+   "id": "GNG70-092",
    "key": "g7/cut-g-lounge",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8250,18 +8290,18 @@
    "files": [
     {
      "path": "g7/cut-g-lounge-420.webp",
-     "bytes": 62878,
-     "sha256": "e147509904fd5d9d9fca7d4244f08a029d2cf38985fcabe31a6817879eb0a197"
+     "bytes": 76644,
+     "sha256": "2f7b1c8529d7a15fccbbe4ff7d78d4420039f84dc5e0ec93b8066faad55a6ac5"
     },
     {
      "path": "g7/cut-g-lounge-760.webp",
-     "bytes": 159430,
-     "sha256": "47d056e80a481fd2702e3d7f717b0b748a70e197f85cb612d4f1e4cb43301067"
+     "bytes": 186362,
+     "sha256": "987797df9567952ce6ce9b22cda4bd61857db053e5fc6da76639c5ad0ad84a3b"
     }
    ]
   },
   {
-   "id": "GNG70-091",
+   "id": "GNG70-093",
    "key": "g7/cut-g-luxury",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8270,18 +8310,18 @@
    "files": [
     {
      "path": "g7/cut-g-luxury-420.webp",
-     "bytes": 50162,
-     "sha256": "9ca7051e39cec1167b1db45e938431f77408bd557fee9a0c2f0682d992b87b42"
+     "bytes": 45270,
+     "sha256": "547ced50e00ee1496fba11fdc3066e74a21ea89245082e337a917fb449205f84"
     },
     {
      "path": "g7/cut-g-luxury-760.webp",
-     "bytes": 116784,
-     "sha256": "923eac1d57f63b3855d6401d552416ee03b246f7258502f838dce08e176c9433"
+     "bytes": 106510,
+     "sha256": "389209a063b482196c301d6729b6bb661ef30f0ae4a054206487b9da39712b94"
     }
    ]
   },
   {
-   "id": "GNG70-092",
+   "id": "GNG70-094",
    "key": "g7/cut-g-soap",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8290,18 +8330,18 @@
    "files": [
     {
      "path": "g7/cut-g-soap-420.webp",
-     "bytes": 33438,
-     "sha256": "44d93470a94c34c996fd6a6dad388406ecaf3c3125646d8a7ed9c445f20846fd"
+     "bytes": 52242,
+     "sha256": "cac09bb7a9906f31ad213575eb857c83664b3f8f28734a4eb1ac931e2ecb9037"
     },
     {
      "path": "g7/cut-g-soap-760.webp",
-     "bytes": 78726,
-     "sha256": "8a59e5857dc3581b1d263e798e76383f4e2af1f17c12160c950a10002a791f52"
+     "bytes": 118568,
+     "sha256": "455af54d5c3c039aeca93329f0b51760e422bf5b6559c12b0c6ffed5b1cd6804"
     }
    ]
   },
   {
-   "id": "GNG70-093",
+   "id": "GNG70-095",
    "key": "g7/cut-g-wellness",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8310,18 +8350,18 @@
    "files": [
     {
      "path": "g7/cut-g-wellness-420.webp",
-     "bytes": 49374,
-     "sha256": "7ce054084efc2dcfc442d41df5cd796c99f70a1b38d81815ae4b46818e29eb4b"
+     "bytes": 30068,
+     "sha256": "3488cbc397897bd15ea4a4e12db89891e6e857164b298a8d7d9502f155555b44"
     },
     {
      "path": "g7/cut-g-wellness-760.webp",
-     "bytes": 119600,
-     "sha256": "cd191ee8f07354757a907d2479aac385da0434c40f23407125444e3a741ed33b"
+     "bytes": 67874,
+     "sha256": "933d3115e36efdc5b41140bb97dec09c56e47afc4a7d71fcd4d954a92a4ea708"
     }
    ]
   },
   {
-   "id": "GNG70-094",
+   "id": "GNG70-096",
    "key": "g7/cut-germany",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8330,18 +8370,18 @@
    "files": [
     {
      "path": "g7/cut-germany-420.webp",
-     "bytes": 48804,
-     "sha256": "ac16b6287383ac1593d0470f3ffc340a8f34cc7a7694cb0cf0ee773e67d98566"
+     "bytes": 41864,
+     "sha256": "75774371b780ee27b4c1f0158ba00172a49fcb0020d058d1528dcc061d8523ab"
     },
     {
      "path": "g7/cut-germany-760.webp",
-     "bytes": 109572,
-     "sha256": "6dab1115fcc8f85feec824fd534cbd69ca8c78e24b978bfaaf4a015e2ca4c53e"
+     "bytes": 102630,
+     "sha256": "5b30154a8b4abe0fb2f2eaab3e54698cc6dcc750c2344e680505714e0875a73f"
     }
    ]
   },
   {
-   "id": "GNG70-095",
+   "id": "GNG70-097",
    "key": "g7/cut-indonesia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8350,18 +8390,18 @@
    "files": [
     {
      "path": "g7/cut-indonesia-420.webp",
-     "bytes": 73412,
-     "sha256": "6bcdd1b546de0de57135094bfe6119aa6a37ee05428b6915aa5b39c8de8f526d"
+     "bytes": 75506,
+     "sha256": "58aec5ec02ceee2822e01a517923d22bfa9190661568ece334815e4fd2bf1ef9"
     },
     {
      "path": "g7/cut-indonesia-760.webp",
-     "bytes": 183784,
-     "sha256": "e3d31bf56e3a398ce21736711d40bbccf96e66766703c286e06d09729e1fe938"
+     "bytes": 191046,
+     "sha256": "d179ad0860b2a804e9c661d2194a6e2cc8dd60b8386296c6d4833c6595106f75"
     }
    ]
   },
   {
-   "id": "GNG70-096",
+   "id": "GNG70-098",
    "key": "g7/cut-japan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8370,18 +8410,18 @@
    "files": [
     {
      "path": "g7/cut-japan-420.webp",
-     "bytes": 60650,
-     "sha256": "8b8ba8bfd1b03c4e9497d9e84d20fc3d23b4fd7077e32e60a748e7b597422bcf"
+     "bytes": 47738,
+     "sha256": "06367c23b0f3b2950f9f7250d25a4047cec79185ec805b6035c085d89ad053a5"
     },
     {
      "path": "g7/cut-japan-760.webp",
-     "bytes": 150500,
-     "sha256": "5202ca25da14c4a360c104ed2581e199cfc707377b46aa82ece76873979d63cc"
+     "bytes": 114672,
+     "sha256": "4db1b78ffc7f61d292131c58c130a3d67bfeaef3f61bf3d1cfda9df2dd60deb9"
     }
    ]
   },
   {
-   "id": "GNG70-097",
+   "id": "GNG70-099",
    "key": "g7/cut-korea",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8390,18 +8430,18 @@
    "files": [
     {
      "path": "g7/cut-korea-420.webp",
-     "bytes": 48752,
-     "sha256": "0f2d98ae279c6cf5317676a078f3ed6314277701e1e57d94ac6604b8cf840dad"
+     "bytes": 46814,
+     "sha256": "b1ea1a42433a82cbf2754a5ce3539d02cc75fb95c66e27e2e5bff14ae7bc7b73"
     },
     {
      "path": "g7/cut-korea-760.webp",
-     "bytes": 117308,
-     "sha256": "5b751881bef131ae4c4a342ae49f7619078f8679b2b4fac91ca37a06f13ec638"
+     "bytes": 112340,
+     "sha256": "b7da5033c0360d92c093a500594a99729eb2ebb6d6a72b3221a53cff37c107a4"
     }
    ]
   },
   {
-   "id": "GNG70-098",
+   "id": "GNG70-100",
    "key": "g7/cut-laos",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8410,18 +8450,18 @@
    "files": [
     {
      "path": "g7/cut-laos-420.webp",
-     "bytes": 70572,
-     "sha256": "f0f2be6fb8599547a544fc45c514edafe48c899f6cf8fafe6537e0b9feea2d36"
+     "bytes": 67034,
+     "sha256": "7be20fc965f5198249d91a4cb3a3462a6ec7d2ad6a23e9aac429085d2f4e7b67"
     },
     {
      "path": "g7/cut-laos-760.webp",
-     "bytes": 179608,
-     "sha256": "7912fcdde4c7ce156c2f0ac2fda4130b0adbecd66a0ad9f30d78334b798cac27"
+     "bytes": 168600,
+     "sha256": "62fff8e7226fe79633b5d6d40fc68004c75dc647be23516c777ed9cc45b24689"
     }
    ]
   },
   {
-   "id": "GNG70-099",
+   "id": "GNG70-101",
    "key": "g7/cut-malaysia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8430,18 +8470,18 @@
    "files": [
     {
      "path": "g7/cut-malaysia-420.webp",
-     "bytes": 61636,
-     "sha256": "f251d7c1fa7ffae9fb30e7fa429992a2870f90e7ec2108fe13e14cf90e5dc12e"
+     "bytes": 58164,
+     "sha256": "fcc7b7e38fd8f4f7dc42f68f017da19202b7ff615d3f10fc0ac92ac3f60e1f8a"
     },
     {
      "path": "g7/cut-malaysia-760.webp",
-     "bytes": 148444,
-     "sha256": "55eaa7de14cb1138cf33d8aaa0f20a97bb25f29f806dc50fcf00e5ddc798295e"
+     "bytes": 132754,
+     "sha256": "0ea4a6082d294f11484e0b59c7c31d4e364e612ea116dc6d1a72866702f37cd7"
     }
    ]
   },
   {
-   "id": "GNG70-100",
+   "id": "GNG70-102",
    "key": "g7/cut-mongolia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8450,18 +8490,18 @@
    "files": [
     {
      "path": "g7/cut-mongolia-420.webp",
-     "bytes": 34968,
-     "sha256": "ce895e11825660a999a9ace3c941715df518e4b9e2d9de4af766d27f195bbde7"
+     "bytes": 65480,
+     "sha256": "ad195d4ffc741f1dfd0f2b732d9d3dea4f74ca7ee12ab8bc13946c451effa942"
     },
     {
      "path": "g7/cut-mongolia-760.webp",
-     "bytes": 78950,
-     "sha256": "f68e6dab37b1ff4ac071432144b612dd09cd9dc4839f5144a7737c8df0bce052"
+     "bytes": 163004,
+     "sha256": "792f8264d3f8037b109c347629319059c1fbe4d17974e6d1ba3282e9bcf61ea4"
     }
    ]
   },
   {
-   "id": "GNG70-101",
+   "id": "GNG70-103",
    "key": "g7/cut-myanmar",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8470,18 +8510,18 @@
    "files": [
     {
      "path": "g7/cut-myanmar-420.webp",
-     "bytes": 79044,
-     "sha256": "9657c4a7edb41bb5f28bafd5e89205cbd90246066262b4136a3c5bd1d53d7923"
+     "bytes": 69914,
+     "sha256": "e9231de51f80ca74f92b49350e8c714307cb2366b783b300b1365999a496fe7c"
     },
     {
      "path": "g7/cut-myanmar-760.webp",
-     "bytes": 193902,
-     "sha256": "53bb34a6096fe36bfb33bbc9353f81a24bf681983662e366b56ee77b88001ece"
+     "bytes": 163328,
+     "sha256": "ed25d4d4655b424c006d40ec3dbcdd688e40e001000fb7b6e351002f1250ca1c"
     }
    ]
   },
   {
-   "id": "GNG70-102",
+   "id": "GNG70-104",
    "key": "g7/cut-philippines",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8490,18 +8530,18 @@
    "files": [
     {
      "path": "g7/cut-philippines-420.webp",
-     "bytes": 53258,
-     "sha256": "c5fec8ff99b024af50e81ed50d69146ee7175636250781bb064a101a4505449b"
+     "bytes": 52928,
+     "sha256": "4dd80cebf716bc1f78389e92b553b8d2a5af53dba095b5ac1748bb60bc938843"
     },
     {
      "path": "g7/cut-philippines-760.webp",
-     "bytes": 131844,
-     "sha256": "9fe4837baaadd7e1720196e47ae38351b88e572f81a8d71f7e00feb59517c63d"
+     "bytes": 137372,
+     "sha256": "71dee75a5716f25267be679adcf538eff8ea2c08ba351e5d59f690f5cfa09a34"
     }
    ]
   },
   {
-   "id": "GNG70-103",
+   "id": "GNG70-105",
    "key": "g7/cut-singapore",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8510,18 +8550,18 @@
    "files": [
     {
      "path": "g7/cut-singapore-420.webp",
-     "bytes": 77224,
-     "sha256": "d9b3dc898f7cd7a5c3c083598f344e13ef6c4da32202c55bf2a6cdd28669958c"
+     "bytes": 67704,
+     "sha256": "058a6176f9825a18d556b2c3a574ad96eed4f31d9deba80271f815c79ef7204b"
     },
     {
      "path": "g7/cut-singapore-760.webp",
-     "bytes": 207278,
-     "sha256": "c9915174a52ff9af33b14c009b9150b89324e724299f0f1b027d0804aec977f4"
+     "bytes": 181292,
+     "sha256": "f9e4e6d5da76130a446ed6f4cdef9ecd6ca3da612f09777b861b0a8f3430d400"
     }
    ]
   },
   {
-   "id": "GNG70-104",
+   "id": "GNG70-106",
    "key": "g7/cut-taiwan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8530,18 +8570,18 @@
    "files": [
     {
      "path": "g7/cut-taiwan-420.webp",
-     "bytes": 76972,
-     "sha256": "355c2bff9f19e6f7e00c6bff77eb1d3764b2da3e1f09184ef48618a05f83b6a6"
+     "bytes": 51562,
+     "sha256": "2eb0fb856cd0c65ef14943f138907f191e886bacc2c041d701437d6d470aa1f2"
     },
     {
      "path": "g7/cut-taiwan-760.webp",
-     "bytes": 185342,
-     "sha256": "b8339e772229823d95cf0f0a7e91c66f0fb57a8f7f5f8b70bf6c644826edecf1"
+     "bytes": 119620,
+     "sha256": "f0e9600ed640a8fe1e6134f985f5e52e20e06158852fde83a6d39c536b3eb179"
     }
    ]
   },
   {
-   "id": "GNG70-105",
+   "id": "GNG70-107",
    "key": "g7/cut-thailand",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8550,18 +8590,18 @@
    "files": [
     {
      "path": "g7/cut-thailand-420.webp",
-     "bytes": 60570,
-     "sha256": "02bcf95d26858c50030956c51527305e633f8fec8e184af66b7a6cf712a23005"
+     "bytes": 55512,
+     "sha256": "1539530102184482c598bd40a15455290910122b0d468b856a292cc6430c1c11"
     },
     {
      "path": "g7/cut-thailand-760.webp",
-     "bytes": 149606,
-     "sha256": "09df8431f507b2b4588a4f823f9b6fd34a1ce32b2bd91fb59dcbf30569eefca7"
+     "bytes": 133970,
+     "sha256": "1c99bb8672ca1b26c5bcd24c72d3f7890c1b2116972c77cff9f5bab08fb463a5"
     }
    ]
   },
   {
-   "id": "GNG70-106",
+   "id": "GNG70-108",
    "key": "g7/cut-uzbekistan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8570,18 +8610,18 @@
    "files": [
     {
      "path": "g7/cut-uzbekistan-420.webp",
-     "bytes": 51400,
-     "sha256": "03c6799206f251983dec6c83ca6b1d315b100d54c9170fc8f05278191283a9fc"
+     "bytes": 61150,
+     "sha256": "9d060e890150de3f369644d032d54e8ee81758f812d640bcb3b1936ad764d9e8"
     },
     {
      "path": "g7/cut-uzbekistan-760.webp",
-     "bytes": 119116,
-     "sha256": "b71cf61fc28a099c12461cf8d19af478c7e38b59427db6765d74d0f04c5ace2a"
+     "bytes": 147396,
+     "sha256": "ddffd1c5cddaee4552d8295f5af32b36a6e7e964c1a7d203c0d9f7ea1c9b3c10"
     }
    ]
   },
   {
-   "id": "GNG70-107",
+   "id": "GNG70-109",
    "key": "g7/cut-vietnam",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8590,18 +8630,18 @@
    "files": [
     {
      "path": "g7/cut-vietnam-420.webp",
-     "bytes": 65852,
-     "sha256": "1e6eae5f8bc4e1fd773fadb2c76df2d904426a37333474bf5df9e50464e2927d"
+     "bytes": 54408,
+     "sha256": "4bd9a1074e28ba47635305948d7706cb96598eef4363f2b36e90fdae5c1c530a"
     },
     {
      "path": "g7/cut-vietnam-760.webp",
-     "bytes": 153658,
-     "sha256": "2268cc92845968f166131e5db7b530e75216c54b2a46cb5886afb902512b0bf3"
+     "bytes": 137792,
+     "sha256": "0002aafcee9373b747eac141d50392d3f9550b22e2b7c8a97d66ed191c4006f2"
     }
    ]
   },
   {
-   "id": "GNG70-108",
+   "id": "GNG70-110",
    "key": "g7/deco-crest",
    "type": "image",
    "page": "装飾",
@@ -8621,7 +8661,7 @@
    ]
   },
   {
-   "id": "GNG70-109",
+   "id": "GNG70-111",
    "key": "g7/deco-crown",
    "type": "image",
    "page": "装飾",
@@ -8641,7 +8681,7 @@
    ]
   },
   {
-   "id": "GNG70-110",
+   "id": "GNG70-112",
    "key": "g7/deco-divider",
    "type": "image",
    "page": "装飾",
@@ -8661,7 +8701,7 @@
    ]
   },
   {
-   "id": "GNG70-111",
+   "id": "GNG70-113",
    "key": "g7/deco-peony",
    "type": "image",
    "page": "装飾",
@@ -8681,7 +8721,7 @@
    ]
   },
   {
-   "id": "GNG70-112",
+   "id": "GNG70-114",
    "key": "g7/deco-petals",
    "type": "image",
    "page": "装飾",
@@ -8701,7 +8741,7 @@
    ]
   },
   {
-   "id": "GNG70-113",
+   "id": "GNG70-115",
    "key": "g7/deco-ribbon",
    "type": "image",
    "page": "装飾",
@@ -8721,7 +8761,7 @@
    ]
   },
   {
-   "id": "GNG70-114",
+   "id": "GNG70-116",
    "key": "g7/deco-rose",
    "type": "image",
    "page": "装飾",
@@ -8741,7 +8781,7 @@
    ]
   },
   {
-   "id": "GNG70-115",
+   "id": "GNG70-117",
    "key": "g7/deco-silk",
    "type": "image",
    "page": "装飾",
@@ -8761,7 +8801,7 @@
    ]
   },
   {
-   "id": "GNG70-116",
+   "id": "GNG70-118",
    "key": "g7/genre-casual",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8770,18 +8810,18 @@
    "files": [
     {
      "path": "g7/genre-casual-1120.webp",
-     "bytes": 42440,
-     "sha256": "7d8e3be6f1ff084da7a3256b78e6a75942d5f93b5cff453814dcf3bdb7bd2863"
+     "bytes": 65618,
+     "sha256": "fbefd0efc9eec1fd99f5f0f50652f5949806341dfeded539fd7c386c90f471e5"
     },
     {
      "path": "g7/genre-casual-640.webp",
-     "bytes": 21672,
-     "sha256": "b634edfe535e87f91062c080d0b7c56552362b2752be0ecf612393eb2020cac1"
+     "bytes": 30982,
+     "sha256": "c33651d670868b33611c196922b44ee482dc3048b415bd86f6b5e2e747270bf0"
     }
    ]
   },
   {
-   "id": "GNG70-117",
+   "id": "GNG70-119",
    "key": "g7/genre-domestic",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8790,18 +8830,18 @@
    "files": [
     {
      "path": "g7/genre-domestic-1120.webp",
-     "bytes": 39552,
-     "sha256": "f6b9dfc55c957867a856af5520728da8c5879a1d85598e9ace9bf9fed66039e8"
+     "bytes": 43216,
+     "sha256": "5e2eebbe9e2a02803ddd24bb7f1e453a38d46928b9e86da4b8025524bfe014a9"
     },
     {
      "path": "g7/genre-domestic-640.webp",
-     "bytes": 18876,
-     "sha256": "2ad80fc3ac0d8c75554150f3f960496229d215a5cda8adc5bfc821607d7eb38c"
+     "bytes": 20994,
+     "sha256": "95a34f6533fea9228fbb4d329379ee77a606ef0dc7480ea382b2aae2bc5a3622"
     }
    ]
   },
   {
-   "id": "GNG70-118",
+   "id": "GNG70-120",
    "key": "g7/genre-encounter",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8810,18 +8850,18 @@
    "files": [
     {
      "path": "g7/genre-encounter-1120.webp",
-     "bytes": 71822,
-     "sha256": "5a52edaa98ced15848699dca2abce7c81b6a0d4ea0aca02a65ed8b63bd290285"
+     "bytes": 46020,
+     "sha256": "8f3d53b06aaa7cfce220a7349ca0192523d449ab6c5a7836e27fe672879fbf95"
     },
     {
      "path": "g7/genre-encounter-640.webp",
-     "bytes": 31602,
-     "sha256": "3a14fdcd009872ce0f45025679fd015e2975ab17f17c4ddf8cfda66545b8514c"
+     "bytes": 21976,
+     "sha256": "86d52bc138b02bfd0a67f100997dc7edb1e2713609b6dc61448d74c073c0af6c"
     }
    ]
   },
   {
-   "id": "GNG70-119",
+   "id": "GNG70-121",
    "key": "g7/genre-howto",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8830,18 +8870,18 @@
    "files": [
     {
      "path": "g7/genre-howto-1120.webp",
-     "bytes": 37376,
-     "sha256": "f97e0e8f5290d6a1759305e470a861fcecfd9bbfed4b3d0e9382980d8dfe0615"
+     "bytes": 41892,
+     "sha256": "471d269edaae7048bd25d1fb7ec1501ae1a3bc20df2cc742765335d5be7ae639"
     },
     {
      "path": "g7/genre-howto-640.webp",
-     "bytes": 18018,
-     "sha256": "2420771aaebb7e3c38c1cd64485a83893f442961549087ed0a3c8e6cbe2a82b3"
+     "bytes": 19830,
+     "sha256": "15be2f2f91069fee9c803a56976810db2da22058ff840134d5e58ecbd2c793eb"
     }
    ]
   },
   {
-   "id": "GNG70-120",
+   "id": "GNG70-122",
    "key": "g7/genre-lounge",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8850,18 +8890,18 @@
    "files": [
     {
      "path": "g7/genre-lounge-1120.webp",
-     "bytes": 44750,
-     "sha256": "bad89fe914f050c3483aec0611f5e9998476804c8b8c31bf8d49488a6fec5a6f"
+     "bytes": 62946,
+     "sha256": "485472412e35169376e2657a57121e655ea64e1b3c253d8afb27c191f57decd7"
     },
     {
      "path": "g7/genre-lounge-640.webp",
-     "bytes": 20768,
-     "sha256": "2db39e6fa8c120474688dd19b26b3421c43d8e37553845a3f3443f7c23882b59"
+     "bytes": 27892,
+     "sha256": "e0bef154bb8e913451f5ef0a6681a113cd294a9179c781106b28eef6d3911c42"
     }
    ]
   },
   {
-   "id": "GNG70-121",
+   "id": "GNG70-123",
    "key": "g7/genre-luxury",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8870,18 +8910,18 @@
    "files": [
     {
      "path": "g7/genre-luxury-1120.webp",
-     "bytes": 62292,
-     "sha256": "d8c8c9aec5fc602fe135d2254cc470dc64bc29866cf034d39d4cc106842f7c37"
+     "bytes": 55050,
+     "sha256": "6f6cfdc457f574b1d8c661163a587157c1a908ce9f284f69898a8d248b50819b"
     },
     {
      "path": "g7/genre-luxury-640.webp",
-     "bytes": 30052,
-     "sha256": "190744446b75139577f96012df838f8ef39a45691a7e7afc378540214398d369"
+     "bytes": 26934,
+     "sha256": "cad4109d5d2f56623e7f568f195b8c69a7026bf7b0ee86241011264ddb13f828"
     }
    ]
   },
   {
-   "id": "GNG70-122",
+   "id": "GNG70-124",
    "key": "g7/genre-soap",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8890,18 +8930,18 @@
    "files": [
     {
      "path": "g7/genre-soap-1120.webp",
-     "bytes": 49286,
-     "sha256": "12e0dc2f055b4dc4f2e6c93cb40a41c13a58d20f4a0b72899b8596fec0c5818e"
+     "bytes": 44476,
+     "sha256": "e3997d402b792e9ca8fe924baee6c0d280190c3aad1706a385f9424c561ef08b"
     },
     {
      "path": "g7/genre-soap-640.webp",
-     "bytes": 23760,
-     "sha256": "7a3310e19a9f7a7291614b383229157694c0b4d87ad53bf91ee35a2166be3188"
+     "bytes": 20374,
+     "sha256": "d8d66e011df6890b5bd81fe6704659df93f7e730649ef9e0516d9640e67767a9"
     }
    ]
   },
   {
-   "id": "GNG70-123",
+   "id": "GNG70-125",
    "key": "g7/genre-wellness",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8921,7 +8961,7 @@
    ]
   },
   {
-   "id": "GNG70-124",
+   "id": "GNG70-126",
    "key": "g7/head-area",
    "type": "image",
    "page": "見出し",
@@ -8930,28 +8970,28 @@
    "files": [
     {
      "path": "g7/head-area-1600.webp",
-     "bytes": 95686,
-     "sha256": "a63787b3cd75d9f0840d373f13346cc6a957ee043fea16f4c4f976775c559588"
+     "bytes": 92310,
+     "sha256": "3a9361277d171382b07638187a8d2f71d498f55dcbe9729c1fada261836f339f"
     },
     {
      "path": "g7/head-area-2200.webp",
-     "bytes": 144554,
-     "sha256": "e38bac6678c6d0cd9b8ce07c93a3d59d17cdd7c1aac9034a81d379048871bb90"
+     "bytes": 142610,
+     "sha256": "ce2098bcf9e0995740fedbce7ca19d5ecbaf492f1fbd5fb3adf097cc6a2d9cb8"
     },
     {
      "path": "g7/head-area-960.webp",
-     "bytes": 47788,
-     "sha256": "f103d2a706c472e7e3ea1d9113f27bdb353a103423fa102073fc4ead158f6504"
+     "bytes": 44352,
+     "sha256": "2ffe8097612d76580ed9cb8d38e0d25365035baf05d8aa66859ade8ae16d8bef"
     },
     {
      "path": "g7/head-area-m.webp",
-     "bytes": 61658,
-     "sha256": "4e27c54059c4861778d76b620cc5a6f564f793956b22c35b16765b3a2a6603bc"
+     "bytes": 59762,
+     "sha256": "62134ea606525debbdf5d8f7229d2b4ddc401990eea8c273aa73531392f0734c"
     }
    ]
   },
   {
-   "id": "GNG70-125",
+   "id": "GNG70-127",
    "key": "g7/head-cast",
    "type": "image",
    "page": "見出し",
@@ -8960,28 +9000,28 @@
    "files": [
     {
      "path": "g7/head-cast-1600.webp",
-     "bytes": 55664,
-     "sha256": "2d127f0e06fee0700e964d27e8b8e02d1858c771590f6c18ac2c84d236c7a2d7"
+     "bytes": 58654,
+     "sha256": "002a462c02c4c2c91f8db91ec27705449d8bcdff8870e06b6a07082f4545175b"
     },
     {
      "path": "g7/head-cast-2200.webp",
-     "bytes": 82848,
-     "sha256": "ca9c951ced997f50a79aee0906546fc0996e458580699d484599e5b1927468e3"
+     "bytes": 96964,
+     "sha256": "3fd2a6e4b110f7276876573d3695872dae521526a4ac608c5b48efe5e2409c5b"
     },
     {
      "path": "g7/head-cast-960.webp",
-     "bytes": 29206,
-     "sha256": "9919d56578a48d68f2b86404771879d60e9308de093aba04d33223659aa4cedd"
+     "bytes": 27814,
+     "sha256": "1cba4787e9442a24105d53b8a98128dd5bbe6a842a0f40ffb31063d4f35ab7e2"
     },
     {
      "path": "g7/head-cast-m.webp",
-     "bytes": 31560,
-     "sha256": "730a4a742a5ccb1b6df0673afaf755e8d257df92de5ecc9a783355eaf8f6b99b"
+     "bytes": 35516,
+     "sha256": "7dffcc9bb2f5f2f58dbf43412d886131e1ad72ee2263bb96ad4c4f28001fbf5d"
     }
    ]
   },
   {
-   "id": "GNG70-126",
+   "id": "GNG70-128",
    "key": "g7/head-features",
    "type": "image",
    "page": "見出し",
@@ -8990,28 +9030,28 @@
    "files": [
     {
      "path": "g7/head-features-1600.webp",
-     "bytes": 71712,
-     "sha256": "ae911117ee3a94f6357c22b506ce2b87673bf7698b2edd92b6cb5be8e81df4f5"
+     "bytes": 68246,
+     "sha256": "8aee0b606966c6bd8c4f7de608a514f9c249bf6be94108c3e86ea9ae6e5ce6e1"
     },
     {
      "path": "g7/head-features-2200.webp",
-     "bytes": 109170,
-     "sha256": "c992f15621c8d2046b2c16996d661f55eb7bd395d193823c184fe257e4a47bd6"
+     "bytes": 103856,
+     "sha256": "715107bf57e8a659d0e9757bd5e3935457a69d2c286e409feb1799ae04e20ceb"
     },
     {
      "path": "g7/head-features-960.webp",
-     "bytes": 34768,
-     "sha256": "f0fa9daa887c3eb952dc3882ffc1b5c9f692d46853e79e52153c0a555c219941"
+     "bytes": 34724,
+     "sha256": "4da50971d25a6f009ddb6df01145c6d264712db11492b3dc740cbeb7444b2d68"
     },
     {
      "path": "g7/head-features-m.webp",
-     "bytes": 52454,
-     "sha256": "8b8656540cb2b37a68e28c8a52e496950951684b3d5587942259789a4ec41f85"
+     "bytes": 41836,
+     "sha256": "f5540afa77df6ee8e6a34512ecfa8d4feadd2872d5e30b3bfdcd522a10fa462d"
     }
    ]
   },
   {
-   "id": "GNG70-127",
+   "id": "GNG70-129",
    "key": "g7/head-new",
    "type": "image",
    "page": "見出し",
@@ -9020,28 +9060,28 @@
    "files": [
     {
      "path": "g7/head-new-1600.webp",
-     "bytes": 75196,
-     "sha256": "ab85753148157ef885af84405509102495f2a1ed6688d9327efcf7c6ede6c8aa"
+     "bytes": 88338,
+     "sha256": "ff75ad1dcab0f88b3214539176be8103f1b97e995847615a22e9a68e28b7c81a"
     },
     {
      "path": "g7/head-new-2200.webp",
-     "bytes": 120672,
-     "sha256": "913c8e57dbd486016815526d55005a0bd298d78285906f96648d0ea700e4aced"
+     "bytes": 141186,
+     "sha256": "b518c787fee0b14345da99030c95c2733bc6808cd9afdce696cd9b00b8f1aee7"
     },
     {
      "path": "g7/head-new-960.webp",
-     "bytes": 33748,
-     "sha256": "889be295ff1bf556002c933d058f7e2584d477b1f9252edcb4c3d2e0eff56972"
+     "bytes": 39574,
+     "sha256": "11bed28af6e6f64906320d558e64766e81abd27073132bb25cb4cd096e5e5352"
     },
     {
      "path": "g7/head-new-m.webp",
-     "bytes": 51512,
-     "sha256": "6b12fbb588414b059b3e6dab3c8ced42ae6abfef02811a15ad9cea9f00a01144"
+     "bytes": 61584,
+     "sha256": "f740a1871ca32053a174f0d275eb8f41567a0db92b42d1589ebac73bfb5fb40e"
     }
    ]
   },
   {
-   "id": "GNG70-128",
+   "id": "GNG70-130",
    "key": "g7/head-overseas",
    "type": "image",
    "page": "見出し",
@@ -9050,28 +9090,28 @@
    "files": [
     {
      "path": "g7/head-overseas-1600.webp",
-     "bytes": 80232,
-     "sha256": "8b084e09c20f89f06a6d3d7c279df80a4a732654c2787b44460fe3eb556b0b42"
+     "bytes": 61068,
+     "sha256": "b0f39865602aa06fd01be0f12c154c7532ddba79208699dad0080cd982a0748b"
     },
     {
      "path": "g7/head-overseas-2200.webp",
-     "bytes": 125928,
-     "sha256": "cd3ff8d6950928b1abbdc10fc940f9ccc7f0d1133df967062e7d8f9e987e2176"
+     "bytes": 95394,
+     "sha256": "0a343ffbafc0fc95fe02fa6bada7adad3c80c426d09719ac51746f4b340e01a7"
     },
     {
      "path": "g7/head-overseas-960.webp",
-     "bytes": 38468,
-     "sha256": "a64c15a38dafb5d1253291b5faaf990d62130b337a3ecfaa1478efa38f333110"
+     "bytes": 29458,
+     "sha256": "ed3ccc3bf2da4e49768c6546bbe8e791b98c9b8b97a24d4ce12f3187392f5ee8"
     },
     {
      "path": "g7/head-overseas-m.webp",
-     "bytes": 45148,
-     "sha256": "fe3a91efcf2a2861b0a06141fec804ba0b50dc3dfb9e0a4cd968151d946a55df"
+     "bytes": 35650,
+     "sha256": "3492db06ab115a496585e2e15f32d7e52a2a4c1507f208bef83e599e6ffb89ed"
     }
    ]
   },
   {
-   "id": "GNG70-129",
+   "id": "GNG70-131",
    "key": "g7/head-ranking",
    "type": "image",
    "page": "見出し",
@@ -9080,28 +9120,28 @@
    "files": [
     {
      "path": "g7/head-ranking-1600.webp",
-     "bytes": 99468,
-     "sha256": "07eb42f175e3128ee06e49f41d2b6f7082e09cc0cacad4a95e0c13fb2b558ef2"
+     "bytes": 92740,
+     "sha256": "6abf269fc9c8207eee12ddec0ee020dd03a7cd37f2c818053b94553c43aabece"
     },
     {
      "path": "g7/head-ranking-2200.webp",
-     "bytes": 159298,
-     "sha256": "4087cc5c6663039eeeacb4b035913c19d97c5fc78251b0869301778a3c1865aa"
+     "bytes": 147392,
+     "sha256": "03af3dd38ead673bfec398fc6778025f07d9f4f116d52ccc7cb98ba252f00cd1"
     },
     {
      "path": "g7/head-ranking-960.webp",
-     "bytes": 45286,
-     "sha256": "72e8d0f1e8cd0e7bc3a6dd27a4c04a3d3de33c3940ef158750a0df4a01cc68e9"
+     "bytes": 41612,
+     "sha256": "02339dc57f3aa478b8782d038297ae4d0ae8e7ada9546e44c6e0bcb016b7f9bf"
     },
     {
      "path": "g7/head-ranking-m.webp",
-     "bytes": 66568,
-     "sha256": "b6251da8ae076c53505c9fcbd4ffccf408ae8a207d1d11d5163e2abd455d4ef5"
+     "bytes": 62334,
+     "sha256": "b7d48a1bf64c08b9c4c6797f8f1d299d5f0501b5c265b136528443f7e2c66a53"
     }
    ]
   },
   {
-   "id": "GNG70-130",
+   "id": "GNG70-132",
    "key": "g7/head-search",
    "type": "image",
    "page": "見出し",
@@ -9110,28 +9150,28 @@
    "files": [
     {
      "path": "g7/head-search-1600.webp",
-     "bytes": 71122,
-     "sha256": "d14eebc1b98bb20dd14027343a4dd9f848ce116d483ba62e53b8efe8e8a5d987"
+     "bytes": 80158,
+     "sha256": "82c9c755be6ea87b2c97f253d217e4e6d113952eab0cedb2c47953f4d213c231"
     },
     {
      "path": "g7/head-search-2200.webp",
-     "bytes": 113598,
-     "sha256": "cc0d19ee1f44f742267ba91145f6738506224ed9867b9f37c8ace733a2994dfe"
+     "bytes": 128630,
+     "sha256": "1551256f37e5e8d8eb838339c55a129d3502e51c54f163681217ab058952832b"
     },
     {
      "path": "g7/head-search-960.webp",
-     "bytes": 32320,
-     "sha256": "4c538a9a24992c35ccc7bbc49089549ca014ff98b2c8c26735514338b754aec0"
+     "bytes": 37596,
+     "sha256": "c5e0f838725a7afbbaad2a8b7de0f1e04f9a0eb8a07e830dc3de783d87e03ead"
     },
     {
      "path": "g7/head-search-m.webp",
-     "bytes": 51630,
-     "sha256": "398b0427926eb36c460ab81e3a9dc6f052f142629678cb59182227a10ef16c90"
+     "bytes": 53130,
+     "sha256": "b8575691096a03e3bd70f7e6feee12292905a43675782969ac512af3e881204b"
     }
    ]
   },
   {
-   "id": "GNG70-131",
+   "id": "GNG70-133",
    "key": "g7/land-cambodia",
    "type": "image",
    "page": "国のパネル",
@@ -9140,18 +9180,18 @@
    "files": [
     {
      "path": "g7/land-cambodia-420.webp",
-     "bytes": 21932,
-     "sha256": "2eeb97ca37274e50fe1f15357733939260bb643e3d4c0faac04965a1e6393b2b"
+     "bytes": 33344,
+     "sha256": "1c1577508193d05b24ac3a4b82296a007b35dda107ba05907f52e065d6732cd3"
     },
     {
      "path": "g7/land-cambodia-760.webp",
-     "bytes": 53482,
-     "sha256": "12b352827188170fbc55c19e97cdf17e412b044d57ec32fb22f63d5c35091eb3"
+     "bytes": 83240,
+     "sha256": "4f05aa164b9dbfe1bfc4d367fd82f605d378e77b69ef409cdec8788573df3659"
     }
    ]
   },
   {
-   "id": "GNG70-132",
+   "id": "GNG70-134",
    "key": "g7/land-germany",
    "type": "image",
    "page": "国のパネル",
@@ -9160,18 +9200,18 @@
    "files": [
     {
      "path": "g7/land-germany-420.webp",
-     "bytes": 20178,
-     "sha256": "ce2b60f852ca8418207b6afc98b850c09e56bfcbb7189cb0c9d72c07b613bfd8"
+     "bytes": 22660,
+     "sha256": "b8913883959a5a228b1f9fd2587e2795a5f8dea5523ed62a1f691f1b602a753e"
     },
     {
      "path": "g7/land-germany-760.webp",
-     "bytes": 43162,
-     "sha256": "0cc48b2168a5b93b126f6cbd312c3fbdee12eceff8e718beccb6a6e2a3ae39a4"
+     "bytes": 52908,
+     "sha256": "fe5fc937c6dca7d7c90578f74693079d520209881e7d02c0eef5e767c986daee"
     }
    ]
   },
   {
-   "id": "GNG70-133",
+   "id": "GNG70-135",
    "key": "g7/land-indonesia",
    "type": "image",
    "page": "国のパネル",
@@ -9180,18 +9220,18 @@
    "files": [
     {
      "path": "g7/land-indonesia-420.webp",
-     "bytes": 23314,
-     "sha256": "a4b4b1d0907b555094a9786abf39fa0c43756b3eddadfa0b2eb103d053bb96fc"
+     "bytes": 39006,
+     "sha256": "9356ad29a5948848095b24d30a69683181a9b3ae741321588746f8738a4cc2cd"
     },
     {
      "path": "g7/land-indonesia-760.webp",
-     "bytes": 50614,
-     "sha256": "d315e8aceee78f08eb2e91ea127f5040476faba8a81bed3d214d8a135bb4eb88"
+     "bytes": 104688,
+     "sha256": "8812f5b1ab76ac638ec4150aa5fba48edaa105a52254bfe4b989719a6db78869"
     }
    ]
   },
   {
-   "id": "GNG70-134",
+   "id": "GNG70-136",
    "key": "g7/land-japan",
    "type": "image",
    "page": "国のパネル",
@@ -9200,18 +9240,18 @@
    "files": [
     {
      "path": "g7/land-japan-420.webp",
-     "bytes": 43340,
-     "sha256": "eb0505691dea0f82bb2f513b68c877583b0c50e6306031245fcf0180f86d9a37"
+     "bytes": 32792,
+     "sha256": "5f2da63081ca2ddce35b6452071dd6e4c8dd9ebdf176e483575c6aef797b4253"
     },
     {
      "path": "g7/land-japan-760.webp",
-     "bytes": 95506,
-     "sha256": "b2cee887fe7ec1b73f8bc9a80215b57d2064628920dd27f54c49bf391987b1c2"
+     "bytes": 73800,
+     "sha256": "85f941ec38d73698e7e1a798c1a1cf92b509493fc935bace4597d5977c0e054e"
     }
    ]
   },
   {
-   "id": "GNG70-135",
+   "id": "GNG70-137",
    "key": "g7/land-korea",
    "type": "image",
    "page": "国のパネル",
@@ -9220,18 +9260,18 @@
    "files": [
     {
      "path": "g7/land-korea-420.webp",
-     "bytes": 27824,
-     "sha256": "f28f9fc4b5b0b6df162df44e260f58f76354d64cc43322be6243fac0ac4ddb0a"
+     "bytes": 21266,
+     "sha256": "ae8e5b6e65d016137c27edc36ef8890913e1957cb6e2b9aaf6d343b374798b24"
     },
     {
      "path": "g7/land-korea-760.webp",
-     "bytes": 59914,
-     "sha256": "f18995d616f16ffcac5039e3fafba21809a02112adc272c5d04eec7f5aae4f9c"
+     "bytes": 44974,
+     "sha256": "8d2141dbb314aaeb3a2286003de2361d18b631de244543e04905aed6b1ee2437"
     }
    ]
   },
   {
-   "id": "GNG70-136",
+   "id": "GNG70-138",
    "key": "g7/land-laos",
    "type": "image",
    "page": "国のパネル",
@@ -9240,18 +9280,18 @@
    "files": [
     {
      "path": "g7/land-laos-420.webp",
-     "bytes": 24896,
-     "sha256": "7c0c8ed4edc5e78d591a5906573fee05f248d665003a413f943ddfb93f56975e"
+     "bytes": 41852,
+     "sha256": "035ffa936428b6807ed8eec56498efecb8058f23c75160973229b5c558bf276c"
     },
     {
      "path": "g7/land-laos-760.webp",
-     "bytes": 58820,
-     "sha256": "0edfd49e05d071d16d99d0f4d3c68d707c206a46bca640e562aee9e015d14cdb"
+     "bytes": 107422,
+     "sha256": "1156b39b3a5e2148bcea279fbf17b438d6f6bfe66a69ecd59fa305d62e5955ae"
     }
    ]
   },
   {
-   "id": "GNG70-137",
+   "id": "GNG70-139",
    "key": "g7/land-malaysia",
    "type": "image",
    "page": "国のパネル",
@@ -9260,18 +9300,18 @@
    "files": [
     {
      "path": "g7/land-malaysia-420.webp",
-     "bytes": 28756,
-     "sha256": "a25945f9dc690d8d2468021ea8f33076552ab5e0823d2474f7ffcd8766431e09"
+     "bytes": 28154,
+     "sha256": "324207b0b95ff325979a5eed1708194c7afa38e27ab4b22ce3450351cc5c3ee7"
     },
     {
      "path": "g7/land-malaysia-760.webp",
-     "bytes": 64304,
-     "sha256": "c269d784dc61b37f59d5b2a59be9d9776bbdcb24bbe11d08e10b097780ebaff5"
+     "bytes": 68644,
+     "sha256": "54935dc7ab6bd2e9b3569359ed30cd374234e7c7cf323e06ace286db85d2cc80"
     }
    ]
   },
   {
-   "id": "GNG70-138",
+   "id": "GNG70-140",
    "key": "g7/land-mongolia",
    "type": "image",
    "page": "国のパネル",
@@ -9280,18 +9320,18 @@
    "files": [
     {
      "path": "g7/land-mongolia-420.webp",
-     "bytes": 25786,
-     "sha256": "0fd940734f1736052d6bf54e30486e72aa1291bc67e407b304ad3b748323a83a"
+     "bytes": 29060,
+     "sha256": "b112f1b1cf7ad2eb665c34afbd566dada5b8f59acebce8a9a9873e188e34fc24"
     },
     {
      "path": "g7/land-mongolia-760.webp",
-     "bytes": 60962,
-     "sha256": "9d44e645e277cbcc5e220a7822e80fcc9dfe792083d1553ec669a752857e9da2"
+     "bytes": 77404,
+     "sha256": "82a8893cbcd189815e55d1fa0fea6dd7a91efb479564c888de12ff8c1469481c"
     }
    ]
   },
   {
-   "id": "GNG70-139",
+   "id": "GNG70-141",
    "key": "g7/land-myanmar",
    "type": "image",
    "page": "国のパネル",
@@ -9300,18 +9340,18 @@
    "files": [
     {
      "path": "g7/land-myanmar-420.webp",
-     "bytes": 27878,
-     "sha256": "4005234c9a323f21f7a2697638d4fbee610fcc9dcae3fc7a63ba9038126bcd7c"
+     "bytes": 36954,
+     "sha256": "688fb782f28dc9e4f71017b24842b50d49f22f4b6d68ec3580dc1674704bf30c"
     },
     {
      "path": "g7/land-myanmar-760.webp",
-     "bytes": 65456,
-     "sha256": "782b23b966312203bf91fe9f2cfacdd92135662ba01bc50ac776b0c0069034fe"
+     "bytes": 89370,
+     "sha256": "fd3665a3143a21fe0f24e539616134766d6153bd2f732e765fe11d13258b2fc1"
     }
    ]
   },
   {
-   "id": "GNG70-140",
+   "id": "GNG70-142",
    "key": "g7/land-philippines",
    "type": "image",
    "page": "国のパネル",
@@ -9320,18 +9360,18 @@
    "files": [
     {
      "path": "g7/land-philippines-420.webp",
-     "bytes": 22686,
-     "sha256": "555e6c43c73f1d668d0e09c513501bcc1b1af9deb4979ece5bd2942a78de1daf"
+     "bytes": 26616,
+     "sha256": "8c2543c49581174f9b60e752775b4876cf0eeeb28616a87c8b6c40c1869b36a6"
     },
     {
      "path": "g7/land-philippines-760.webp",
-     "bytes": 49372,
-     "sha256": "3cdb89ea265acaf89382848bd2a60e946f9ea834b1a6809bd0fcb322c53eacad"
+     "bytes": 61382,
+     "sha256": "7f0ab6bab8d01ed84bb9d64dcef337605f9146a6a487b51e259e15ff3f9bbb88"
     }
    ]
   },
   {
-   "id": "GNG70-141",
+   "id": "GNG70-143",
    "key": "g7/land-singapore",
    "type": "image",
    "page": "国のパネル",
@@ -9340,18 +9380,18 @@
    "files": [
     {
      "path": "g7/land-singapore-420.webp",
-     "bytes": 39108,
-     "sha256": "f5e9a4e6fc0f7e1d1f27509787561f29c695951c2766bac64609a25fe6b8cd1d"
+     "bytes": 26698,
+     "sha256": "f497287c6b1af476434f9e50b00d90bdf61a96a4e0e20bdac6d81bcb454eb711"
     },
     {
      "path": "g7/land-singapore-760.webp",
-     "bytes": 86112,
-     "sha256": "38f3f620440edf5b6b810286e86487736bbafc98799b06d952072b0a334ae48e"
+     "bytes": 64054,
+     "sha256": "c5c13e90cd03daeb655827d7409aee5c7d577547d59cc6dc5164bbb7a8493754"
     }
    ]
   },
   {
-   "id": "GNG70-142",
+   "id": "GNG70-144",
    "key": "g7/land-taiwan",
    "type": "image",
    "page": "国のパネル",
@@ -9360,18 +9400,18 @@
    "files": [
     {
      "path": "g7/land-taiwan-420.webp",
-     "bytes": 22740,
-     "sha256": "560a3868b8c3a3ba74204532af625b6d561e0ba9abca22415b65ef2d6c78f274"
+     "bytes": 28996,
+     "sha256": "c053f8074dcabee06ab03c9863db24c3a3e06a41c16de279c5e51fb101e1cb4d"
     },
     {
      "path": "g7/land-taiwan-760.webp",
-     "bytes": 47446,
-     "sha256": "a08113975b804fb81876bcc4bb60a3936dc3383a4415b87db2314f39df1c0d82"
+     "bytes": 71842,
+     "sha256": "4e9b4ca7c3b6707ed797ac81de1a2b44a3515bad753464052efb34691e77a6a2"
     }
    ]
   },
   {
-   "id": "GNG70-143",
+   "id": "GNG70-145",
    "key": "g7/land-thailand",
    "type": "image",
    "page": "国のパネル",
@@ -9380,18 +9420,18 @@
    "files": [
     {
      "path": "g7/land-thailand-420.webp",
-     "bytes": 32200,
-     "sha256": "e61de64b28ba86870ddf579e5ac97728ce1091add9c1405cddf731dba16cd86e"
+     "bytes": 45690,
+     "sha256": "d9a781b6fb2f9c8ae4b959806823767d430e3c708d7a69bde9b41b4972e38032"
     },
     {
      "path": "g7/land-thailand-760.webp",
-     "bytes": 81850,
-     "sha256": "c6b1744e62693f99c46e0eca337295fc27261d9b92e3527dff94487f74c43502"
+     "bytes": 115962,
+     "sha256": "0851fbdf345c15d24289ca22dbd59fb9241b754d5e8128eca0a37078d2ed0a61"
     }
    ]
   },
   {
-   "id": "GNG70-144",
+   "id": "GNG70-146",
    "key": "g7/land-uzbekistan",
    "type": "image",
    "page": "国のパネル",
@@ -9400,18 +9440,18 @@
    "files": [
     {
      "path": "g7/land-uzbekistan-420.webp",
-     "bytes": 28696,
-     "sha256": "82ea65469d05ba3ba28f4bd06eb3a14d77c746de85f9fbb892acff919cb260eb"
+     "bytes": 34750,
+     "sha256": "c6d29c7d88fe7c3db9b56de3e3daef73f0609f792accdf5d1af7a376ffb744a6"
     },
     {
      "path": "g7/land-uzbekistan-760.webp",
-     "bytes": 63402,
-     "sha256": "c5630b1a63f8cb46d1ac4576c72bac25979800c85d9dd41e84f7bad55159b4b0"
+     "bytes": 81496,
+     "sha256": "973ed6b6978eccdbe8806078f7d997a6b26b6cc87621063e0ee4c71dc36d2135"
     }
    ]
   },
   {
-   "id": "GNG70-145",
+   "id": "GNG70-147",
    "key": "g7/land-vietnam",
    "type": "image",
    "page": "国のパネル",
@@ -9420,18 +9460,18 @@
    "files": [
     {
      "path": "g7/land-vietnam-420.webp",
-     "bytes": 29142,
-     "sha256": "31af81faeb4c73261148ac8357dfedfabf9be88d7e2f869c202466e40399d136"
+     "bytes": 38308,
+     "sha256": "57ccf57d8ff5e7f0a8f640b860ecb9dd2f6a4fc6fec58f4201fbe5a431b3968a"
     },
     {
      "path": "g7/land-vietnam-760.webp",
-     "bytes": 62662,
-     "sha256": "91184d00fc6a1cef244dc6c26efc092efcc0279c76ab798fcdc1062261695101"
+     "bytes": 82190,
+     "sha256": "1aefc7f23f4aad64d246e715303423a1038e2cac6c4a255b7fb3f5f1465e36da"
     }
    ]
   },
   {
-   "id": "GNG70-146",
+   "id": "GNG70-148",
    "key": "g7/panel-bar",
    "type": "image",
    "page": "話題のパネル",
@@ -9440,18 +9480,18 @@
    "files": [
     {
      "path": "g7/panel-bar-1040.webp",
-     "bytes": 37006,
-     "sha256": "ebd82f59f2b2208d9f1a5138a690a97bb3d901b031e506b8d8a1235d419840ca"
+     "bytes": 37026,
+     "sha256": "d302845ddcacfc7a13e187cf7e3541916967fa8a97a3b052332f760071826e2d"
     },
     {
      "path": "g7/panel-bar-560.webp",
-     "bytes": 16586,
-     "sha256": "319e6c3465f794e6f82bbb0ce32a6bba30696d9415367c63cbbdab9e8441f77e"
+     "bytes": 16462,
+     "sha256": "f4e216a0332bd09c40333b097b48125734d1413362a78219ae945a302241d782"
     }
    ]
   },
   {
-   "id": "GNG70-147",
+   "id": "GNG70-149",
    "key": "g7/panel-cabaret",
    "type": "image",
    "page": "話題のパネル",
@@ -9460,18 +9500,18 @@
    "files": [
     {
      "path": "g7/panel-cabaret-1040.webp",
-     "bytes": 52878,
-     "sha256": "b71561fb539decefaceb4242e9493b37214de19a0e3186abdb5c308cf0fe9d66"
+     "bytes": 79348,
+     "sha256": "d4fe6072682a9aa613a69cdd3eebd9bc367bcbdb064c74b8559cfe9175757c15"
     },
     {
      "path": "g7/panel-cabaret-560.webp",
-     "bytes": 20848,
-     "sha256": "c88ae42612cc7d0bfbd277ab3811b9bbba8a11c0768773386b7b724b8c1d97bb"
+     "bytes": 32216,
+     "sha256": "bf66800e9411ca8ee0f0453312bc195d7cde4b5038270ccf0d211f7988890ad5"
     }
    ]
   },
   {
-   "id": "GNG70-148",
+   "id": "GNG70-150",
    "key": "g7/panel-city",
    "type": "image",
    "page": "話題のパネル",
@@ -9480,18 +9520,18 @@
    "files": [
     {
      "path": "g7/panel-city-1040.webp",
-     "bytes": 47098,
-     "sha256": "afef125090496d17966db37c47f8588b2f5ad5da50af526eb1d5d9a4f3dfb1d4"
+     "bytes": 48206,
+     "sha256": "be0170dd4de498d853fbe8185f8ac220d52de77810984032748c4d12fac2cd9e"
     },
     {
      "path": "g7/panel-city-560.webp",
-     "bytes": 20360,
-     "sha256": "d10333605725a0552cb4e38abd6e802fb79167ecafc7289fdd1b43a3c30b1e9e"
+     "bytes": 20652,
+     "sha256": "7c6ff8f39c23516870f7735413cc4ac0dd3fe026c3277cde85d4458b09ab46f5"
     }
    ]
   },
   {
-   "id": "GNG70-149",
+   "id": "GNG70-151",
    "key": "g7/panel-delivery",
    "type": "image",
    "page": "話題のパネル",
@@ -9500,18 +9540,18 @@
    "files": [
     {
      "path": "g7/panel-delivery-1040.webp",
-     "bytes": 58588,
-     "sha256": "7a07d7ec9492060aeaffd38e48f4f96793a3633f22e760e41edc041b0e945135"
+     "bytes": 45688,
+     "sha256": "cb6a96e07ba2545f7b303de3bae47d0b9ebd25113ddeb1c8e1faf314b3c2ec54"
     },
     {
      "path": "g7/panel-delivery-560.webp",
-     "bytes": 26810,
-     "sha256": "39f9922b22bd3d04916ee27900998109054e45614a6e914f3efc5d90e0c5321e"
+     "bytes": 20592,
+     "sha256": "c22c3fad9c7bbdc9f20f34f72a2003ee452b2314911c0dd916991d7e31a85ffb"
     }
    ]
   },
   {
-   "id": "GNG70-150",
+   "id": "GNG70-152",
    "key": "g7/panel-encounter",
    "type": "image",
    "page": "話題のパネル",
@@ -9520,18 +9560,18 @@
    "files": [
     {
      "path": "g7/panel-encounter-1040.webp",
-     "bytes": 41094,
-     "sha256": "15b34954d86863459d2a094797dd88fa7658840d2c49229c762c5fc3c4d2e5cf"
+     "bytes": 45588,
+     "sha256": "08a4d60989ed70dec87db6bb61ec4a53c0e75d8b2a869d2f387d1ff7cf0c0c0a"
     },
     {
      "path": "g7/panel-encounter-560.webp",
-     "bytes": 17456,
-     "sha256": "fd8176824610cd89a2b10888a1e01c6bd94cb00f7c918dd111101e9c80bc5b50"
+     "bytes": 19242,
+     "sha256": "fbd9b5fb4cc8a795c76f8ef7d35e4e710ebada5d35e9439d331ba31720728202"
     }
    ]
   },
   {
-   "id": "GNG70-151",
+   "id": "GNG70-153",
    "key": "g7/panel-ktv",
    "type": "image",
    "page": "話題のパネル",
@@ -9540,18 +9580,18 @@
    "files": [
     {
      "path": "g7/panel-ktv-1040.webp",
-     "bytes": 55680,
-     "sha256": "cc2de63730d64108ba4763bece1fb5fc16c5f481570d58b963a865d8a88f0eb9"
+     "bytes": 49718,
+     "sha256": "845934fe78e0b22fde30ba1106b68c7af41c11bacd041b9bb7e0bc0f3994acad"
     },
     {
      "path": "g7/panel-ktv-560.webp",
-     "bytes": 20838,
-     "sha256": "b946c8c818eea0e826d58725e102d77d00f6dcb8639a7b5062f1728a680a62b1"
+     "bytes": 16886,
+     "sha256": "1e6560ec85e102c2fc110a80541de737560f2905d883983e3e49f9a9f17289df"
     }
    ]
   },
   {
-   "id": "GNG70-152",
+   "id": "GNG70-154",
    "key": "g7/panel-massage",
    "type": "image",
    "page": "話題のパネル",
@@ -9560,18 +9600,18 @@
    "files": [
     {
      "path": "g7/panel-massage-1040.webp",
-     "bytes": 45950,
-     "sha256": "680e084ddecd860cd0db495667a15ac92c04b5203a05c2de573a3b3f4c4f3b7f"
+     "bytes": 41118,
+     "sha256": "50bfe0847b355e69005172182a53cfc791d30c69ef8f087496168dcdc8cd1180"
     },
     {
      "path": "g7/panel-massage-560.webp",
-     "bytes": 21242,
-     "sha256": "c71ffd2d1dc93a2c711a51d42c74b486aa6823ea6273874eff0d776537e0700e"
+     "bytes": 18594,
+     "sha256": "f5032f2494d82aa2cd6672776e6996481fe9058c29971d10f08d18c4324bee56"
     }
    ]
   },
   {
-   "id": "GNG70-153",
+   "id": "GNG70-155",
    "key": "g7/panel-sauna",
    "type": "image",
    "page": "話題のパネル",
@@ -9580,18 +9620,18 @@
    "files": [
     {
      "path": "g7/panel-sauna-1040.webp",
-     "bytes": 43022,
-     "sha256": "fdd22405e6dd51f98abefef074debf22d7942bea0d21c032913debe851b4e205"
+     "bytes": 38282,
+     "sha256": "7ceeeea70ae4de2a535b642a9a8d1be4deca9fb2e31feec64a84365261d51ef5"
     },
     {
      "path": "g7/panel-sauna-560.webp",
-     "bytes": 18072,
-     "sha256": "e387c9250dd5672b4a7000a6525554dd61ddb13042d4706d980a2c731ba55da5"
+     "bytes": 15752,
+     "sha256": "96f205e6489c62c879603e1db55ac784e8994f7e5e3bcf7d058977f9fc0b0ba1"
     }
    ]
   },
   {
-   "id": "GNG70-154",
+   "id": "GNG70-156",
    "key": "g7/panel-street",
    "type": "image",
    "page": "話題のパネル",
@@ -9600,18 +9640,18 @@
    "files": [
     {
      "path": "g7/panel-street-1040.webp",
-     "bytes": 68772,
-     "sha256": "17a836b0c37f54f98270d2776a3b76c43bf104cc7a1a0c3934bc1be915643ca4"
+     "bytes": 56302,
+     "sha256": "863cb0030c2e9f0b680337efd1ad5f18cd8d52753800b9e65900b25924a50227"
     },
     {
      "path": "g7/panel-street-560.webp",
-     "bytes": 30438,
-     "sha256": "abd1973ed6449d7a0e4271310b5007cc9632ee7db2850025e59dab3420cf3a85"
+     "bytes": 25176,
+     "sha256": "f32c1310431745fb18d046b6f0961ca0a3ad2bc31cc953f74411a2a5489a3447"
     }
    ]
   },
   {
-   "id": "GNG70-155",
+   "id": "GNG70-157",
    "key": "g7/stage-guide",
    "type": "image",
    "page": "バナー",
@@ -9620,28 +9660,28 @@
    "files": [
     {
      "path": "g7/stage-guide-1600.webp",
-     "bytes": 67444,
-     "sha256": "bbececb098f759c371a655dafe9f5afbe74f7c0b82f742248ed6e25c661b6318"
+     "bytes": 64206,
+     "sha256": "f04f7015b489f34d74b4c1d1c9260696c5f00a68ba74996c5cc0535e961a2ad6"
     },
     {
      "path": "g7/stage-guide-2200.webp",
-     "bytes": 102660,
-     "sha256": "e9d81c35ac36273258623a81ad9d14629d97b73ccb2a66abce385005cdd111ae"
+     "bytes": 97598,
+     "sha256": "e05993c936bd276035c7d1ea3b35bbfc7a4305e123c62479cffa5f0cab783a60"
     },
     {
      "path": "g7/stage-guide-960.webp",
-     "bytes": 33656,
-     "sha256": "eb08f06eaa3410726e7863939788e4c74645cce6301375a0deb3d111a4dc016c"
+     "bytes": 32844,
+     "sha256": "5eccf2bceed3acdb4ef9b87384b5d4fe0b993407f3ca53572487f76a49647c44"
     },
     {
      "path": "g7/stage-guide-m.webp",
-     "bytes": 46118,
-     "sha256": "7013ef406f4fbbd96cd4d6fa94158d46b7e8336ab08794797d14e48a4add8ec6"
+     "bytes": 48698,
+     "sha256": "36043d595f362fe3419e3a6a572cd790d42c081f90a1306533a78724c02a7ac1"
     }
    ]
   },
   {
-   "id": "GNG70-156",
+   "id": "GNG70-158",
    "key": "g7/stage-japan",
    "type": "image",
    "page": "バナー",
@@ -9650,28 +9690,28 @@
    "files": [
     {
      "path": "g7/stage-japan-1600.webp",
-     "bytes": 176312,
-     "sha256": "d1e149fdb40ff9fd5276b35fceb3997fba28edc250851b58192b9a09aea348ce"
+     "bytes": 182006,
+     "sha256": "d963c1a6806256bab41f3c51b36e916394b50ddefb2ad3b052efb1ee3f74974b"
     },
     {
      "path": "g7/stage-japan-2200.webp",
-     "bytes": 288944,
-     "sha256": "afe814e4d8226da7934fe6c74bed811ecc4ffa6c2b7dc676004a5fa4edac9955"
+     "bytes": 297984,
+     "sha256": "ba151032313d91fd1b01848d850485baf428b4eda0e3a45c04d58e28f0e42f35"
     },
     {
      "path": "g7/stage-japan-960.webp",
-     "bytes": 73274,
-     "sha256": "8a977743aecae2e1f4eba1f35906ad5edf9b553c78e68395cf2570de2372b767"
+     "bytes": 77102,
+     "sha256": "28366b466c67f184bbf577ed4c9e889793978fac9775ad1ca984a14149821ef7"
     },
     {
      "path": "g7/stage-japan-m.webp",
-     "bytes": 133920,
-     "sha256": "6fd0c26bc8c17760ef9e2e6c107132ccb7af76677ea179eda0cbbe6e9b21acc1"
+     "bytes": 80804,
+     "sha256": "75eb4b3f0da52c168ebaf60d6096c091705507a6e7fbc290cafb0e1fa8802f6d"
     }
    ]
   },
   {
-   "id": "GNG70-157",
+   "id": "GNG70-159",
    "key": "g7/stage-korea",
    "type": "image",
    "page": "バナー",
@@ -9680,28 +9720,28 @@
    "files": [
     {
      "path": "g7/stage-korea-1600.webp",
-     "bytes": 88888,
-     "sha256": "4dba093c85017d7b4901b1d55ebf4bb34f3529439461a1d4b0527e598923235e"
+     "bytes": 115044,
+     "sha256": "eeed41245f83d474621eeddc850c3efe08d12eff1cdd8e6e718aea5a9689f851"
     },
     {
      "path": "g7/stage-korea-2200.webp",
-     "bytes": 147844,
-     "sha256": "7442a2ee223ce7c54bbd6693062356e2e49624cf70ad9d814d57e2457a026a07"
+     "bytes": 187780,
+     "sha256": "4a3b08a03465a6023fe81cd9c58c06be47d24be0e4343b7faee5065a1b25e51f"
     },
     {
      "path": "g7/stage-korea-960.webp",
-     "bytes": 37864,
-     "sha256": "71643c70050e1000e62021d1b14b76bf2b1e59f2e9840df32f344c5ed3aff8bf"
+     "bytes": 49690,
+     "sha256": "b164389e2005293c0f62bae6e16b6ad0ebe4a8f5315904e9328e48ea8cdca031"
     },
     {
      "path": "g7/stage-korea-m.webp",
-     "bytes": 85962,
-     "sha256": "53442202c3ba7721e599c6f83b2c25ba9235ce151c69e12c8c752eab4b32f8e9"
+     "bytes": 95626,
+     "sha256": "59bcf591adfdc7618773dc569eecfec2fa787566407199a11d448497d9223e06"
     }
    ]
   },
   {
-   "id": "GNG70-158",
+   "id": "GNG70-160",
    "key": "g7/stage-main",
    "type": "image",
    "page": "バナー",
@@ -9710,28 +9750,28 @@
    "files": [
     {
      "path": "g7/stage-main-1600.webp",
-     "bytes": 141442,
-     "sha256": "87f2b4d3f89daac996d46da0b90b9b8c5a6bd72f28f99ce10ce37126a3ab917f"
+     "bytes": 147848,
+     "sha256": "0ac879a9a05301a250c1607f41bafe86fbc21ddb6a2508e12ff3c8647bf854de"
     },
     {
      "path": "g7/stage-main-2200.webp",
-     "bytes": 227586,
-     "sha256": "e56ccb79278965dc850d696dd2cee96f5788ee881ebf781f974e18218c638cb5"
+     "bytes": 241104,
+     "sha256": "0afbdf942c0880e9fc76ea6f42b93af826eabaa05d0a0e6537094750116e0baa"
     },
     {
      "path": "g7/stage-main-960.webp",
-     "bytes": 62054,
-     "sha256": "61f1179523ae9920efa9478842c39311311ac4e6e9d9597f6dff7736b5e92211"
+     "bytes": 63256,
+     "sha256": "b9c24f64ad2766afbbf094ce2027ca9c5f8c7eb0377dfbb3d81ff115e0c2b7c0"
     },
     {
      "path": "g7/stage-main-m.webp",
-     "bytes": 110778,
-     "sha256": "02eb5bfc03b0c702a6bd64635283a0ea0b26f05758d09995fcf2549d581d9d0b"
+     "bytes": 103366,
+     "sha256": "e2b89e3fffa67602394cd44e5c4144f37714f241a51200141b31ed09ec10956e"
     }
    ]
   },
   {
-   "id": "GNG70-159",
+   "id": "GNG70-161",
    "key": "g7/stage-premium",
    "type": "image",
    "page": "バナー",
@@ -9740,28 +9780,28 @@
    "files": [
     {
      "path": "g7/stage-premium-1600.webp",
-     "bytes": 125842,
-     "sha256": "2e54b42522215c185c7dfda06deb21f0b8e30db116c1ce273173cc381448cb6a"
+     "bytes": 110012,
+     "sha256": "ea2f72fa66b74495454d352aa2d69db2f7a40a8b8c167efba7e55f853ea38e16"
     },
     {
      "path": "g7/stage-premium-2200.webp",
-     "bytes": 198616,
-     "sha256": "25be9ffbdf9168a0907e751de7de3ef89e908359cdc4116bf1f0c4731f549804"
+     "bytes": 175356,
+     "sha256": "970925a88d7002e6e171ad90e7c984c4abf9491d8c13d1e57f5c8ce517c077d8"
     },
     {
      "path": "g7/stage-premium-960.webp",
-     "bytes": 56524,
-     "sha256": "a2bbd7acd3d19a54ae67cd7cecca9d791de7447ae99d578c9ee9892c18bc5b47"
+     "bytes": 50846,
+     "sha256": "6fdde421172abd814edf8aedeb4ef14d41465c53fab2cb8515c7bb22429c7bc5"
     },
     {
      "path": "g7/stage-premium-m.webp",
-     "bytes": 87186,
-     "sha256": "5154859f35959658e6710bd05bce6d67dbcfc1e87ce341e3ce9ff98152cdfa72"
+     "bytes": 86466,
+     "sha256": "c4fb6a201ac25fcb60dada6f3fe3a09ffe612fdd0fcdd61ff9077559d87c9670"
     }
    ]
   },
   {
-   "id": "GNG70-160",
+   "id": "GNG70-162",
    "key": "g7/stage-thailand",
    "type": "image",
    "page": "バナー",
@@ -9770,23 +9810,23 @@
    "files": [
     {
      "path": "g7/stage-thailand-1600.webp",
-     "bytes": 150228,
-     "sha256": "c3315855763b450ef96ac9629078b7cc5051a58f34542c3902b880c8ccf2b5c3"
+     "bytes": 116380,
+     "sha256": "616a13979ddee583a50d28d369fe77e9d1f73a42b5a6411235b90e2730744c45"
     },
     {
      "path": "g7/stage-thailand-2200.webp",
-     "bytes": 250044,
-     "sha256": "89c78562b060266c9128d6ce17b7b7b51eb0fb542394a4e2591f5ac68f68109a"
+     "bytes": 191464,
+     "sha256": "452d76509dfddafd6352fea20689d049ac83cb24bc6140a23c03a81d5ff2323a"
     },
     {
      "path": "g7/stage-thailand-960.webp",
-     "bytes": 64124,
-     "sha256": "b67cde76fc49345835227e5810368a30417488faac62c83ec6958b48923a7eac"
+     "bytes": 49496,
+     "sha256": "f64bc0b5ca0bd474ba80ff49a415a0babf3f135bdebb418e316a7cff1ad81d77"
     },
     {
      "path": "g7/stage-thailand-m.webp",
-     "bytes": 86108,
-     "sha256": "e13d43b6a472ec2ee07b2e22c0d174a2f2355a8eba34218d10dd8cf35c087666"
+     "bytes": 114834,
+     "sha256": "7545b0b79ae667f6b3aba863a7e3bdfb11bd5f704eadba5b29c3e9e626cda35e"
     }
    ]
   }

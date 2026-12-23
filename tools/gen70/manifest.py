@@ -9,6 +9,6 @@ for f in sorted(os.listdir('src/media/g7')):
 typ={'stage':'バナー','panel':'話題のパネル','land':'国のパネル','deco':'装飾','head':'見出し','genre':'ジャンルのパネル','cut':'人物の切り抜き','cover':'記事カードの表紙'}
 for n,(k,fs) in enumerate(g.items(),1):
     m['assets'].append(dict(id=f'GNG70-{n:03d}',key=f'g7/{k}',type='image',page=typ[k.split('-')[0]],source='Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）',rights='オリジナル生成。人物は架空のモデル',files=[dict(path=f'g7/{f}',bytes=os.path.getsize(f'src/media/g7/{f}'),sha256=hashlib.sha256(open(f'src/media/g7/{f}','rb').read()).hexdigest()) for f in fs]))
-m['version']='7.1'
+m['version']='7.2'
 json.dump(m,open('src/media/manifest.json','w'),ensure_ascii=False,indent=1)
 print(len(g))

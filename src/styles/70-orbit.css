@@ -1,14 +1,14 @@
 /* ===== 6.0「軌道から路地へ」：全面のヒーロー、衛星マップ、宇宙から見た夜 ===== */
 
 /* ヒーロー：映像を端から端まで見せ、文字の側だけを暗くする（パネルは置かない） */
-.hero__t, .chero__t { text-shadow: 0 1px 24px rgba(6, 8, 22, .7); }
-.hero, .chero { background: #060816; }
+.hero__t, .chero__t { text-shadow: 0 1px 24px rgba(20, 8, 15, .7); }
+.hero, .chero { background: #14080F; }
 @media (min-width: 768px) {
   .hero .cv, .chero .cv, .hero__bg, .chero__bg { left: 0; width: 100%; -webkit-mask-image: none; mask-image: none; }
   .hero::before, .chero::before {
     background:
-      linear-gradient(90deg, rgba(6, 8, 22, .86) 0%, rgba(6, 8, 22, .6) 34%, rgba(6, 8, 22, .08) 68%, rgba(6, 8, 22, 0) 100%),
-      linear-gradient(0deg, rgba(6, 8, 22, .72) 0%, rgba(6, 8, 22, 0) 46%);
+      linear-gradient(90deg, rgba(20, 8, 15, .86) 0%, rgba(20, 8, 15, .6) 34%, rgba(20, 8, 15, .08) 68%, rgba(20, 8, 15, 0) 100%),
+      linear-gradient(0deg, rgba(20, 8, 15, .72) 0%, rgba(20, 8, 15, 0) 46%);
   }
   .hero--top { min-height: 420px; align-items: flex-end; }
   .hero--top .hero__in { padding-bottom: 32px; }
@@ -25,7 +25,7 @@
 @media (max-width: 767px) {
   .hero--top { min-height: 290px; align-items: flex-end; }
   .hero--top .hero__t { font-size: clamp(27px, 7.8vw, 34px); }
-  .hero::before, .chero::before { background: linear-gradient(0deg, rgba(6, 8, 22, .92) 0%, rgba(6, 8, 22, .62) 45%, rgba(6, 8, 22, .12) 100%); }
+  .hero::before, .chero::before { background: linear-gradient(0deg, rgba(20, 8, 15, .92) 0%, rgba(20, 8, 15, .62) 45%, rgba(20, 8, 15, .12) 100%); }
 }
 .cv--home { --cv-pos: 62% 50%; }
 /* スマホでは送りボタンが見出しに重なるので、写真の上側へ寄せる */
@@ -116,5 +116,5 @@
 @media (min-width: 1024px) { .sh__t { font-size: 24px; } :root { --sec-gap: 44px; } }
 
 /* はじめての方への帯：面の色だけで区切る */
-.gband--plain { background: #11152F; border-color: var(--c-border); }
+.gband--plain { background: #211019; border-color: var(--c-border); }
 @media (min-width: 1024px) { .ph--bg .ph__d { max-width: 34em; } }

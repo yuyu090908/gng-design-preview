@@ -13,13 +13,14 @@ import { mkdtemp, mkdir, writeFile, readFile, cp, rm, readdir } from 'node:fs/pr
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
-import { loadSite } from './lib/data.mjs';
+import { loadSite, COUNTRY_EN } from './lib/data.mjs';
 import { makeLinker, href } from './lib/content.mjs';
 import { panelArt } from './lib/panel-art.mjs';
 import { PATHS } from './lib/icons.mjs';
 import { CANONICAL, INDEXABLE } from './lib/components.mjs';
-import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
+import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, castPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
 import { geoCss } from './lib/geo.mjs';
+import { decorate } from './lib/facets.mjs';
 
 const OUT = 'dist';
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -180,6 +181,8 @@ async function build() {
   await rm(OUT, { recursive: true, force: true });
   const assets = await buildAssets();
   setArt(assets.art, assets.media);
+  // 7.0：記事ごとに話題・種類・表紙の画像を決める（記事ページの見出しと OGP は元の画像のまま）
+  decorate(site, (k) => assets.media[k], Object.fromEntries(Object.entries(COUNTRY_EN).map(([k, v]) => [k, v.toLowerCase()])));
   // 検索索引・保存・ランキングにも一覧と同じ画像を渡す。
   for (const p of site.posts) if (!p.thumb) p.thumb = articleCover(p);
 
@@ -191,6 +194,7 @@ async function build() {
   await put('/features/', featuresPage(site, assets), site.updated);
   await put('/area/', areaPage(site, assets), site.updated);
   await put('/ranking/', rankingPage(site, assets), site.updated);
+  if (site.cast.length) await put('/cast/', castPage(site, assets), site.cast[0].modified);
   // はじめての方へ・よくある質問（元サイトに同じ URL のページがあれば、そちらを優先）
   if (!site.pages.some((p) => p.path === '/guide/')) await put('/guide/', guidePage(site, assets));
   if (!site.pages.some((p) => p.path === '/faq/')) await put('/faq/', faqPage(site, assets));
@@ -207,7 +211,7 @@ async function build() {
 
   // 検索・並び替え用の軽い索引（本文は含めない）
   await write('/search-index.json', JSON.stringify(site.posts.map((p) => ({
-    u: href(p.path), t: p.title, e: p.excerpt, c: p.cat?.name || '', k: p.catIds, i: p.thumb, d: p.date, m: p.modified, r: p.readMin,
+    u: href(p.path), t: p.title, e: p.excerpt, c: p.cat?.name || '', k: p.catIds, i: p.thumb, d: p.date, m: p.modified, r: p.readMin, g: p.topic.key, y: p.kind,
   }))));
 
   // サイトマップと robots.txt

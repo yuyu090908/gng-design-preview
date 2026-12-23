@@ -1,5 +1,5 @@
 {
- "version": "6.0",
+ "version": "7.0",
  "generated": "2026-12-22",
  "note": "映像・写真素材の台帳。素材は src/media/<種類>/ に置き、ビルド時に各ファイルの SHA-256 を照合してから dist/assets/media/ に書き出す。",
  "encoding": {
@@ -6457,6 +6457,2456 @@
      "path": "orbit/world-2400.webp",
      "bytes": 199606,
      "sha256": "d53f2fe5ebf4836ac6b191272da202fce3331b22cd91fd70530d5f3434256e4f"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-001",
+   "key": "g7/banner-guide",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-guide-1600.webp",
+     "bytes": 45546,
+     "sha256": "c45d42a436189cb6b14c413bf24931c2ce40816e313ebc13b9af6139d64c00af"
+    },
+    {
+     "path": "g7/banner-guide-2200.webp",
+     "bytes": 66864,
+     "sha256": "cbbcb02e90296695dd46a0efa1402792279bd4bb5470951d96bffd1607807f64"
+    },
+    {
+     "path": "g7/banner-guide-960.webp",
+     "bytes": 24756,
+     "sha256": "25f01af528ecdf82f3fe6517e95b16fe65e518ad1c49da1a773c3bd97eeb639f"
+    },
+    {
+     "path": "g7/banner-guide-m.webp",
+     "bytes": 25098,
+     "sha256": "3c65907aaff09751b3087a621fe4f7dba4f9c200550b9e9d7d4e2f93eb6e159d"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-002",
+   "key": "g7/banner-japan",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-japan-1600.webp",
+     "bytes": 74608,
+     "sha256": "e04c914c58f2bf0489f987572ea318fa06898442594bb4db607f70c611010c33"
+    },
+    {
+     "path": "g7/banner-japan-2200.webp",
+     "bytes": 114196,
+     "sha256": "67f0be459616fd7c4f86d1b66f596839ee13a27dc9b941f39d45572e525b7ad3"
+    },
+    {
+     "path": "g7/banner-japan-960.webp",
+     "bytes": 37876,
+     "sha256": "2447959dd21bd3f4410ac1e049966d1b0c3fb5129da5af2b69611040df91e63d"
+    },
+    {
+     "path": "g7/banner-japan-m.webp",
+     "bytes": 46524,
+     "sha256": "1c53429f648503ffb5b1b5e4e28074878a151ec8e8b1c43e916b23c4b187cd7f"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-003",
+   "key": "g7/banner-korea",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-korea-1600.webp",
+     "bytes": 93636,
+     "sha256": "b8e7b957fed83b27a31ea2989704a62b082b01d2fd689526ceda9714033fa2a6"
+    },
+    {
+     "path": "g7/banner-korea-2200.webp",
+     "bytes": 157136,
+     "sha256": "624f756ada08c4c62d76c673e3c468b8363f848664e167255bf4a658890ac98b"
+    },
+    {
+     "path": "g7/banner-korea-960.webp",
+     "bytes": 39628,
+     "sha256": "ff1b9a9008ceb953c84094a5e98636695504148b1bb8b66f731dfe5f36c9a000"
+    },
+    {
+     "path": "g7/banner-korea-m.webp",
+     "bytes": 67976,
+     "sha256": "cee7470e4435f9e1ac39bb10e69039f5345fb2117092a76f180a260847745d83"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-004",
+   "key": "g7/banner-main",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-main-1600.webp",
+     "bytes": 80660,
+     "sha256": "ea4fab89c446f24552c0b694706471480ceaaed36b111b115b1ac37d475494f6"
+    },
+    {
+     "path": "g7/banner-main-2200.webp",
+     "bytes": 125824,
+     "sha256": "afead881fd7e4e51271ea0d2345bb5e482445655a2b71f5e2d981ee8892ff325"
+    },
+    {
+     "path": "g7/banner-main-960.webp",
+     "bytes": 39250,
+     "sha256": "5298b530edee09e2910071e2179bd04f89ec24701e8f35a84da9cbadfb790692"
+    },
+    {
+     "path": "g7/banner-main-m.webp",
+     "bytes": 52128,
+     "sha256": "a6250ae5284374eb2aa6d7e46f7540868bc5cdf3859eab64958cdd0b4800dc2a"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-005",
+   "key": "g7/banner-premium",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-premium-1600.webp",
+     "bytes": 82722,
+     "sha256": "04735bfcb03bdce0cf1fa268261ed080bcc37c0df4f335647891fcdaf496cc5e"
+    },
+    {
+     "path": "g7/banner-premium-2200.webp",
+     "bytes": 133714,
+     "sha256": "dca7d26d5c424ac078cb413f977b357de2ec909042ff81d8edd85b697cc48022"
+    },
+    {
+     "path": "g7/banner-premium-960.webp",
+     "bytes": 37540,
+     "sha256": "4bce3049683fe89a608fcdd0d5b173a9d227f286f44384c79a97fb9469256023"
+    },
+    {
+     "path": "g7/banner-premium-m.webp",
+     "bytes": 59136,
+     "sha256": "ba6134683440aa769da35e0ef6ab3b15f582be24331d44004b30bdf7af6c64fd"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-006",
+   "key": "g7/banner-thailand",
+   "type": "image",
+   "page": "バナー",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/banner-thailand-1600.webp",
+     "bytes": 95250,
+     "sha256": "eb0995c1edcba0d0e9324e28ab0adf5ddbc0aa2e9a926e38421e1c0b3eac7adb"
+    },
+    {
+     "path": "g7/banner-thailand-2200.webp",
+     "bytes": 151594,
+     "sha256": "28f8aebb7c6ad8c11ce2d369dae33bda7bec24e9ce7ad1a64cba4033d3a36102"
+    },
+    {
+     "path": "g7/banner-thailand-960.webp",
+     "bytes": 44178,
+     "sha256": "1e43796b91c59f83b91d3c481b500030c28329033efee71bb75c7516785c7974"
+    },
+    {
+     "path": "g7/banner-thailand-m.webp",
+     "bytes": 62420,
+     "sha256": "ee56fded6d558e8d75051dbaa879fa019a7922bc0eec8316b9a9bbb95f455ef0"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-007",
+   "key": "g7/cover-bar-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-bar-1-480.webp",
+     "bytes": 12932,
+     "sha256": "eb1b765b08187e49f05fe4a9e3dc3a69711b0e931f0f832fdb220f091970e779"
+    },
+    {
+     "path": "g7/cover-bar-1-960.webp",
+     "bytes": 30596,
+     "sha256": "2f77318a4dcdd9dd5e033e9dcacb3f16741ea8274c6fc641957959c2bd397c5e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-008",
+   "key": "g7/cover-bar-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-bar-2-480.webp",
+     "bytes": 18974,
+     "sha256": "98ed916ca5bc9121b760e3abc4aeb5ac0dd1e4e3fe219d08f257a0a0ecdebffa"
+    },
+    {
+     "path": "g7/cover-bar-2-960.webp",
+     "bytes": 48174,
+     "sha256": "e2e8c355e2a23758a4c82449218d3921d83b3b01ff4ff0002239755f81309afe"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-009",
+   "key": "g7/cover-bar-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-bar-3-480.webp",
+     "bytes": 11522,
+     "sha256": "458f4dd88768b1cbfab4ad1368ea559a272ca555d5c2246c08ca811b5ec7cc44"
+    },
+    {
+     "path": "g7/cover-bar-3-960.webp",
+     "bytes": 29110,
+     "sha256": "09f7b741a0a51d55928abf65987a0a4486c2f0a530b188d789766c8a8d290911"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-010",
+   "key": "g7/cover-bar-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-bar-4-480.webp",
+     "bytes": 14286,
+     "sha256": "e852b4a799ae701562b54f2c4e0fd2c170dc9563cf1350adbb8a7329d51e93a7"
+    },
+    {
+     "path": "g7/cover-bar-4-960.webp",
+     "bytes": 33258,
+     "sha256": "e57aed62cdbc6970b3154594e416c50c3157c21a9c6998db8487c56da6e74222"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-011",
+   "key": "g7/cover-bar-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-bar-5-480.webp",
+     "bytes": 9282,
+     "sha256": "0eee2a748a87799e87676984d37ed577d96a80cf1758ae4d1d6f50f0ba1513b0"
+    },
+    {
+     "path": "g7/cover-bar-5-960.webp",
+     "bytes": 24334,
+     "sha256": "98dfea2f005b76a40ff0306ed1301fd1267e5eb1cd7f9211649da09230559857"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-012",
+   "key": "g7/cover-barber-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-barber-1-480.webp",
+     "bytes": 12982,
+     "sha256": "0bbc4c2db593652c960008689840f371fcb706063efad8f7be82d15030324319"
+    },
+    {
+     "path": "g7/cover-barber-1-960.webp",
+     "bytes": 29598,
+     "sha256": "199b9341c6e5a1a65beb62f1e013528d53c2941f12822db808a99cdf0ec6f57d"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-013",
+   "key": "g7/cover-cabaret-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-cabaret-1-480.webp",
+     "bytes": 24320,
+     "sha256": "e3291684fda90358d499d92274308d52fb6d0c2218ca0c71e69b6a1fedbd515b"
+    },
+    {
+     "path": "g7/cover-cabaret-1-960.webp",
+     "bytes": 66196,
+     "sha256": "1132861716d38c3b6ba81cceb6f31cf35da56917b2b51b3efc9fb48854f4160d"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-014",
+   "key": "g7/cover-cabaret-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-cabaret-2-480.webp",
+     "bytes": 7808,
+     "sha256": "d759a1b5da94f36a5d0671869031691757eb4fc67fd0a5fd51e12517ee353d94"
+    },
+    {
+     "path": "g7/cover-cabaret-2-960.webp",
+     "bytes": 19078,
+     "sha256": "2ba7b9cf3307e9e16e115f303aca72e33828fa04941544aff3120fa3728b1ce5"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-015",
+   "key": "g7/cover-cabaret-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-cabaret-3-480.webp",
+     "bytes": 11016,
+     "sha256": "8d2b4d11b2430aa67ccdbe416b977ba6758da8b2860fa60e3bc67de758070500"
+    },
+    {
+     "path": "g7/cover-cabaret-3-960.webp",
+     "bytes": 28448,
+     "sha256": "f4bc0bdc57efb890c851aab821e21a87fa9baa9f1b58bb4b92071b347aa2ffd0"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-016",
+   "key": "g7/cover-cafe-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-cafe-1-480.webp",
+     "bytes": 7558,
+     "sha256": "a6ec8bc688837b9242fb73b3f851a8b9a10d75a88ed484f9a91f860cc7c89bee"
+    },
+    {
+     "path": "g7/cover-cafe-1-960.webp",
+     "bytes": 19394,
+     "sha256": "2f0b064ad6fb17c9234f562f95b784a5431b6cb89d2b21972939a4d60caec778"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-017",
+   "key": "g7/cover-city-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-1-480.webp",
+     "bytes": 8122,
+     "sha256": "43c61395e752b13a07dbf869fab8d6b927ee2510d0029a2a604ff05051d7983f"
+    },
+    {
+     "path": "g7/cover-city-1-960.webp",
+     "bytes": 19322,
+     "sha256": "32cb271217634a8f25d393e59c311bc1e9fca2be556f8ab8d2c3081689269dbb"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-018",
+   "key": "g7/cover-city-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-2-480.webp",
+     "bytes": 13048,
+     "sha256": "bd11c2e6d0f22692aa7ca3d72b61a4cdac8b084aba5001082dfbec5c68f2be4e"
+    },
+    {
+     "path": "g7/cover-city-2-960.webp",
+     "bytes": 29736,
+     "sha256": "482bc3db9debcaf794f51c6fde365bfb52c9b62c504617f87c8f75dac5598032"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-019",
+   "key": "g7/cover-city-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-3-480.webp",
+     "bytes": 12648,
+     "sha256": "04a3059721b6c12058d1c5f5398a2b562cb58f70be3079cbf74b8612381b1eb2"
+    },
+    {
+     "path": "g7/cover-city-3-960.webp",
+     "bytes": 30540,
+     "sha256": "d7b7dfc248748b24f14815bdd32fa77011bc4e2d2fc82fe428872fdc466b7685"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-020",
+   "key": "g7/cover-city-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-4-480.webp",
+     "bytes": 24760,
+     "sha256": "4241789715ee7923f7f1b285dfd2e49e521d4a8a12bba25f62e5018e40baf20e"
+    },
+    {
+     "path": "g7/cover-city-4-960.webp",
+     "bytes": 87614,
+     "sha256": "a05bcd3cca0e775e96b1161526b44405be978781683722532513558494017c7c"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-021",
+   "key": "g7/cover-city-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-5-480.webp",
+     "bytes": 12704,
+     "sha256": "6af4fb612884124bc87224a67b35c47f32fd4aabbb71cf9836d9a5a42e515702"
+    },
+    {
+     "path": "g7/cover-city-5-960.webp",
+     "bytes": 31434,
+     "sha256": "0404cf159647c13752b151842c39e65aab661880ae300dee133f818221d89c38"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-022",
+   "key": "g7/cover-city-6",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-6-480.webp",
+     "bytes": 12532,
+     "sha256": "b478a9eaa98bd7cd6d38011503ca52c5a752835c8150d6b3199f5c4be1c2f13c"
+    },
+    {
+     "path": "g7/cover-city-6-960.webp",
+     "bytes": 28522,
+     "sha256": "b307ba8c35d8bbee1cefcc767725f411032b5dbd12d47fbca563ad22dca284dd"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-023",
+   "key": "g7/cover-city-7",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-7-480.webp",
+     "bytes": 25742,
+     "sha256": "39ce197f0cf16facc81864003e76693d2d0cbb1c4a6c323e250ee26117d3b93e"
+    },
+    {
+     "path": "g7/cover-city-7-960.webp",
+     "bytes": 91328,
+     "sha256": "de0b4df37aeedf9c5601eadfe30f4aec4e77e60ffac5ef8608075cd490d5e626"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-024",
+   "key": "g7/cover-city-8",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-city-8-480.webp",
+     "bytes": 10308,
+     "sha256": "bc0f2739e48e9282210bf4e24d5510f7f5269efac8e85ad4cc503131d1e6fd10"
+    },
+    {
+     "path": "g7/cover-city-8-960.webp",
+     "bytes": 24746,
+     "sha256": "adb4892a99b6adfaca22901a8b03142a81358b10838cc771bcf8f601b1eb6199"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-025",
+   "key": "g7/cover-delivery-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-1-480.webp",
+     "bytes": 7336,
+     "sha256": "0aec43d42cf924cd960f3f7bb57e68561163efe545dd249bc98f2ccc6ba241ec"
+    },
+    {
+     "path": "g7/cover-delivery-1-960.webp",
+     "bytes": 16712,
+     "sha256": "075d21c8c41cc1b02e6f2a670219db4a9e3c1a7025f68e99def8b1a59f6f70a5"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-026",
+   "key": "g7/cover-delivery-10",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-10-480.webp",
+     "bytes": 12152,
+     "sha256": "54735734fd9556157dc165937c3a5b2242deff04260dccc2532fb7b59298d123"
+    },
+    {
+     "path": "g7/cover-delivery-10-960.webp",
+     "bytes": 28642,
+     "sha256": "043f47fe2d199569455e97cee975eacbec681c1201a7efec91b6e7e884f66858"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-027",
+   "key": "g7/cover-delivery-11",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-11-480.webp",
+     "bytes": 18162,
+     "sha256": "e6ad78782f41d9c11cc0030f3ab4ebf7c7df1b79ba2a558e3d429ece7c471bfb"
+    },
+    {
+     "path": "g7/cover-delivery-11-960.webp",
+     "bytes": 51088,
+     "sha256": "880cd257608af9a29a22f287e9d267dd5fadbc487bc523befaa346ec6705ff1f"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-028",
+   "key": "g7/cover-delivery-12",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-12-480.webp",
+     "bytes": 12556,
+     "sha256": "9a6831574fbefb3a241721d4e46640c3afaec88d3a3ba68a73f4f5b3d606e6b9"
+    },
+    {
+     "path": "g7/cover-delivery-12-960.webp",
+     "bytes": 32052,
+     "sha256": "6c6ac45c9559ea5e74f9685f302bb992ee27bbda812501a1de814c9f941af815"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-029",
+   "key": "g7/cover-delivery-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-2-480.webp",
+     "bytes": 17308,
+     "sha256": "7e93411b20f63cdb315da86c43e203a5ef84b60a18110fb995a8f7277601db72"
+    },
+    {
+     "path": "g7/cover-delivery-2-960.webp",
+     "bytes": 44912,
+     "sha256": "6e18a2d9077628683925650dab17182e98d0e18cb8583d50fb5127aea38dafe7"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-030",
+   "key": "g7/cover-delivery-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-3-480.webp",
+     "bytes": 10506,
+     "sha256": "6465c987ba26cbb7e9282b5b624d6b427c9cd48c4cca3c88f2e1aacf87b058f1"
+    },
+    {
+     "path": "g7/cover-delivery-3-960.webp",
+     "bytes": 23668,
+     "sha256": "08509a512572c794dc79dc1baf466bf26c776bc67f834cb9e9d8684d3253b20e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-031",
+   "key": "g7/cover-delivery-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-4-480.webp",
+     "bytes": 8274,
+     "sha256": "b8c8281b39538b3b794dd304ff7b194bf1aaa0f297f1d79f6b5acb49bf30f5cd"
+    },
+    {
+     "path": "g7/cover-delivery-4-960.webp",
+     "bytes": 19706,
+     "sha256": "929905019cfa44a57d0a5894e575ea5430a8fb9c911ce206a6e8a22e7bd2fc83"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-032",
+   "key": "g7/cover-delivery-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-5-480.webp",
+     "bytes": 12280,
+     "sha256": "cc8efdcd1bb94f2efecc41bb4dbc8fed868583553e28c7f7bf05fc351756468a"
+    },
+    {
+     "path": "g7/cover-delivery-5-960.webp",
+     "bytes": 30610,
+     "sha256": "c16edacbb7dfa9c38a398b038f99f4fe0f5f8082ba07b7053b260b37a2da016c"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-033",
+   "key": "g7/cover-delivery-6",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-6-480.webp",
+     "bytes": 12130,
+     "sha256": "0679b68367163c68bd22f028b1f4cd7e6465a1ee1ac91fcc240454d006943cae"
+    },
+    {
+     "path": "g7/cover-delivery-6-960.webp",
+     "bytes": 31322,
+     "sha256": "df7e9b13ae5ea021dfea6b438c408a610536c3c429436dd78efd53182bb178b6"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-034",
+   "key": "g7/cover-delivery-7",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-7-480.webp",
+     "bytes": 13592,
+     "sha256": "943d84e0aec27b193ff137baf3a43e6ef203989a64a6bd68fc2b7d099d1a3462"
+    },
+    {
+     "path": "g7/cover-delivery-7-960.webp",
+     "bytes": 32930,
+     "sha256": "a46a183d4d579b46bcb6504fe642e4b148483f49cb6aab71eab41ce4f650172f"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-035",
+   "key": "g7/cover-delivery-8",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-8-480.webp",
+     "bytes": 19620,
+     "sha256": "abb5a18272f4ca928401693ed72afe019a5d23644ecbad80041c0c98a87e155b"
+    },
+    {
+     "path": "g7/cover-delivery-8-960.webp",
+     "bytes": 68170,
+     "sha256": "292d79047038fd0a9cd1308a71ee9829b444c657927cdb688bb8a3b1c761a874"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-036",
+   "key": "g7/cover-delivery-9",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-delivery-9-480.webp",
+     "bytes": 8708,
+     "sha256": "6d3e84497cfa6ac7b13f59e22385083aaa55e43ed60727a7b1b430e9ccc70997"
+    },
+    {
+     "path": "g7/cover-delivery-9-960.webp",
+     "bytes": 20832,
+     "sha256": "902e9cda894529bd0f3624b3cb87b752fd4b4d7ba49ae6bbcf3b07f806023799"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-037",
+   "key": "g7/cover-encounter-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-encounter-1-480.webp",
+     "bytes": 9920,
+     "sha256": "3750d22cfa1a8e5372c9a17b4079e4ad2457a7333c2e1b1a1f96c686f46f2e4f"
+    },
+    {
+     "path": "g7/cover-encounter-1-960.webp",
+     "bytes": 22988,
+     "sha256": "9ab7ea974419a75cefbd9a7d5c14f2b6820d202bd6ac2fa4f848875a2ce6f0d7"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-038",
+   "key": "g7/cover-encounter-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-encounter-2-480.webp",
+     "bytes": 7404,
+     "sha256": "6435763330a6bc38f946be9f9ec93c6d9e65f8a90afda4eab5e89d029c882b86"
+    },
+    {
+     "path": "g7/cover-encounter-2-960.webp",
+     "bytes": 17644,
+     "sha256": "ecfea6c174337931a28bf774de9fbb8766962209e6bc9c79ff497ebc16d8891a"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-039",
+   "key": "g7/cover-encounter-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-encounter-3-480.webp",
+     "bytes": 12982,
+     "sha256": "151934ec1d691595d0f66c592219e4aff5deffcceca5ae7667d2f2f6588d96a6"
+    },
+    {
+     "path": "g7/cover-encounter-3-960.webp",
+     "bytes": 31318,
+     "sha256": "bf9c8cb43a0ad95267ab550ee06b371359d730ef3d98da96051ea4d98dfbdfb4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-040",
+   "key": "g7/cover-encounter-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-encounter-4-480.webp",
+     "bytes": 8420,
+     "sha256": "f156b84634ec3af5fe623436c04304d68a2d4b05049b9d94cd248e089890497f"
+    },
+    {
+     "path": "g7/cover-encounter-4-960.webp",
+     "bytes": 21550,
+     "sha256": "0697321888949552158e3a126c76b98a76bc40c990ce037ed5550c2e25e2697b"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-041",
+   "key": "g7/cover-encounter-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-encounter-5-480.webp",
+     "bytes": 9152,
+     "sha256": "18f982e88ddf6ab55a6d0926b29536365544cd00a1caba1cb18e9b1550a1f739"
+    },
+    {
+     "path": "g7/cover-encounter-5-960.webp",
+     "bytes": 20832,
+     "sha256": "10596f6c9c706e1a06fc3b2325add06e244bb1a0c279cd9a96eeda8037c67831"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-042",
+   "key": "g7/cover-escort-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-escort-1-480.webp",
+     "bytes": 11474,
+     "sha256": "a336a084f88002b81b7f14c9529cca0d2315a924620039235c4743328669dbd8"
+    },
+    {
+     "path": "g7/cover-escort-1-960.webp",
+     "bytes": 26118,
+     "sha256": "e3efbde26d4a52a965790e97e9710b0796747863049c5b14cb704ec3438a00c6"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-043",
+   "key": "g7/cover-escort-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-escort-2-480.webp",
+     "bytes": 10222,
+     "sha256": "c8c7312285b7fe43ba49c5f9c983b6e84d4632cf21a03446f0a730d0dcecde41"
+    },
+    {
+     "path": "g7/cover-escort-2-960.webp",
+     "bytes": 23584,
+     "sha256": "53049f9e8dc5f3cbec812a777df71c9a00b6e823fc0f5c233f133a989f3c2ce4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-044",
+   "key": "g7/cover-escort-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-escort-3-480.webp",
+     "bytes": 12176,
+     "sha256": "f7fc646743a219f1ec3bb258d5f083ecba210b2419505770049907fda22323b5"
+    },
+    {
+     "path": "g7/cover-escort-3-960.webp",
+     "bytes": 30572,
+     "sha256": "fa3839e88dace5ec46fd817210d5bddadec6da2d0b3436c49384fbaa475fb7a7"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-045",
+   "key": "g7/cover-escort-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-escort-4-480.webp",
+     "bytes": 17214,
+     "sha256": "294f1ad647e44bb613dfd33e6313496e9761518c78a5f3f0adef5d2461e6f834"
+    },
+    {
+     "path": "g7/cover-escort-4-960.webp",
+     "bytes": 45460,
+     "sha256": "80913a96aee1fbb2414f5d6f47b3ad934c570d5594153b9824e0f1053c11be41"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-046",
+   "key": "g7/cover-ktv-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-ktv-1-480.webp",
+     "bytes": 10374,
+     "sha256": "1e1a1622bcef39a4301fb5c26455ca2077f0f2eaf801941856013a6456b48705"
+    },
+    {
+     "path": "g7/cover-ktv-1-960.webp",
+     "bytes": 28724,
+     "sha256": "6dbad6426a0c42f03065d3ac5523879933c50b6589826e898c8c66461da64500"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-047",
+   "key": "g7/cover-ktv-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-ktv-2-480.webp",
+     "bytes": 20284,
+     "sha256": "25d929531b28cc554fa613ccd8ab5818e764a093a5c440196e12baee6519c2f9"
+    },
+    {
+     "path": "g7/cover-ktv-2-960.webp",
+     "bytes": 54216,
+     "sha256": "6ba7f6b59ea266af7df0427f3ffc9ad25e77ece1a66c29f45f2ae176d8f3178e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-048",
+   "key": "g7/cover-ktv-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-ktv-3-480.webp",
+     "bytes": 8508,
+     "sha256": "d0a09d116665ee906e82db7624c5b30b0db825c661b06bee8e1515250405614f"
+    },
+    {
+     "path": "g7/cover-ktv-3-960.webp",
+     "bytes": 23210,
+     "sha256": "14be0e4646739c1da4d318f02e309a9b83d9f5c611b71bbd4d48612dc7ef0942"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-049",
+   "key": "g7/cover-ktv-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-ktv-4-480.webp",
+     "bytes": 11444,
+     "sha256": "c73271bc69914593d061381da591c1029b0f93c6ac16abbfc9c560400b811cf4"
+    },
+    {
+     "path": "g7/cover-ktv-4-960.webp",
+     "bytes": 27252,
+     "sha256": "b3cf0b1af5f4edd793bafcb4c9ced5b65bb8d749f2ae86515ed74152b508a3cc"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-050",
+   "key": "g7/cover-massage-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-massage-1-480.webp",
+     "bytes": 11268,
+     "sha256": "281fd3d7c8e2deda1ca0f8f51d0f9a86c4ec5e5fd487dd8c9a96f88e0601648c"
+    },
+    {
+     "path": "g7/cover-massage-1-960.webp",
+     "bytes": 25920,
+     "sha256": "90a354fba6d8e171775ee7c614f73771c9c4542c3624e6950a20ec986d5287b8"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-051",
+   "key": "g7/cover-massage-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-massage-2-480.webp",
+     "bytes": 13820,
+     "sha256": "8fdf1aa1ffe6cee22ffc08de25cc9d78eedbf23c87edc26941be3a4d18722720"
+    },
+    {
+     "path": "g7/cover-massage-2-960.webp",
+     "bytes": 39718,
+     "sha256": "f0d2397e19d645bd79ed83b6117a3587c73eda1ab957bced38b11663d6a86863"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-052",
+   "key": "g7/cover-massage-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-massage-3-480.webp",
+     "bytes": 9230,
+     "sha256": "e986bb16f2bbe6211b0b3d717acd10aa33a89ebf96585b3c7f3082382b47fc29"
+    },
+    {
+     "path": "g7/cover-massage-3-960.webp",
+     "bytes": 22022,
+     "sha256": "33888d7563e0b7fb7b1306ce730edd42593dd60f56deaef585bdd9b3c09b90fa"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-053",
+   "key": "g7/cover-massage-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-massage-4-480.webp",
+     "bytes": 17528,
+     "sha256": "c7afc85572e8a7f36a68f3e679824e343220f1c2382c8ac85060d0642f3f3b77"
+    },
+    {
+     "path": "g7/cover-massage-4-960.webp",
+     "bytes": 52512,
+     "sha256": "01209ddb7ade4e1da2924a356c81128078b64ca791d5d129379d1ce841d9dc81"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-054",
+   "key": "g7/cover-massage-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-massage-5-480.webp",
+     "bytes": 7740,
+     "sha256": "e4af79bb3b4bb260af9f7757001d755256c742313f523918a3653909a5f282ef"
+    },
+    {
+     "path": "g7/cover-massage-5-960.webp",
+     "bytes": 18154,
+     "sha256": "b61be5da1c54f43f070301f3186fb9ca65b23b4f4f1b4df1e1dd0d9a33b4fd38"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-055",
+   "key": "g7/cover-sauna-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-sauna-1-480.webp",
+     "bytes": 21404,
+     "sha256": "5964856847e3d75d6b328c8f0c1a0228232ea410ba6ab365f3e23688d7426d93"
+    },
+    {
+     "path": "g7/cover-sauna-1-960.webp",
+     "bytes": 76040,
+     "sha256": "6477fdb34728c64bff7c4197811f2e2e424cf4c9e9049865be144bc2237f08dd"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-056",
+   "key": "g7/cover-sauna-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-sauna-2-480.webp",
+     "bytes": 10984,
+     "sha256": "044dd57b30d1bb9831a88bfde81eb6cfca5c51b978f788e5d85508a9a643f0a5"
+    },
+    {
+     "path": "g7/cover-sauna-2-960.webp",
+     "bytes": 25458,
+     "sha256": "7f439c93bc24e5a2b8adf7414ab1829d2e626761c60c76f74712a33479cdf738"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-057",
+   "key": "g7/cover-sauna-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-sauna-3-480.webp",
+     "bytes": 10976,
+     "sha256": "5eadc464de8677f33688a57fcbd47d719ce0d9decbba167ca355b0b4d22c2fd2"
+    },
+    {
+     "path": "g7/cover-sauna-3-960.webp",
+     "bytes": 29608,
+     "sha256": "f256c4cdc9b016f4688929dc5346254747ac84148dc6392c34a081fd16a6a9c4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-058",
+   "key": "g7/cover-soap-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-1-480.webp",
+     "bytes": 20878,
+     "sha256": "5677f0bc8824014ed994cd3f06fd817a99987e2a324922e8c725869852c3210b"
+    },
+    {
+     "path": "g7/cover-soap-1-960.webp",
+     "bytes": 55322,
+     "sha256": "5b4a43c560219022ca98dcc524f8cf8036303022741703c14abd404586229e65"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-059",
+   "key": "g7/cover-soap-10",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-10-480.webp",
+     "bytes": 7848,
+     "sha256": "8de6dbf0dd38e91bbdd980c470c7d9189edfcc1f30dc688c224ec97392167307"
+    },
+    {
+     "path": "g7/cover-soap-10-960.webp",
+     "bytes": 18832,
+     "sha256": "4ebd9f93263abf509a875d9a1efc7c2a1293f3687faacd6cba5d400fba0ee619"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-060",
+   "key": "g7/cover-soap-11",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-11-480.webp",
+     "bytes": 21246,
+     "sha256": "0da727d67560768f18985c9fc6fad50d547e826b90387d9e07a6ba52dfdbe133"
+    },
+    {
+     "path": "g7/cover-soap-11-960.webp",
+     "bytes": 75234,
+     "sha256": "818133dec43b7ed298c41cf7293b7fac3b81f46656db41c07e71220fdc040e09"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-061",
+   "key": "g7/cover-soap-12",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-12-480.webp",
+     "bytes": 14678,
+     "sha256": "68a73eecff71ca63fba2ff38c19f5b9b4c341da3e9047be6535c42bff8391714"
+    },
+    {
+     "path": "g7/cover-soap-12-960.webp",
+     "bytes": 47458,
+     "sha256": "658b1dfaa184a4aaac9feb91a0af807c74cab35729a81621067d6f2100953b2e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-062",
+   "key": "g7/cover-soap-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-2-480.webp",
+     "bytes": 7126,
+     "sha256": "337bc1a7073c463c4d43b33d7c3711363408200f99614c43ff2d25687bf7374c"
+    },
+    {
+     "path": "g7/cover-soap-2-960.webp",
+     "bytes": 16610,
+     "sha256": "21f77a655b3d1259fa86d0cdbd6e63c45f63132f4dc74461236f758ede5657fe"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-063",
+   "key": "g7/cover-soap-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-3-480.webp",
+     "bytes": 12152,
+     "sha256": "c00d0dd021476b8e3424a71852e1a76bcbd8eba053148887f8617dec0028f61f"
+    },
+    {
+     "path": "g7/cover-soap-3-960.webp",
+     "bytes": 31338,
+     "sha256": "b839338ac0122f30bf0c59084ea1b89450f222533a8a00515f53835b0573baaf"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-064",
+   "key": "g7/cover-soap-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-4-480.webp",
+     "bytes": 10664,
+     "sha256": "eb384269fcdb3c3e90682b2db397e92d3459f83c4d60fb01c17e37dc41e4faff"
+    },
+    {
+     "path": "g7/cover-soap-4-960.webp",
+     "bytes": 25678,
+     "sha256": "412c8800477ae9ad7a45f4f89b312e66ab72d0d78a12416cf910687dd79d1d5e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-065",
+   "key": "g7/cover-soap-5",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-5-480.webp",
+     "bytes": 22554,
+     "sha256": "16b1f1d9515c911c09ab8237010766c51e2a15d536fbb12caf4b21e99fb9e77e"
+    },
+    {
+     "path": "g7/cover-soap-5-960.webp",
+     "bytes": 75792,
+     "sha256": "f8ac5cef36526cb13b18bcdc029726e5250090f50d52cddef3f83da4e9c64a09"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-066",
+   "key": "g7/cover-soap-6",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-6-480.webp",
+     "bytes": 10562,
+     "sha256": "9898d4ad524d16f64547a1395a1323c464008489718aac85ccc61723734daf6d"
+    },
+    {
+     "path": "g7/cover-soap-6-960.webp",
+     "bytes": 24536,
+     "sha256": "ad4435210c1731455ded8f52795595a1b05b9069cfc4dd8877280c5c86d1a78f"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-067",
+   "key": "g7/cover-soap-7",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-7-480.webp",
+     "bytes": 16596,
+     "sha256": "de07f6ff4b0328d865b331d967f2daaac93065f381fdf712471241012087ba07"
+    },
+    {
+     "path": "g7/cover-soap-7-960.webp",
+     "bytes": 42022,
+     "sha256": "be7a2c3855d78c8e002dc1e25e7a210847efd87f1ebab4e6bdd0fe00944f5931"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-068",
+   "key": "g7/cover-soap-8",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-8-480.webp",
+     "bytes": 13410,
+     "sha256": "0cc6d6a8f3a18de6c0fef7a87554c5d348b6deacc20afdcacfd0b522a722e0a2"
+    },
+    {
+     "path": "g7/cover-soap-8-960.webp",
+     "bytes": 32072,
+     "sha256": "7b0e86650eb318c405b718d797622016371f833aecaa6c73f550fd3622cf4fa2"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-069",
+   "key": "g7/cover-soap-9",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-soap-9-480.webp",
+     "bytes": 18490,
+     "sha256": "d20335c06d875868bceb02fbd7efa5396e48a91eeb28f1dc97ff74e7ac2de5bb"
+    },
+    {
+     "path": "g7/cover-soap-9-960.webp",
+     "bytes": 50284,
+     "sha256": "04e2bfe2f558803ada6652d516bc28586224e6512d873fe28861f72f5324d183"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-070",
+   "key": "g7/cover-street-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-street-1-480.webp",
+     "bytes": 17808,
+     "sha256": "ed84c2a506e3b37e9eb09bb98d1541386dce75090dd3ad8942d8fc2179d040d5"
+    },
+    {
+     "path": "g7/cover-street-1-960.webp",
+     "bytes": 59230,
+     "sha256": "fd1af3f412ad0797cbf11fc70f373dbe56736ee0787fc52de25e29387d3abb35"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-071",
+   "key": "g7/cover-street-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-street-2-480.webp",
+     "bytes": 10966,
+     "sha256": "268f3c35c7c3f332c33a15b8597a2bf3f85918bd25d0c1e2e07adc339fad65a8"
+    },
+    {
+     "path": "g7/cover-street-2-960.webp",
+     "bytes": 25544,
+     "sha256": "a36d013b21fab03a5f7f4826113042a206a6db84a0dfde925648f420f823fe13"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-072",
+   "key": "g7/cover-street-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-street-3-480.webp",
+     "bytes": 28232,
+     "sha256": "4193407907f1d74572b683bade41d29febf84d516308bfeee7ad6811ad64b9e5"
+    },
+    {
+     "path": "g7/cover-street-3-960.webp",
+     "bytes": 97688,
+     "sha256": "68f6585ac6007c96eaf4652a782862f88b151a4d4c464fa4540ac94e40db4bf7"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-073",
+   "key": "g7/cover-street-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-street-4-480.webp",
+     "bytes": 19088,
+     "sha256": "a5bf0d9c35ec9eb97579f051586f4974739b6b07751d86701fd98de6a829ccc6"
+    },
+    {
+     "path": "g7/cover-street-4-960.webp",
+     "bytes": 65164,
+     "sha256": "9a6f7ada4fbfe2d01537e657f90f777cf037f7096587311d9cf351f1b886ccb1"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-074",
+   "key": "g7/cover-travel-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-travel-1-480.webp",
+     "bytes": 11082,
+     "sha256": "528f6aa497e4d8f18d46578a441b291a49d3ec551cc38989acc066fb05f38305"
+    },
+    {
+     "path": "g7/cover-travel-1-960.webp",
+     "bytes": 28244,
+     "sha256": "33587a40771729ab2989f21896a8317c43fb0638d7a0eb668ceb4e05af4ea944"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-075",
+   "key": "g7/cover-travel-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-travel-2-480.webp",
+     "bytes": 7674,
+     "sha256": "a684e91b4a244e08898670ff23a0ea07d6ec5d315e5b89cfb264fbb41372b638"
+    },
+    {
+     "path": "g7/cover-travel-2-960.webp",
+     "bytes": 17394,
+     "sha256": "384571faffe3d75f594ba72eb8c8ed14f86618d64322a9828f6fe775f875e4d3"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-076",
+   "key": "g7/cover-wellness-1",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-wellness-1-480.webp",
+     "bytes": 15470,
+     "sha256": "ae846c5780bbc02bfad3b9f37466d653d4013f86a831a3288006c89395636893"
+    },
+    {
+     "path": "g7/cover-wellness-1-960.webp",
+     "bytes": 41600,
+     "sha256": "4d95df3c05e7b525c0e26afd247461558c566b0b970d21240613761916dc8ca8"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-077",
+   "key": "g7/cover-wellness-2",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-wellness-2-480.webp",
+     "bytes": 6518,
+     "sha256": "05abb19ddda0b2dc52f267c28e20a5777bf86420b3c247f70cf299c2d1cd091c"
+    },
+    {
+     "path": "g7/cover-wellness-2-960.webp",
+     "bytes": 14976,
+     "sha256": "03c05af4722e9beea8c1bdd806aeb990c8f6274fa15c3e50d363acc78e7e08ef"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-078",
+   "key": "g7/cover-wellness-3",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-wellness-3-480.webp",
+     "bytes": 17390,
+     "sha256": "345e759045a8763560ebdda733dfccf2096108c119fb905dae086566ace37be1"
+    },
+    {
+     "path": "g7/cover-wellness-3-960.webp",
+     "bytes": 49092,
+     "sha256": "6620cd6a64ff81aa92c97fc1a1149f8ad840fd6841dbcede47e895df1e83f090"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-079",
+   "key": "g7/cover-wellness-4",
+   "type": "image",
+   "page": "記事カードの表紙",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cover-wellness-4-480.webp",
+     "bytes": 22778,
+     "sha256": "43e418f2f05cf13cb0500c009adc13854287930c28fef46eb022fbaace1b2385"
+    },
+    {
+     "path": "g7/cover-wellness-4-960.webp",
+     "bytes": 57292,
+     "sha256": "c60454aa744fa58b86a049be12eb98c253c2de6aacf1f00d43ae964056e926ee"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-080",
+   "key": "g7/cut-cambodia",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-cambodia-420.webp",
+     "bytes": 53728,
+     "sha256": "177c63481f34e9e50519c74cfc66776f66eda7fc3239737941da673d1c01abb6"
+    },
+    {
+     "path": "g7/cut-cambodia-760.webp",
+     "bytes": 136258,
+     "sha256": "0d0ea3f9090a656e51a64a5ae07c60163f1d6d93f4c095327008a88f065b2336"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-081",
+   "key": "g7/cut-g-casual",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-casual-420.webp",
+     "bytes": 42910,
+     "sha256": "cf9b231a45a22d0165c910eb6d285da4ccba02599e4f926ab5b62814b3639773"
+    },
+    {
+     "path": "g7/cut-g-casual-760.webp",
+     "bytes": 106230,
+     "sha256": "e58ade15bcb4ee83e06968498ee363dba4f05816500b0a452aebc844706243e5"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-082",
+   "key": "g7/cut-g-encounter",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-encounter-420.webp",
+     "bytes": 40824,
+     "sha256": "2dd2b178084ffe80a7875ebd38f7448fd2e9902d0c3aecdd79bc538fd2e21cf5"
+    },
+    {
+     "path": "g7/cut-g-encounter-760.webp",
+     "bytes": 100992,
+     "sha256": "74579bd1a7985476ad8e278399daae11b1c5cf461d2313e575d4d52ac2a2849a"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-083",
+   "key": "g7/cut-g-guide",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-guide-420.webp",
+     "bytes": 39626,
+     "sha256": "0876317ced0b06273b70b4fdad5886122f103f0f4ebcb0229042f4a8b53feb04"
+    },
+    {
+     "path": "g7/cut-g-guide-760.webp",
+     "bytes": 93524,
+     "sha256": "1f05e4409ea1646e43e072c54b941bb4b40b2d3cba401186fbaaed45a667d3cb"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-084",
+   "key": "g7/cut-g-lounge",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-lounge-420.webp",
+     "bytes": 62878,
+     "sha256": "e147509904fd5d9d9fca7d4244f08a029d2cf38985fcabe31a6817879eb0a197"
+    },
+    {
+     "path": "g7/cut-g-lounge-760.webp",
+     "bytes": 159430,
+     "sha256": "47d056e80a481fd2702e3d7f717b0b748a70e197f85cb612d4f1e4cb43301067"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-085",
+   "key": "g7/cut-g-luxury",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-luxury-420.webp",
+     "bytes": 50162,
+     "sha256": "9ca7051e39cec1167b1db45e938431f77408bd557fee9a0c2f0682d992b87b42"
+    },
+    {
+     "path": "g7/cut-g-luxury-760.webp",
+     "bytes": 116784,
+     "sha256": "923eac1d57f63b3855d6401d552416ee03b246f7258502f838dce08e176c9433"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-086",
+   "key": "g7/cut-g-soap",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-soap-420.webp",
+     "bytes": 33438,
+     "sha256": "44d93470a94c34c996fd6a6dad388406ecaf3c3125646d8a7ed9c445f20846fd"
+    },
+    {
+     "path": "g7/cut-g-soap-760.webp",
+     "bytes": 78726,
+     "sha256": "8a59e5857dc3581b1d263e798e76383f4e2af1f17c12160c950a10002a791f52"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-087",
+   "key": "g7/cut-g-wellness",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-g-wellness-420.webp",
+     "bytes": 49374,
+     "sha256": "7ce054084efc2dcfc442d41df5cd796c99f70a1b38d81815ae4b46818e29eb4b"
+    },
+    {
+     "path": "g7/cut-g-wellness-760.webp",
+     "bytes": 119600,
+     "sha256": "cd191ee8f07354757a907d2479aac385da0434c40f23407125444e3a741ed33b"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-088",
+   "key": "g7/cut-germany",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-germany-420.webp",
+     "bytes": 48804,
+     "sha256": "ac16b6287383ac1593d0470f3ffc340a8f34cc7a7694cb0cf0ee773e67d98566"
+    },
+    {
+     "path": "g7/cut-germany-760.webp",
+     "bytes": 109572,
+     "sha256": "6dab1115fcc8f85feec824fd534cbd69ca8c78e24b978bfaaf4a015e2ca4c53e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-089",
+   "key": "g7/cut-indonesia",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-indonesia-420.webp",
+     "bytes": 73412,
+     "sha256": "6bcdd1b546de0de57135094bfe6119aa6a37ee05428b6915aa5b39c8de8f526d"
+    },
+    {
+     "path": "g7/cut-indonesia-760.webp",
+     "bytes": 183784,
+     "sha256": "e3d31bf56e3a398ce21736711d40bbccf96e66766703c286e06d09729e1fe938"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-090",
+   "key": "g7/cut-japan",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-japan-420.webp",
+     "bytes": 60650,
+     "sha256": "8b8ba8bfd1b03c4e9497d9e84d20fc3d23b4fd7077e32e60a748e7b597422bcf"
+    },
+    {
+     "path": "g7/cut-japan-760.webp",
+     "bytes": 150500,
+     "sha256": "5202ca25da14c4a360c104ed2581e199cfc707377b46aa82ece76873979d63cc"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-091",
+   "key": "g7/cut-korea",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-korea-420.webp",
+     "bytes": 48752,
+     "sha256": "0f2d98ae279c6cf5317676a078f3ed6314277701e1e57d94ac6604b8cf840dad"
+    },
+    {
+     "path": "g7/cut-korea-760.webp",
+     "bytes": 117308,
+     "sha256": "5b751881bef131ae4c4a342ae49f7619078f8679b2b4fac91ca37a06f13ec638"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-092",
+   "key": "g7/cut-laos",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-laos-420.webp",
+     "bytes": 70572,
+     "sha256": "f0f2be6fb8599547a544fc45c514edafe48c899f6cf8fafe6537e0b9feea2d36"
+    },
+    {
+     "path": "g7/cut-laos-760.webp",
+     "bytes": 179608,
+     "sha256": "7912fcdde4c7ce156c2f0ac2fda4130b0adbecd66a0ad9f30d78334b798cac27"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-093",
+   "key": "g7/cut-malaysia",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-malaysia-420.webp",
+     "bytes": 61636,
+     "sha256": "f251d7c1fa7ffae9fb30e7fa429992a2870f90e7ec2108fe13e14cf90e5dc12e"
+    },
+    {
+     "path": "g7/cut-malaysia-760.webp",
+     "bytes": 148444,
+     "sha256": "55eaa7de14cb1138cf33d8aaa0f20a97bb25f29f806dc50fcf00e5ddc798295e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-094",
+   "key": "g7/cut-mongolia",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-mongolia-420.webp",
+     "bytes": 34968,
+     "sha256": "ce895e11825660a999a9ace3c941715df518e4b9e2d9de4af766d27f195bbde7"
+    },
+    {
+     "path": "g7/cut-mongolia-760.webp",
+     "bytes": 78950,
+     "sha256": "f68e6dab37b1ff4ac071432144b612dd09cd9dc4839f5144a7737c8df0bce052"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-095",
+   "key": "g7/cut-myanmar",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-myanmar-420.webp",
+     "bytes": 79044,
+     "sha256": "9657c4a7edb41bb5f28bafd5e89205cbd90246066262b4136a3c5bd1d53d7923"
+    },
+    {
+     "path": "g7/cut-myanmar-760.webp",
+     "bytes": 193902,
+     "sha256": "53bb34a6096fe36bfb33bbc9353f81a24bf681983662e366b56ee77b88001ece"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-096",
+   "key": "g7/cut-philippines",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-philippines-420.webp",
+     "bytes": 53258,
+     "sha256": "c5fec8ff99b024af50e81ed50d69146ee7175636250781bb064a101a4505449b"
+    },
+    {
+     "path": "g7/cut-philippines-760.webp",
+     "bytes": 131844,
+     "sha256": "9fe4837baaadd7e1720196e47ae38351b88e572f81a8d71f7e00feb59517c63d"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-097",
+   "key": "g7/cut-singapore",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-singapore-420.webp",
+     "bytes": 77224,
+     "sha256": "d9b3dc898f7cd7a5c3c083598f344e13ef6c4da32202c55bf2a6cdd28669958c"
+    },
+    {
+     "path": "g7/cut-singapore-760.webp",
+     "bytes": 207278,
+     "sha256": "c9915174a52ff9af33b14c009b9150b89324e724299f0f1b027d0804aec977f4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-098",
+   "key": "g7/cut-taiwan",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-taiwan-420.webp",
+     "bytes": 76972,
+     "sha256": "355c2bff9f19e6f7e00c6bff77eb1d3764b2da3e1f09184ef48618a05f83b6a6"
+    },
+    {
+     "path": "g7/cut-taiwan-760.webp",
+     "bytes": 185342,
+     "sha256": "b8339e772229823d95cf0f0a7e91c66f0fb57a8f7f5f8b70bf6c644826edecf1"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-099",
+   "key": "g7/cut-thailand",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-thailand-420.webp",
+     "bytes": 60570,
+     "sha256": "02bcf95d26858c50030956c51527305e633f8fec8e184af66b7a6cf712a23005"
+    },
+    {
+     "path": "g7/cut-thailand-760.webp",
+     "bytes": 149606,
+     "sha256": "09df8431f507b2b4588a4f823f9b6fd34a1ce32b2bd91fb59dcbf30569eefca7"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-100",
+   "key": "g7/cut-uzbekistan",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-uzbekistan-420.webp",
+     "bytes": 51400,
+     "sha256": "03c6799206f251983dec6c83ca6b1d315b100d54c9170fc8f05278191283a9fc"
+    },
+    {
+     "path": "g7/cut-uzbekistan-760.webp",
+     "bytes": 119116,
+     "sha256": "b71cf61fc28a099c12461cf8d19af478c7e38b59427db6765d74d0f04c5ace2a"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-101",
+   "key": "g7/cut-vietnam",
+   "type": "image",
+   "page": "人物の切り抜き",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/cut-vietnam-420.webp",
+     "bytes": 65852,
+     "sha256": "1e6eae5f8bc4e1fd773fadb2c76df2d904426a37333474bf5df9e50464e2927d"
+    },
+    {
+     "path": "g7/cut-vietnam-760.webp",
+     "bytes": 153658,
+     "sha256": "2268cc92845968f166131e5db7b530e75216c54b2a46cb5886afb902512b0bf3"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-102",
+   "key": "g7/genre-casual",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-casual-1120.webp",
+     "bytes": 42440,
+     "sha256": "7d8e3be6f1ff084da7a3256b78e6a75942d5f93b5cff453814dcf3bdb7bd2863"
+    },
+    {
+     "path": "g7/genre-casual-640.webp",
+     "bytes": 21672,
+     "sha256": "b634edfe535e87f91062c080d0b7c56552362b2752be0ecf612393eb2020cac1"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-103",
+   "key": "g7/genre-domestic",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-domestic-1120.webp",
+     "bytes": 39552,
+     "sha256": "f6b9dfc55c957867a856af5520728da8c5879a1d85598e9ace9bf9fed66039e8"
+    },
+    {
+     "path": "g7/genre-domestic-640.webp",
+     "bytes": 18876,
+     "sha256": "2ad80fc3ac0d8c75554150f3f960496229d215a5cda8adc5bfc821607d7eb38c"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-104",
+   "key": "g7/genre-encounter",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-encounter-1120.webp",
+     "bytes": 71822,
+     "sha256": "5a52edaa98ced15848699dca2abce7c81b6a0d4ea0aca02a65ed8b63bd290285"
+    },
+    {
+     "path": "g7/genre-encounter-640.webp",
+     "bytes": 31602,
+     "sha256": "3a14fdcd009872ce0f45025679fd015e2975ab17f17c4ddf8cfda66545b8514c"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-105",
+   "key": "g7/genre-howto",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-howto-1120.webp",
+     "bytes": 37376,
+     "sha256": "f97e0e8f5290d6a1759305e470a861fcecfd9bbfed4b3d0e9382980d8dfe0615"
+    },
+    {
+     "path": "g7/genre-howto-640.webp",
+     "bytes": 18018,
+     "sha256": "2420771aaebb7e3c38c1cd64485a83893f442961549087ed0a3c8e6cbe2a82b3"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-106",
+   "key": "g7/genre-lounge",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-lounge-1120.webp",
+     "bytes": 44750,
+     "sha256": "bad89fe914f050c3483aec0611f5e9998476804c8b8c31bf8d49488a6fec5a6f"
+    },
+    {
+     "path": "g7/genre-lounge-640.webp",
+     "bytes": 20768,
+     "sha256": "2db39e6fa8c120474688dd19b26b3421c43d8e37553845a3f3443f7c23882b59"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-107",
+   "key": "g7/genre-luxury",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-luxury-1120.webp",
+     "bytes": 62292,
+     "sha256": "d8c8c9aec5fc602fe135d2254cc470dc64bc29866cf034d39d4cc106842f7c37"
+    },
+    {
+     "path": "g7/genre-luxury-640.webp",
+     "bytes": 30052,
+     "sha256": "190744446b75139577f96012df838f8ef39a45691a7e7afc378540214398d369"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-108",
+   "key": "g7/genre-soap",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-soap-1120.webp",
+     "bytes": 49286,
+     "sha256": "12e0dc2f055b4dc4f2e6c93cb40a41c13a58d20f4a0b72899b8596fec0c5818e"
+    },
+    {
+     "path": "g7/genre-soap-640.webp",
+     "bytes": 23760,
+     "sha256": "7a3310e19a9f7a7291614b383229157694c0b4d87ad53bf91ee35a2166be3188"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-109",
+   "key": "g7/genre-wellness",
+   "type": "image",
+   "page": "ジャンルのパネル",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/genre-wellness-1120.webp",
+     "bytes": 87202,
+     "sha256": "861e48c06ffb41ad5361392f395cdf5ffa9ef01cfbc2615564b8e76f77fada58"
+    },
+    {
+     "path": "g7/genre-wellness-640.webp",
+     "bytes": 35702,
+     "sha256": "e4ffb6d054a0724542d558a7ce59aa663b5bea4d130a31a4a079e50f50e16602"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-110",
+   "key": "g7/head-area",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-area-1600.webp",
+     "bytes": 95686,
+     "sha256": "a63787b3cd75d9f0840d373f13346cc6a957ee043fea16f4c4f976775c559588"
+    },
+    {
+     "path": "g7/head-area-2200.webp",
+     "bytes": 144554,
+     "sha256": "e38bac6678c6d0cd9b8ce07c93a3d59d17cdd7c1aac9034a81d379048871bb90"
+    },
+    {
+     "path": "g7/head-area-960.webp",
+     "bytes": 47788,
+     "sha256": "f103d2a706c472e7e3ea1d9113f27bdb353a103423fa102073fc4ead158f6504"
+    },
+    {
+     "path": "g7/head-area-m.webp",
+     "bytes": 61658,
+     "sha256": "4e27c54059c4861778d76b620cc5a6f564f793956b22c35b16765b3a2a6603bc"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-111",
+   "key": "g7/head-cast",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-cast-1600.webp",
+     "bytes": 55664,
+     "sha256": "2d127f0e06fee0700e964d27e8b8e02d1858c771590f6c18ac2c84d236c7a2d7"
+    },
+    {
+     "path": "g7/head-cast-2200.webp",
+     "bytes": 82848,
+     "sha256": "ca9c951ced997f50a79aee0906546fc0996e458580699d484599e5b1927468e3"
+    },
+    {
+     "path": "g7/head-cast-960.webp",
+     "bytes": 29206,
+     "sha256": "9919d56578a48d68f2b86404771879d60e9308de093aba04d33223659aa4cedd"
+    },
+    {
+     "path": "g7/head-cast-m.webp",
+     "bytes": 31560,
+     "sha256": "730a4a742a5ccb1b6df0673afaf755e8d257df92de5ecc9a783355eaf8f6b99b"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-112",
+   "key": "g7/head-features",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-features-1600.webp",
+     "bytes": 71712,
+     "sha256": "ae911117ee3a94f6357c22b506ce2b87673bf7698b2edd92b6cb5be8e81df4f5"
+    },
+    {
+     "path": "g7/head-features-2200.webp",
+     "bytes": 109170,
+     "sha256": "c992f15621c8d2046b2c16996d661f55eb7bd395d193823c184fe257e4a47bd6"
+    },
+    {
+     "path": "g7/head-features-960.webp",
+     "bytes": 34768,
+     "sha256": "f0fa9daa887c3eb952dc3882ffc1b5c9f692d46853e79e52153c0a555c219941"
+    },
+    {
+     "path": "g7/head-features-m.webp",
+     "bytes": 52454,
+     "sha256": "8b8656540cb2b37a68e28c8a52e496950951684b3d5587942259789a4ec41f85"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-113",
+   "key": "g7/head-new",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-new-1600.webp",
+     "bytes": 75196,
+     "sha256": "ab85753148157ef885af84405509102495f2a1ed6688d9327efcf7c6ede6c8aa"
+    },
+    {
+     "path": "g7/head-new-2200.webp",
+     "bytes": 120672,
+     "sha256": "913c8e57dbd486016815526d55005a0bd298d78285906f96648d0ea700e4aced"
+    },
+    {
+     "path": "g7/head-new-960.webp",
+     "bytes": 33748,
+     "sha256": "889be295ff1bf556002c933d058f7e2584d477b1f9252edcb4c3d2e0eff56972"
+    },
+    {
+     "path": "g7/head-new-m.webp",
+     "bytes": 51512,
+     "sha256": "6b12fbb588414b059b3e6dab3c8ced42ae6abfef02811a15ad9cea9f00a01144"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-114",
+   "key": "g7/head-overseas",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-overseas-1600.webp",
+     "bytes": 80232,
+     "sha256": "8b084e09c20f89f06a6d3d7c279df80a4a732654c2787b44460fe3eb556b0b42"
+    },
+    {
+     "path": "g7/head-overseas-2200.webp",
+     "bytes": 125928,
+     "sha256": "cd3ff8d6950928b1abbdc10fc940f9ccc7f0d1133df967062e7d8f9e987e2176"
+    },
+    {
+     "path": "g7/head-overseas-960.webp",
+     "bytes": 38468,
+     "sha256": "a64c15a38dafb5d1253291b5faaf990d62130b337a3ecfaa1478efa38f333110"
+    },
+    {
+     "path": "g7/head-overseas-m.webp",
+     "bytes": 45148,
+     "sha256": "fe3a91efcf2a2861b0a06141fec804ba0b50dc3dfb9e0a4cd968151d946a55df"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-115",
+   "key": "g7/head-ranking",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-ranking-1600.webp",
+     "bytes": 99468,
+     "sha256": "07eb42f175e3128ee06e49f41d2b6f7082e09cc0cacad4a95e0c13fb2b558ef2"
+    },
+    {
+     "path": "g7/head-ranking-2200.webp",
+     "bytes": 159298,
+     "sha256": "4087cc5c6663039eeeacb4b035913c19d97c5fc78251b0869301778a3c1865aa"
+    },
+    {
+     "path": "g7/head-ranking-960.webp",
+     "bytes": 45286,
+     "sha256": "72e8d0f1e8cd0e7bc3a6dd27a4c04a3d3de33c3940ef158750a0df4a01cc68e9"
+    },
+    {
+     "path": "g7/head-ranking-m.webp",
+     "bytes": 66568,
+     "sha256": "b6251da8ae076c53505c9fcbd4ffccf408ae8a207d1d11d5163e2abd455d4ef5"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-116",
+   "key": "g7/head-search",
+   "type": "image",
+   "page": "見出し",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/head-search-1600.webp",
+     "bytes": 71122,
+     "sha256": "d14eebc1b98bb20dd14027343a4dd9f848ce116d483ba62e53b8efe8e8a5d987"
+    },
+    {
+     "path": "g7/head-search-2200.webp",
+     "bytes": 113598,
+     "sha256": "cc0d19ee1f44f742267ba91145f6738506224ed9867b9f37c8ace733a2994dfe"
+    },
+    {
+     "path": "g7/head-search-960.webp",
+     "bytes": 32320,
+     "sha256": "4c538a9a24992c35ccc7bbc49089549ca014ff98b2c8c26735514338b754aec0"
+    },
+    {
+     "path": "g7/head-search-m.webp",
+     "bytes": 51630,
+     "sha256": "398b0427926eb36c460ab81e3a9dc6f052f142629678cb59182227a10ef16c90"
     }
    ]
   }

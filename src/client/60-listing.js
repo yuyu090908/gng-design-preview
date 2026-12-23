@@ -1,6 +1,6 @@
 // ---------- 記事一覧：タブ（すべて／新着／更新された記事／特集）・並び替え・表示切り替え ----------
 // 「すべて＋新着順」はサーバーで作ったページ（検索エンジンが読む一覧）をそのまま使う。
-// それ以外は記事の索引から画面側で並べ替える。状態は URL（?tab= / ?sort=）に入れるので、戻る・進むで元に戻る。
+// それ以外は記事の索引から画面側で並べ替える。状態は URL（?tab= / ?sort= / ?g=話題）に入れるので、戻る・進むで元に戻る。
 const listing = $('[data-listing]');
 if (listing) {
   const VIEW_KEY = 'gng:view';
@@ -15,7 +15,9 @@ if (listing) {
   const PER = 12;
   const TABS = tabs.map((t) => t.dataset.tab);
   const SORTS = sel ? [...sel.options].map((o) => o.value) : ['new'];
-  let shown = PER, sorted = [], state = { tab: 'all', sort: 'new' };
+  const topics = $$('[data-topics] [data-topic]');
+  const TOPICS = topics.map((t) => t.dataset.topic);
+  let shown = PER, sorted = [], state = { tab: 'all', sort: 'new', g: '' };
 
   const setView = (v) => {
     listing.dataset.view = v;
@@ -31,12 +33,14 @@ if (listing) {
     const q = new URLSearchParams(location.search);
     const tab = TABS.includes(q.get('tab')) ? q.get('tab') : 'all';
     const sort = SORTS.includes(q.get('sort')) ? q.get('sort') : 'new';
-    return { tab, sort };
+    const g = TOPICS.includes(q.get('g')) ? q.get('g') : '';
+    return { tab, sort, g };
   };
   const toURL = (s, push) => {
     const url = new URL(location.href);
     if (s.tab === 'all') url.searchParams.delete('tab'); else url.searchParams.set('tab', s.tab);
     if (s.sort === 'new') url.searchParams.delete('sort'); else url.searchParams.set('sort', s.sort);
+    if (s.g) url.searchParams.set('g', s.g); else url.searchParams.delete('g');
     if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
   };
 
@@ -50,12 +54,13 @@ if (listing) {
   };
 
   const apply = async () => {
-    const { tab, sort } = state;
+    const { tab, sort, g } = state;
+    topics.forEach((t) => { if (t.dataset.topic === g) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
     tabs.forEach((t) => { const on = t.dataset.tab === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
     const cur = tabs.find((t) => t.dataset.tab === tab);
     if (panel && cur) panel.setAttribute('aria-labelledby', cur.id);
     if (sel) { sel.value = sort; sel.closest('.sel').hidden = tab !== 'all'; }
-    if (tab === 'all' && sort === 'new') {
+    if (tab === 'all' && sort === 'new' && !g) {
       clientBox.hidden = true; serverBox.hidden = false;
       if (countEl) countEl.textContent = count0;
       return;
@@ -65,7 +70,7 @@ if (listing) {
     clientBox.setAttribute('aria-busy', 'true');
     try {
       const idx = await loadIndex();
-      const list = cat ? idx.filter((p) => (p.k || []).map(String).includes(cat)) : idx.slice();
+      const list = idx.filter((p) => (!cat || (p.k || []).map(String).includes(cat)) && (!g || p.g === g));
       const by = (k, asc = false) => (a, b) => (asc ? String(a[k]).localeCompare(String(b[k])) : String(b[k]).localeCompare(String(a[k])));
       if (tab === 'new') sorted = list.sort(by('d')).slice(0, PER);
       else if (tab === 'updated') sorted = list.filter((p) => String(p.m).slice(0, 10) !== String(p.d).slice(0, 10)).sort(by('m'));
@@ -89,6 +94,8 @@ if (listing) {
       e.preventDefault(); tabs[k].focus(); go({ tab: tabs[k].dataset.tab }, true);
     });
   });
+  // 話題のチップ：JS が無いときは検索ページへのリンクとして働く
+  topics.forEach((t) => t.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); go({ g: t.dataset.topic }, true); }));
   sel?.addEventListener('change', () => go({ sort: sel.value }, false));
   clientBox.addEventListener('click', (e) => {
     if (e.target.closest('[data-more]')) { shown += PER; render(); }
@@ -110,5 +117,5 @@ if (listing) {
   });
 
   state = fromURL();
-  if (state.tab !== 'all' || state.sort !== 'new') apply();
+  if (state.tab !== 'all' || state.sort !== 'new' || state.g) apply();
 }

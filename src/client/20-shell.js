@@ -95,6 +95,21 @@ $$('img[data-fallback]').forEach((im) => {
   if (im.complete && !im.naturalWidth) swap(); else im.addEventListener('error', swap, { once: true });
 });
 
+// 記事の写真は公開元のサーバーから読む。混み合って読めないことがあるので、少し待って 1 回だけ読み直し、それでも出なければ代わりの絵にする
+const retryPhoto = (im) => {
+  if (!(im instanceof HTMLImageElement) || !/\/wp-content\//.test(im.currentSrc || im.src)) return;
+  if (!im.dataset.retry) {
+    im.dataset.retry = '1';
+    const src = im.src;
+    setTimeout(() => { im.removeAttribute('srcset'); im.src = `${src}${src.includes('?') ? '&' : '?'}r=1`; }, 1200 + Math.random() * 1200);
+  } else {
+    im.classList.add('is-missing');
+    im.parentElement.classList.add('has-missing');
+  }
+};
+document.addEventListener('error', (e) => retryPhoto(e.target), true);
+$$('img').forEach((im) => { if (im.complete && im.currentSrc && !im.naturalWidth) retryPhoto(im); });
+
 // 絞り込み（エリア・カテゴリのページへ移動）
 $$('[data-nav-select]').forEach((sel) => sel.addEventListener('change', () => { if (sel.value && sel.value !== location.pathname) location.href = sel.value; }));
 

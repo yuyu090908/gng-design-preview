@@ -160,10 +160,10 @@ html:not(.js) .tabs__panel + .tabs__panel { margin-top: var(--s-3); }
 /* エリアのカード（画像＋日本語名＋英語名。文字は画像下部の暗い帯に置く） */
 .area { position: relative; display: block; height: 120px; border-radius: var(--r-card); overflow: hidden; border: 1px solid var(--c-border); background: var(--c-card); color: #fff; text-decoration: none; isolation: isolate; transition: border-color var(--t-base), transform var(--t-base) var(--ease); }
 .area img, .area .noimg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; }
-.area::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(6, 8, 22, .15) 0%, rgba(6, 8, 22, .55) 50%, rgba(6, 8, 22, .94) 100%); }
+.area::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 8, 15, .15) 0%, rgba(20, 8, 15, .55) 50%, rgba(20, 8, 15, .94) 100%); }
 .area__b { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: flex-start; padding: 0 12px 10px; }
 .area__jp { font: 700 17px/1.25 var(--f-serif); letter-spacing: .03em; }
-.area__en { display: inline-flex; align-items: center; justify-content: space-between; width: 100%; gap: 2px; margin-top: 3px; font: 600 10.5px/1 var(--f-en); letter-spacing: .08em; color: #D7DCE3; }
+.area__en { display: inline-flex; align-items: center; justify-content: space-between; width: 100%; gap: 2px; margin-top: 3px; font: 600 10.5px/1 var(--f-en); letter-spacing: .08em; color: #EADCDC; }
 .area:hover { border-color: var(--gold-bd); }
 @media (hover: hover) { .area:hover { transform: translateY(-2px); } }
 .carousel--area .carousel__track { grid-auto-columns: calc((100% - 2 * var(--pad) - 2 * 10px) / 2.6); gap: 10px; }

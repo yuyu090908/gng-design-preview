@@ -55,7 +55,7 @@ test('年齢確認：初回に表示され、確認後は表示されない', as
 
 test('横方向にはみ出さない（参考画像の確認サイズ × 主要ページ）', async () => {
   for (const [width, height] of [[320, 640], [375, 667], [390, 844], [393, 852], [430, 932], [768, 1024], [1024, 768], [1280, 800], [1440, 900], [1920, 1080], [2560, 1440]]) {
-    for (const path of ['/', cat, post, '/search/?q=a', '/my-dashboard/', '/features/', '/new/', '/area/', '/ranking/', '/guide/', '/faq/']) {
+    for (const path of ['/', cat, post, '/search/?q=a', '/my-dashboard/', '/features/', '/new/', '/area/', '/ranking/', '/cast/', '/guide/', '/faq/']) {
       const { ctx, page, errors } = await open(path, { width, height });
       const sw = await page.evaluate(() => document.documentElement.scrollWidth);
       assert.ok(sw <= width, `${path} @${width}: scrollWidth ${sw}`);
@@ -69,8 +69,8 @@ test('スマホ：下部ナビとドロワー（フォーカストラップ・Es
   const { ctx, page } = await open('/', { width: 375, height: 812 });
   assert.ok(await page.isVisible('.bn'));
   assert.ok(await page.isHidden('#sidebar'));
-  const hero = await page.$eval('.hero', (e) => e.getBoundingClientRect().height);
-  assert.ok(hero >= 180 && hero <= 300, `hero ${hero}px`);
+  const hero = await page.$eval('.stage .slide', (e) => e.getBoundingClientRect().height);
+  assert.ok(hero >= 300 && hero <= 620, `hero ${hero}px`);
   assert.deepEqual(await page.$$eval('.bn a span:not(.badge)', (els) => els.map((e) => e.textContent)), ['ホーム', '新着', '探す', '保存', 'マイページ']);
   await page.click('[data-drawer-open]');
   assert.ok(await page.isVisible('#drawer .drawer__panel'));
@@ -314,17 +314,17 @@ test('検索：キーワードで結果が出て、該当なしは空状態', as
 
 // ---------- 4.0：背景映像（CinematicVideoBackground と再生制御） ----------
 
-test('背景映像：ポスターが先に出て、画面内の映像だけが読み込まれる（PC は最大 2 本）', { skip: !hasCv && '素材なしのビルド' }, async () => {
+test('背景映像：画面内に来た映像だけが読み込まれる（PC は最大 2 本）', { skip: !hasCv && '素材なしのビルド' }, async () => {
   const { ctx, page, errors } = await open('/', { width: 1280, height: 600 });
-  assert.ok(await page.isVisible('.hero .cv__poster'));
-  await page.waitForSelector('.hero .cv video.cv__video', { state: 'attached' });
-  const v = await page.$eval('.hero .cv video', (el) => ({ muted: el.muted, loop: el.loop, inline: el.playsInline, src: el.getAttribute('src') }));
-  assert.deepEqual([v.muted, v.loop, v.inline], [true, false, true]); // TOP は軌道から東京へ降りる映像を 1 回だけ再生する
+  // 帯は画面外なので、まだ動画を作らない
+  await page.waitForTimeout(300);
+  assert.equal(await page.$('.oband .cv video'), null);
+  await page.locator('.oband').scrollIntoViewIfNeeded();
+  assert.ok(await page.isVisible('.oband .cv__poster'));
+  await page.waitForSelector('.oband .cv video.cv__video', { state: 'attached' });
+  const v = await page.$eval('.oband .cv video', (el) => ({ muted: el.muted, loop: el.loop, inline: el.playsInline, src: el.getAttribute('src') }));
+  assert.deepEqual([v.muted, v.loop, v.inline], [true, false, true]); // 軌道から東京へ降りる映像を 1 回だけ再生する
   assert.match(v.src, /home-desktop\.[0-9a-f]+\.mp4$/);
-  // PREMIUM の帯は画面外なので、まだ動画を作らない
-  assert.equal(await page.$('.pband .cv video'), null);
-  await page.locator('.pband').scrollIntoViewIfNeeded();
-  await page.waitForSelector('.pband .cv video', { state: 'attached' });
   const playing = await page.$$eval('.cv video', (vs) => vs.filter((x) => !x.paused).length);
   assert.ok(playing <= 2, `playing ${playing}`);
   assert.deepEqual(errors, []);
@@ -333,9 +333,9 @@ test('背景映像：ポスターが先に出て、画面内の映像だけが�
 
 test('背景映像：スマホは小さい動画を使い、同時に 1 本まで', { skip: !hasCv && '素材なしのビルド' }, async () => {
   const { ctx, page } = await open('/', { width: 390, height: 844 });
-  await page.locator('.pband').scrollIntoViewIfNeeded();
-  await page.waitForSelector('.pband .cv video', { state: 'attached' });
-  assert.match(await page.getAttribute('.pband .cv video', 'src'), /community-mobile\./);
+  await page.locator('.oband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.oband .cv video', { state: 'attached' });
+  assert.match(await page.getAttribute('.oband .cv video', 'src'), /home-mobile\./);
   await page.waitForTimeout(300);
   const playing = await page.$$eval('.cv video', (vs) => vs.filter((x) => !x.paused).length);
   assert.ok(playing <= 1, `playing ${playing}`);
@@ -344,10 +344,11 @@ test('背景映像：スマホは小さい動画を使い、同時に 1 本ま�
 
 test('背景映像：停止ボタンで止まり、設定が保存されて次のページでも静止画のまま', { skip: !hasCv && '素材なしのビルド' }, async () => {
   const { ctx, page } = await open('/');
-  await page.waitForSelector('.hero .cv video', { state: 'attached' });
+  await page.locator('.oband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.oband .cv video', { state: 'attached' });
   await page.click('[data-cv-toggle]');
   assert.equal(await page.getAttribute('[data-cv-toggle]', 'aria-pressed'), 'true');
-  assert.equal(await page.$eval('.hero .cv video', (v) => v.paused), true);
+  assert.equal(await page.$eval('.oband .cv video', (v) => v.paused), true);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('gng:v1')).settings.video), 'off');
   await page.goto(base + cat);
   await page.waitForTimeout(300);
@@ -364,16 +365,17 @@ test('背景映像：「視差効果を減らす」設定では動画を読み�
   const { ctx, page } = await open('/', { reducedMotion: 'reduce' });
   await page.waitForTimeout(400);
   assert.equal(await page.$('.cv video'), null);
-  assert.ok(await page.isVisible('.hero .cv__poster'));
+  assert.ok(await page.isVisible('.oband .cv__poster'));
   assert.ok(await page.isHidden('[data-cv-toggle]'));
   await ctx.close();
 });
 
 test('背景映像：動画が読み込めないときはポスター画像のまま（エラーを出さない）', { skip: !hasCv && '素材なしのビルド' }, async () => {
   const { ctx, page, errors } = await open('/', { block: /\.mp4$/ });
-  await page.waitForSelector('.hero .cv.is-failed');
-  assert.equal(await page.$('.hero .cv video'), null);
-  assert.ok(await page.isVisible('.hero .cv__poster'));
+  await page.locator('.oband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.oband .cv.is-failed');
+  assert.equal(await page.$('.oband .cv video'), null);
+  assert.ok(await page.isVisible('.oband .cv__poster'));
   assert.deepEqual(errors, []);
   await ctx.close();
 });
@@ -382,16 +384,17 @@ test('背景映像：動画が読み込めないときはポスター画像の�
 
 test('TOP の映像は最後の場面で止まり、画面外から戻っても再生し直さない', { skip: !hasCv && '素材なしのビルド' }, async () => {
   const { ctx, page } = await open('/', { width: 1280, height: 700 });
-  await page.waitForSelector('.hero .cv video', { state: 'attached' });
+  await page.locator('.oband').scrollIntoViewIfNeeded();
+  await page.waitForSelector('.oband .cv video', { state: 'attached' });
   if (await page.evaluate(() => !document.createElement('video').canPlayType('video/mp4; codecs="avc1.640028"'))) { await ctx.close(); return; } // H.264 の無いブラウザ
-  await page.waitForFunction(() => document.querySelector('.hero .cv video').readyState >= 3);
-  await page.$eval('.hero .cv video', (v) => { v.currentTime = v.duration - 0.2; });
-  await page.waitForFunction(() => document.querySelector('.hero .cv video').ended);
+  await page.waitForFunction(() => document.querySelector('.oband .cv video').readyState >= 3);
+  await page.$eval('.oband .cv video', (v) => { v.currentTime = v.duration - 0.2; });
+  await page.waitForFunction(() => document.querySelector('.oband .cv video').ended);
   await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
   await page.waitForTimeout(300);
-  await page.evaluate(() => scrollTo(0, 0));
+  await page.locator('.oband').scrollIntoViewIfNeeded();
   await page.waitForTimeout(400);
-  assert.deepEqual(await page.$eval('.hero .cv', (el) => [el._v.ended, el.classList.contains('is-playing')]), [true, true]);
+  assert.deepEqual(await page.$eval('.oband .cv', (el) => [el._v.ended, el.classList.contains('is-playing')]), [true, true]);
   await ctx.close();
 });
 
@@ -423,4 +426,46 @@ test('衛星マップ：国名どうしが重ならない', async () => {
     assert.deepEqual(hit, [], `@${width}`);
     await ctx.close();
   }
+});
+
+// ---------- 7.0：条件で探す、話題の絞り込み、セラピスト名鑑 ----------
+
+test('条件で探す：送信前の件数と検索結果の件数が一致し、空の条件は URL に付かない', async () => {
+  const { ctx, page, errors } = await open('/');
+  const [g, y] = [index[0].g, index[0].y];
+  await page.selectOption('[data-finder] [name="g"]', g);
+  await page.selectOption('[data-finder] [name="y"]', y);
+  const want = index.filter((p) => p.g === g && p.y === y).length;
+  await page.waitForFunction((n) => document.querySelector('[data-finder-count] b')?.textContent === String(n), want);
+  await page.click('[data-finder] button[type="submit"]');
+  await page.waitForURL(/\/search\//);
+  const q = new URL(page.url()).searchParams;
+  assert.deepEqual([q.get('g'), q.get('y'), q.has('q'), q.has('cat')], [g, y, false, false]);
+  await page.waitForFunction((n) => document.querySelector('#search-status').textContent.includes(`${n}件`), want);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('話題のチップ：件数どおりに絞り込まれ、戻るで元に戻る', async () => {
+  const { ctx, page } = await open('/new/');
+  const chip = page.locator('.tchips [data-topic]:not([data-topic=""])').first();
+  const key = await chip.getAttribute('data-topic');
+  await chip.click();
+  await page.waitForFunction((k) => new URL(location.href).searchParams.get('g') === k, key);
+  const want = index.filter((p) => p.g === key).length;
+  await page.waitForFunction((n) => document.querySelector('[data-list-count]').textContent === `${n}件`, want);
+  await page.goBack();
+  await page.waitForFunction(() => document.querySelector('.tchips [data-topic=""]').getAttribute('aria-current') === 'true');
+  await ctx.close();
+});
+
+test('セラピスト名鑑：年齢順に並び替わり、読めない写真は代わりの表示になる', async () => {
+  const { ctx, page, errors } = await open('/cast/');
+  if (!(await page.$('[data-cast-sort]'))) { await ctx.close(); return; }
+  await page.click('[data-by="age"]');
+  const ages = await page.$$eval('[data-cast-list] > li', (ls) => ls.map((l) => Number(l.dataset.age)));
+  assert.deepEqual(ages, [...ages].sort((a, b) => a - b));
+  await page.waitForSelector('.cast__m.has-missing'); // テストでは外部の写真を遮断している
+  assert.deepEqual(errors, []);
+  await ctx.close();
 });

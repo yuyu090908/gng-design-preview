@@ -156,7 +156,7 @@ test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・�
 test('エリア・ジャンルのカードとラウンジ紹介には夜景や店内の素材を使う', () => {
   for (const { f, $ } of pages) {
     assert.equal($('.area--art img[src*="/cards/"], .mfig img[src*="lineup-"], .cv--premium-trio').length, 0, f);
-    if ($('.pband').length) assert.ok($('.pband .cv--community').length, f);
+    if ($('.pband').length) assert.ok($('.pband img[src*="banner-premium"]').length, f);
     if ($('.lline').length) {
       assert.ok($('.lline img[src*="night-live"], .lline img[src*="community-question"]').length, f);
     }
@@ -216,6 +216,34 @@ test('6.0：国別ページにはその国の衛星画像と時差があり、2 
     assert.match($('.sat [data-tz-diff]').text(), /^日本(と同じ時刻|より.+(早|遅)い)$/, f);
   }
 });
-test('6.0：1 回だけ再生する映像は TOP のヒーローだけ', () => {
-  for (const { f, $ } of pages) assert.equal($('[data-once]').length, f === join(DIST, 'index.html') && $('.hero [data-cv]').length ? 1 : 0, f);
+test('6.0：1 回だけ再生する映像は TOP の「国と街から探す」の帯だけ', () => {
+  for (const { f, $ } of pages) assert.equal($('[data-once]').length, f === join(DIST, 'index.html') && $('.oband [data-cv]').length ? 1 : 0, f);
+});
+
+// 7.0：ステージ、条件検索、名鑑、話題と種類
+test('7.0：TOP の並びと、条件で探すフォームの選択肢が正しい', () => {
+  const { $ } = pages.find((p) => p.f === join(DIST, 'index.html'));
+  assert.ok($('.stage h1').length === 1 && $('.stage .slide').length === 5);
+  const form = $('[data-finder]');
+  assert.equal(form.attr('action'), '/search/');
+  assert.equal(form.attr('method') || 'get', 'get');
+  for (const n of ['cat', 'g', 'y', 'q']) assert.ok(form.find(`[name="${n}"]`).attr('aria-label') || form.find(`label:has([name="${n}"]), label[for="${form.find(`[name="${n}"]`).attr('id')}"]`).length, `${n} にラベルがない`);
+});
+test('7.0：セラピスト名鑑は 20 歳以上だけを載せ、すべて紹介記事につながる', async () => {
+  const cast = pages.find((p) => p.f === join(DIST, 'cast/index.html'));
+  if (!cast) return; // 紹介記事が無いビルドでは出さない
+  const li = cast.$('[data-cast-list] > li').toArray();
+  assert.ok(li.length > 0);
+  for (const el of li) {
+    assert.ok(Number(cast.$(el).attr('data-age')) >= 20);
+    assert.ok(await exists(join(DIST, decodeURIComponent(cast.$(el).find('a.ac__a').attr('href')), 'index.html')));
+  }
+});
+test('7.0：検索データの話題と種類は、画面の選択肢にあるものだけ', async () => {
+  const idx = JSON.parse(await readFile(join(DIST, 'search-index.json'), 'utf8'));
+  const { $ } = pages.find((p) => p.f === join(DIST, 'index.html'));
+  const opts = (n) => new Set($(`[data-finder] select[name="${n}"] option`).toArray().map((o) => $(o).attr('value')));
+  const g = opts('g'), y = opts('y');
+  assert.ok(g.size > 1 && y.size > 1);
+  for (const p of idx) { assert.ok(g.has(p.g), `${p.u}: ${p.g}`); assert.ok(y.has(p.y), `${p.u}: ${p.y}`); }
 });

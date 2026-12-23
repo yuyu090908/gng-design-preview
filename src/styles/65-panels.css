@@ -17,7 +17,7 @@
   height: 52px;
   border-radius: 12px;
   object-fit: cover;
-  border: 1px solid rgba(240, 183, 96,.25);
+  border: 1px solid rgba(230, 194, 122,.25);
 }
 .safe__a, .gstep { height: 100%; }
 .safe__a > span, .gstep__b { min-width: 0; }
@@ -26,9 +26,9 @@
   position: absolute;
   top: 14px;
   left: 14px;
-  color: #FFD596;
-  background: #0c1026e6;
-  border: 1px solid #f0b76066;
+  color: #F6DFA8;
+  background: #1d0d17e6;
+  border: 1px solid #e6c27a66;
   border-radius: 99px;
   padding: 5px 9px;
   font: 600 12px/1 var(--f-en);
@@ -52,7 +52,7 @@
 }
 @media (max-width: 767px) {
   .ph--page-guide { min-height: 252px; }
-  .ph--page-guide.ph--art::after { background: linear-gradient(0deg, #090b10 0%, #090b10d9 38%, transparent 80%); }
+  .ph--page-guide.ph--art::after { background: linear-gradient(0deg, #14080e 0%, #14080ed9 38%, transparent 80%); }
   [data-theme="light"] .ph--page-guide.ph--art::after { background: linear-gradient(0deg, white, #ffffffd9 38%, transparent 80%); }
   .ph--page-guide .ph__art { object-position: 91% center; }
   .rank-page .rki { grid-template-columns: 24px clamp(68px, 23vw, 116px) minmax(0, 1fr); gap: 8px; }
@@ -90,13 +90,13 @@
   object-position: 50% 42%;
 }
 .area--genre::after {
-  background: linear-gradient(180deg, transparent 25%, rgba(8,10,28,.35) 54%, rgba(6,8,22,.96) 100%);
+  background: linear-gradient(180deg, transparent 25%, rgba(20,8,15,.35) 54%, rgba(20,8,15,.96) 100%);
 }
 [data-theme="dark"] :is(.lib__p, .step, .dpanel, .faq__i[open], .src, .pn__a, .safe__a) {
-  background: linear-gradient(120deg, #1A2044, var(--c-panel) 68%);
+  background: linear-gradient(120deg, #2D1524, var(--c-panel) 68%);
   border-color: rgba(127,214,194,.18);
 }
 [data-theme="dark"] :is(.safe__a, .pn__a):hover { border-color: var(--rose); }
 @media (min-width: 768px) {
-  .pband::after { background: linear-gradient(90deg, #070917 0%, rgba(12,15,40,.83) 32%, transparent 68%); }
+  .pband::after { background: linear-gradient(90deg, #14080F 0%, rgba(33,14,26,.83) 32%, transparent 68%); }
 }

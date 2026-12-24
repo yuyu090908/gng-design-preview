@@ -1,5 +1,5 @@
 {
- "version": "7.3",
+ "version": "8.0",
  "generated": "2026-12-22",
  "note": "映像・写真素材の台帳。素材は src/media/<種類>/ に置き、ビルド時に各ファイルの SHA-256 を照合してから dist/assets/media/ に書き出す。",
  "encoding": {
@@ -6462,6 +6462,121 @@
   },
   {
    "id": "GNG70-001",
+   "key": "g7/bg-azure",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-azure-1920.webp",
+     "bytes": 81004,
+     "sha256": "d5cc4e53b70ccdd1acc50f217a4c51776407baa3105b3841dbecffe36c7e700d"
+    },
+    {
+     "path": "g7/bg-azure-m.webp",
+     "bytes": 30014,
+     "sha256": "365e8b34c9f26e935955b0c51b09900363c10223e3590b83f0dde92f2eaadc7d"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-002",
+   "key": "g7/bg-damask",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-damask-360.webp",
+     "bytes": 11178,
+     "sha256": "25e1e3ecdfe60a0c70e2062d1e33c19a9cc7dcc18b840e2f57d74995d2c2a9ed"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-003",
+   "key": "g7/bg-fest",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-fest-1920.webp",
+     "bytes": 209658,
+     "sha256": "26840deca3003527cc7152b9ca85bee893452010526c1f4f85fc403b6904b149"
+    },
+    {
+     "path": "g7/bg-fest-m.webp",
+     "bytes": 71954,
+     "sha256": "3e794828235cfb47102b310c6085af7fd2db40b62dc2208305cc1c94c47b27dc"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-004",
+   "key": "g7/bg-moon",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-moon-1920.webp",
+     "bytes": 71350,
+     "sha256": "2d5382f5b7ea563b18fb36917e4a9abb4e18610b9e49abc2ffe97fb6f4e77e09"
+    },
+    {
+     "path": "g7/bg-moon-m.webp",
+     "bytes": 27490,
+     "sha256": "c297555d2ccbce3e1df1500b65700cb7a6334ee47090ff5aa6f5e6113613bad4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-005",
+   "key": "g7/bg-rosy",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-rosy-1920.webp",
+     "bytes": 66220,
+     "sha256": "3e68b0d79a9ad8bc0dad02da0da4cd185f773f4be85874482c7fc521d487a065"
+    },
+    {
+     "path": "g7/bg-rosy-m.webp",
+     "bytes": 10362,
+     "sha256": "0c9fc48a4d3ddb7e5a0d086b983318d9853365914d5d3e93f12912970300f581"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-006",
+   "key": "g7/bg-ruby",
+   "type": "image",
+   "page": "背景",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/bg-ruby-1920.webp",
+     "bytes": 66316,
+     "sha256": "3f42f47a39d0fe7e4e50333d6baa4276eacfbf7bbab2271fa17b64a091d29a68"
+    },
+    {
+     "path": "g7/bg-ruby-m.webp",
+     "bytes": 23628,
+     "sha256": "af016fb55047e6d94e2ba539f0dcd42b969c188aa6cbead5b42e8d28d3034c6e"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-007",
    "key": "g7/cover-bar-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6481,7 +6596,7 @@
    ]
   },
   {
-   "id": "GNG70-002",
+   "id": "GNG70-008",
    "key": "g7/cover-bar-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6501,7 +6616,7 @@
    ]
   },
   {
-   "id": "GNG70-003",
+   "id": "GNG70-009",
    "key": "g7/cover-bar-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6521,7 +6636,7 @@
    ]
   },
   {
-   "id": "GNG70-004",
+   "id": "GNG70-010",
    "key": "g7/cover-bar-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6541,7 +6656,7 @@
    ]
   },
   {
-   "id": "GNG70-005",
+   "id": "GNG70-011",
    "key": "g7/cover-bar-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6561,7 +6676,7 @@
    ]
   },
   {
-   "id": "GNG70-006",
+   "id": "GNG70-012",
    "key": "g7/cover-bar-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6581,7 +6696,7 @@
    ]
   },
   {
-   "id": "GNG70-007",
+   "id": "GNG70-013",
    "key": "g7/cover-barber-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6601,7 +6716,7 @@
    ]
   },
   {
-   "id": "GNG70-008",
+   "id": "GNG70-014",
    "key": "g7/cover-cabaret-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6621,7 +6736,7 @@
    ]
   },
   {
-   "id": "GNG70-009",
+   "id": "GNG70-015",
    "key": "g7/cover-cabaret-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6641,7 +6756,7 @@
    ]
   },
   {
-   "id": "GNG70-010",
+   "id": "GNG70-016",
    "key": "g7/cover-cabaret-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6661,7 +6776,7 @@
    ]
   },
   {
-   "id": "GNG70-011",
+   "id": "GNG70-017",
    "key": "g7/cover-cafe-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6681,7 +6796,7 @@
    ]
   },
   {
-   "id": "GNG70-012",
+   "id": "GNG70-018",
    "key": "g7/cover-city-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6701,7 +6816,7 @@
    ]
   },
   {
-   "id": "GNG70-013",
+   "id": "GNG70-019",
    "key": "g7/cover-city-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6721,7 +6836,7 @@
    ]
   },
   {
-   "id": "GNG70-014",
+   "id": "GNG70-020",
    "key": "g7/cover-city-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6741,7 +6856,7 @@
    ]
   },
   {
-   "id": "GNG70-015",
+   "id": "GNG70-021",
    "key": "g7/cover-city-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6761,7 +6876,7 @@
    ]
   },
   {
-   "id": "GNG70-016",
+   "id": "GNG70-022",
    "key": "g7/cover-city-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6781,7 +6896,7 @@
    ]
   },
   {
-   "id": "GNG70-017",
+   "id": "GNG70-023",
    "key": "g7/cover-city-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6801,7 +6916,7 @@
    ]
   },
   {
-   "id": "GNG70-018",
+   "id": "GNG70-024",
    "key": "g7/cover-city-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6821,7 +6936,7 @@
    ]
   },
   {
-   "id": "GNG70-019",
+   "id": "GNG70-025",
    "key": "g7/cover-city-8",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6841,7 +6956,7 @@
    ]
   },
   {
-   "id": "GNG70-020",
+   "id": "GNG70-026",
    "key": "g7/cover-delivery-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6861,7 +6976,7 @@
    ]
   },
   {
-   "id": "GNG70-021",
+   "id": "GNG70-027",
    "key": "g7/cover-delivery-10",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6881,7 +6996,7 @@
    ]
   },
   {
-   "id": "GNG70-022",
+   "id": "GNG70-028",
    "key": "g7/cover-delivery-11",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6901,7 +7016,7 @@
    ]
   },
   {
-   "id": "GNG70-023",
+   "id": "GNG70-029",
    "key": "g7/cover-delivery-12",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6921,7 +7036,7 @@
    ]
   },
   {
-   "id": "GNG70-024",
+   "id": "GNG70-030",
    "key": "g7/cover-delivery-13",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6941,7 +7056,7 @@
    ]
   },
   {
-   "id": "GNG70-025",
+   "id": "GNG70-031",
    "key": "g7/cover-delivery-14",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6961,7 +7076,7 @@
    ]
   },
   {
-   "id": "GNG70-026",
+   "id": "GNG70-032",
    "key": "g7/cover-delivery-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -6981,7 +7096,7 @@
    ]
   },
   {
-   "id": "GNG70-027",
+   "id": "GNG70-033",
    "key": "g7/cover-delivery-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7001,7 +7116,7 @@
    ]
   },
   {
-   "id": "GNG70-028",
+   "id": "GNG70-034",
    "key": "g7/cover-delivery-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7021,7 +7136,7 @@
    ]
   },
   {
-   "id": "GNG70-029",
+   "id": "GNG70-035",
    "key": "g7/cover-delivery-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7041,7 +7156,7 @@
    ]
   },
   {
-   "id": "GNG70-030",
+   "id": "GNG70-036",
    "key": "g7/cover-delivery-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7061,7 +7176,7 @@
    ]
   },
   {
-   "id": "GNG70-031",
+   "id": "GNG70-037",
    "key": "g7/cover-delivery-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7081,7 +7196,7 @@
    ]
   },
   {
-   "id": "GNG70-032",
+   "id": "GNG70-038",
    "key": "g7/cover-delivery-8",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7101,7 +7216,7 @@
    ]
   },
   {
-   "id": "GNG70-033",
+   "id": "GNG70-039",
    "key": "g7/cover-delivery-9",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7121,7 +7236,7 @@
    ]
   },
   {
-   "id": "GNG70-034",
+   "id": "GNG70-040",
    "key": "g7/cover-encounter-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7141,7 +7256,7 @@
    ]
   },
   {
-   "id": "GNG70-035",
+   "id": "GNG70-041",
    "key": "g7/cover-encounter-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7161,7 +7276,7 @@
    ]
   },
   {
-   "id": "GNG70-036",
+   "id": "GNG70-042",
    "key": "g7/cover-encounter-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7181,7 +7296,7 @@
    ]
   },
   {
-   "id": "GNG70-037",
+   "id": "GNG70-043",
    "key": "g7/cover-encounter-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7201,7 +7316,7 @@
    ]
   },
   {
-   "id": "GNG70-038",
+   "id": "GNG70-044",
    "key": "g7/cover-encounter-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7221,7 +7336,7 @@
    ]
   },
   {
-   "id": "GNG70-039",
+   "id": "GNG70-045",
    "key": "g7/cover-encounter-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7241,7 +7356,7 @@
    ]
   },
   {
-   "id": "GNG70-040",
+   "id": "GNG70-046",
    "key": "g7/cover-escort-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7261,7 +7376,7 @@
    ]
   },
   {
-   "id": "GNG70-041",
+   "id": "GNG70-047",
    "key": "g7/cover-escort-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7281,7 +7396,7 @@
    ]
   },
   {
-   "id": "GNG70-042",
+   "id": "GNG70-048",
    "key": "g7/cover-escort-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7301,7 +7416,7 @@
    ]
   },
   {
-   "id": "GNG70-043",
+   "id": "GNG70-049",
    "key": "g7/cover-escort-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7321,7 +7436,7 @@
    ]
   },
   {
-   "id": "GNG70-044",
+   "id": "GNG70-050",
    "key": "g7/cover-escort-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7341,7 +7456,7 @@
    ]
   },
   {
-   "id": "GNG70-045",
+   "id": "GNG70-051",
    "key": "g7/cover-ktv-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7361,7 +7476,7 @@
    ]
   },
   {
-   "id": "GNG70-046",
+   "id": "GNG70-052",
    "key": "g7/cover-ktv-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7381,7 +7496,7 @@
    ]
   },
   {
-   "id": "GNG70-047",
+   "id": "GNG70-053",
    "key": "g7/cover-ktv-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7401,7 +7516,7 @@
    ]
   },
   {
-   "id": "GNG70-048",
+   "id": "GNG70-054",
    "key": "g7/cover-ktv-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7421,7 +7536,7 @@
    ]
   },
   {
-   "id": "GNG70-049",
+   "id": "GNG70-055",
    "key": "g7/cover-ktv-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7441,7 +7556,7 @@
    ]
   },
   {
-   "id": "GNG70-050",
+   "id": "GNG70-056",
    "key": "g7/cover-lounge-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7461,7 +7576,7 @@
    ]
   },
   {
-   "id": "GNG70-051",
+   "id": "GNG70-057",
    "key": "g7/cover-lounge-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7481,7 +7596,7 @@
    ]
   },
   {
-   "id": "GNG70-052",
+   "id": "GNG70-058",
    "key": "g7/cover-massage-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7501,7 +7616,7 @@
    ]
   },
   {
-   "id": "GNG70-053",
+   "id": "GNG70-059",
    "key": "g7/cover-massage-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7521,7 +7636,7 @@
    ]
   },
   {
-   "id": "GNG70-054",
+   "id": "GNG70-060",
    "key": "g7/cover-massage-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7541,7 +7656,7 @@
    ]
   },
   {
-   "id": "GNG70-055",
+   "id": "GNG70-061",
    "key": "g7/cover-massage-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7561,7 +7676,7 @@
    ]
   },
   {
-   "id": "GNG70-056",
+   "id": "GNG70-062",
    "key": "g7/cover-massage-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7581,7 +7696,7 @@
    ]
   },
   {
-   "id": "GNG70-057",
+   "id": "GNG70-063",
    "key": "g7/cover-massage-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7601,7 +7716,7 @@
    ]
   },
   {
-   "id": "GNG70-058",
+   "id": "GNG70-064",
    "key": "g7/cover-massage-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7621,7 +7736,7 @@
    ]
   },
   {
-   "id": "GNG70-059",
+   "id": "GNG70-065",
    "key": "g7/cover-sauna-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7641,7 +7756,7 @@
    ]
   },
   {
-   "id": "GNG70-060",
+   "id": "GNG70-066",
    "key": "g7/cover-sauna-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7661,7 +7776,7 @@
    ]
   },
   {
-   "id": "GNG70-061",
+   "id": "GNG70-067",
    "key": "g7/cover-sauna-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7681,7 +7796,7 @@
    ]
   },
   {
-   "id": "GNG70-062",
+   "id": "GNG70-068",
    "key": "g7/cover-sauna-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7701,7 +7816,7 @@
    ]
   },
   {
-   "id": "GNG70-063",
+   "id": "GNG70-069",
    "key": "g7/cover-soap-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7721,7 +7836,7 @@
    ]
   },
   {
-   "id": "GNG70-064",
+   "id": "GNG70-070",
    "key": "g7/cover-soap-10",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7741,7 +7856,7 @@
    ]
   },
   {
-   "id": "GNG70-065",
+   "id": "GNG70-071",
    "key": "g7/cover-soap-11",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7761,7 +7876,7 @@
    ]
   },
   {
-   "id": "GNG70-066",
+   "id": "GNG70-072",
    "key": "g7/cover-soap-12",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7781,7 +7896,7 @@
    ]
   },
   {
-   "id": "GNG70-067",
+   "id": "GNG70-073",
    "key": "g7/cover-soap-13",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7801,7 +7916,7 @@
    ]
   },
   {
-   "id": "GNG70-068",
+   "id": "GNG70-074",
    "key": "g7/cover-soap-14",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7821,7 +7936,7 @@
    ]
   },
   {
-   "id": "GNG70-069",
+   "id": "GNG70-075",
    "key": "g7/cover-soap-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7841,7 +7956,7 @@
    ]
   },
   {
-   "id": "GNG70-070",
+   "id": "GNG70-076",
    "key": "g7/cover-soap-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7861,7 +7976,7 @@
    ]
   },
   {
-   "id": "GNG70-071",
+   "id": "GNG70-077",
    "key": "g7/cover-soap-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7881,7 +7996,7 @@
    ]
   },
   {
-   "id": "GNG70-072",
+   "id": "GNG70-078",
    "key": "g7/cover-soap-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7901,7 +8016,7 @@
    ]
   },
   {
-   "id": "GNG70-073",
+   "id": "GNG70-079",
    "key": "g7/cover-soap-6",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7921,7 +8036,7 @@
    ]
   },
   {
-   "id": "GNG70-074",
+   "id": "GNG70-080",
    "key": "g7/cover-soap-7",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7941,7 +8056,7 @@
    ]
   },
   {
-   "id": "GNG70-075",
+   "id": "GNG70-081",
    "key": "g7/cover-soap-8",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7961,7 +8076,7 @@
    ]
   },
   {
-   "id": "GNG70-076",
+   "id": "GNG70-082",
    "key": "g7/cover-soap-9",
    "type": "image",
    "page": "記事カードの表紙",
@@ -7981,7 +8096,7 @@
    ]
   },
   {
-   "id": "GNG70-077",
+   "id": "GNG70-083",
    "key": "g7/cover-street-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8001,7 +8116,7 @@
    ]
   },
   {
-   "id": "GNG70-078",
+   "id": "GNG70-084",
    "key": "g7/cover-street-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8021,7 +8136,7 @@
    ]
   },
   {
-   "id": "GNG70-079",
+   "id": "GNG70-085",
    "key": "g7/cover-street-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8041,7 +8156,7 @@
    ]
   },
   {
-   "id": "GNG70-080",
+   "id": "GNG70-086",
    "key": "g7/cover-street-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8061,7 +8176,7 @@
    ]
   },
   {
-   "id": "GNG70-081",
+   "id": "GNG70-087",
    "key": "g7/cover-street-5",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8081,7 +8196,7 @@
    ]
   },
   {
-   "id": "GNG70-082",
+   "id": "GNG70-088",
    "key": "g7/cover-travel-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8101,7 +8216,7 @@
    ]
   },
   {
-   "id": "GNG70-083",
+   "id": "GNG70-089",
    "key": "g7/cover-travel-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8121,7 +8236,7 @@
    ]
   },
   {
-   "id": "GNG70-084",
+   "id": "GNG70-090",
    "key": "g7/cover-wellness-1",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8141,7 +8256,7 @@
    ]
   },
   {
-   "id": "GNG70-085",
+   "id": "GNG70-091",
    "key": "g7/cover-wellness-2",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8161,7 +8276,7 @@
    ]
   },
   {
-   "id": "GNG70-086",
+   "id": "GNG70-092",
    "key": "g7/cover-wellness-3",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8181,7 +8296,7 @@
    ]
   },
   {
-   "id": "GNG70-087",
+   "id": "GNG70-093",
    "key": "g7/cover-wellness-4",
    "type": "image",
    "page": "記事カードの表紙",
@@ -8201,7 +8316,7 @@
    ]
   },
   {
-   "id": "GNG70-088",
+   "id": "GNG70-094",
    "key": "g7/cut-cambodia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8221,7 +8336,7 @@
    ]
   },
   {
-   "id": "GNG70-089",
+   "id": "GNG70-095",
    "key": "g7/cut-g-casual",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8241,7 +8356,7 @@
    ]
   },
   {
-   "id": "GNG70-090",
+   "id": "GNG70-096",
    "key": "g7/cut-g-encounter",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8261,7 +8376,7 @@
    ]
   },
   {
-   "id": "GNG70-091",
+   "id": "GNG70-097",
    "key": "g7/cut-g-guide",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8281,7 +8396,7 @@
    ]
   },
   {
-   "id": "GNG70-092",
+   "id": "GNG70-098",
    "key": "g7/cut-g-lounge",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8301,7 +8416,7 @@
    ]
   },
   {
-   "id": "GNG70-093",
+   "id": "GNG70-099",
    "key": "g7/cut-g-luxury",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8321,7 +8436,7 @@
    ]
   },
   {
-   "id": "GNG70-094",
+   "id": "GNG70-100",
    "key": "g7/cut-g-soap",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8341,7 +8456,7 @@
    ]
   },
   {
-   "id": "GNG70-095",
+   "id": "GNG70-101",
    "key": "g7/cut-g-wellness",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8361,7 +8476,7 @@
    ]
   },
   {
-   "id": "GNG70-096",
+   "id": "GNG70-102",
    "key": "g7/cut-germany",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8381,7 +8496,7 @@
    ]
   },
   {
-   "id": "GNG70-097",
+   "id": "GNG70-103",
    "key": "g7/cut-indonesia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8401,7 +8516,7 @@
    ]
   },
   {
-   "id": "GNG70-098",
+   "id": "GNG70-104",
    "key": "g7/cut-japan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8421,7 +8536,7 @@
    ]
   },
   {
-   "id": "GNG70-099",
+   "id": "GNG70-105",
    "key": "g7/cut-korea",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8441,7 +8556,7 @@
    ]
   },
   {
-   "id": "GNG70-100",
+   "id": "GNG70-106",
    "key": "g7/cut-laos",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8461,7 +8576,7 @@
    ]
   },
   {
-   "id": "GNG70-101",
+   "id": "GNG70-107",
    "key": "g7/cut-malaysia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8481,7 +8596,7 @@
    ]
   },
   {
-   "id": "GNG70-102",
+   "id": "GNG70-108",
    "key": "g7/cut-mongolia",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8501,7 +8616,7 @@
    ]
   },
   {
-   "id": "GNG70-103",
+   "id": "GNG70-109",
    "key": "g7/cut-myanmar",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8521,7 +8636,7 @@
    ]
   },
   {
-   "id": "GNG70-104",
+   "id": "GNG70-110",
    "key": "g7/cut-philippines",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8541,7 +8656,7 @@
    ]
   },
   {
-   "id": "GNG70-105",
+   "id": "GNG70-111",
    "key": "g7/cut-singapore",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8561,7 +8676,7 @@
    ]
   },
   {
-   "id": "GNG70-106",
+   "id": "GNG70-112",
    "key": "g7/cut-taiwan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8581,7 +8696,7 @@
    ]
   },
   {
-   "id": "GNG70-107",
+   "id": "GNG70-113",
    "key": "g7/cut-thailand",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8601,7 +8716,7 @@
    ]
   },
   {
-   "id": "GNG70-108",
+   "id": "GNG70-114",
    "key": "g7/cut-uzbekistan",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8621,7 +8736,7 @@
    ]
   },
   {
-   "id": "GNG70-109",
+   "id": "GNG70-115",
    "key": "g7/cut-vietnam",
    "type": "image",
    "page": "人物の切り抜き",
@@ -8641,7 +8756,7 @@
    ]
   },
   {
-   "id": "GNG70-110",
+   "id": "GNG70-116",
    "key": "g7/deco-crest",
    "type": "image",
    "page": "装飾",
@@ -8661,7 +8776,7 @@
    ]
   },
   {
-   "id": "GNG70-111",
+   "id": "GNG70-117",
    "key": "g7/deco-crown",
    "type": "image",
    "page": "装飾",
@@ -8681,7 +8796,7 @@
    ]
   },
   {
-   "id": "GNG70-112",
+   "id": "GNG70-118",
    "key": "g7/deco-divider",
    "type": "image",
    "page": "装飾",
@@ -8701,7 +8816,87 @@
    ]
   },
   {
-   "id": "GNG70-113",
+   "id": "GNG70-119",
+   "key": "g7/deco-filigree",
+   "type": "image",
+   "page": "装飾",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/deco-filigree-360.webp",
+     "bytes": 24538,
+     "sha256": "5d0439d1d7e017d76427b83e83fb1e709b974f03aff50bcf3bb97a3ad17e324f"
+    },
+    {
+     "path": "g7/deco-filigree-900.webp",
+     "bytes": 92130,
+     "sha256": "816250ffeddf318d6aa1be011b4c9552f8447f1cd8d57ebf463c2aa0f2d83ff4"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-120",
+   "key": "g7/deco-medal1",
+   "type": "image",
+   "page": "装飾",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/deco-medal1-360.webp",
+     "bytes": 49716,
+     "sha256": "ed88537c733e5ca94838acfe7ebeb15e62ead398e332263407749fe5c08f6484"
+    },
+    {
+     "path": "g7/deco-medal1-900.webp",
+     "bytes": 228496,
+     "sha256": "b79eb33e9f5cdf7b09324dec2f39adb775029f35c3189396ff1e69fc1a6d36d0"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-121",
+   "key": "g7/deco-medal2",
+   "type": "image",
+   "page": "装飾",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/deco-medal2-360.webp",
+     "bytes": 50810,
+     "sha256": "217fa2023d269c660cfa58768edd738edc30310538302c2f6ad3af08504127b9"
+    },
+    {
+     "path": "g7/deco-medal2-900.webp",
+     "bytes": 242810,
+     "sha256": "8a5bc5ace7ed550e2dda530795ecc70747121f972aed2a8308a4db18b795e080"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-122",
+   "key": "g7/deco-medal3",
+   "type": "image",
+   "page": "装飾",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/deco-medal3-360.webp",
+     "bytes": 36864,
+     "sha256": "2f5f3568716c927c64015f9f0d5509c39dcbc87f8906e0ca64cdab7d250c7b46"
+    },
+    {
+     "path": "g7/deco-medal3-900.webp",
+     "bytes": 174350,
+     "sha256": "051ed33004abd55613bc807b57e38ccef3309a5f4e95ad95a7d5a107687f8b44"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-123",
    "key": "g7/deco-peony",
    "type": "image",
    "page": "装飾",
@@ -8721,7 +8916,7 @@
    ]
   },
   {
-   "id": "GNG70-114",
+   "id": "GNG70-124",
    "key": "g7/deco-petals",
    "type": "image",
    "page": "装飾",
@@ -8741,7 +8936,7 @@
    ]
   },
   {
-   "id": "GNG70-115",
+   "id": "GNG70-125",
    "key": "g7/deco-ribbon",
    "type": "image",
    "page": "装飾",
@@ -8761,7 +8956,7 @@
    ]
   },
   {
-   "id": "GNG70-116",
+   "id": "GNG70-126",
    "key": "g7/deco-rose",
    "type": "image",
    "page": "装飾",
@@ -8781,7 +8976,7 @@
    ]
   },
   {
-   "id": "GNG70-117",
+   "id": "GNG70-127",
    "key": "g7/deco-silk",
    "type": "image",
    "page": "装飾",
@@ -8801,7 +8996,22 @@
    ]
   },
   {
-   "id": "GNG70-118",
+   "id": "GNG70-128",
+   "key": "g7/frame-gold",
+   "type": "image",
+   "page": "額縁",
+   "source": "Higgsfield（seedream_5_5 / nano_banana_3、2026-12-23 生成）",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "g7/frame-gold-440.webp",
+     "bytes": 62396,
+     "sha256": "c4945a25bd9714b9d346724eaba98ca9a97352b829cadf329cebe50ba36cb7a5"
+    }
+   ]
+  },
+  {
+   "id": "GNG70-129",
    "key": "g7/genre-casual",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8821,7 +9031,7 @@
    ]
   },
   {
-   "id": "GNG70-119",
+   "id": "GNG70-130",
    "key": "g7/genre-domestic",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8841,7 +9051,7 @@
    ]
   },
   {
-   "id": "GNG70-120",
+   "id": "GNG70-131",
    "key": "g7/genre-encounter",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8861,7 +9071,7 @@
    ]
   },
   {
-   "id": "GNG70-121",
+   "id": "GNG70-132",
    "key": "g7/genre-howto",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8881,7 +9091,7 @@
    ]
   },
   {
-   "id": "GNG70-122",
+   "id": "GNG70-133",
    "key": "g7/genre-lounge",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8901,7 +9111,7 @@
    ]
   },
   {
-   "id": "GNG70-123",
+   "id": "GNG70-134",
    "key": "g7/genre-luxury",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8921,7 +9131,7 @@
    ]
   },
   {
-   "id": "GNG70-124",
+   "id": "GNG70-135",
    "key": "g7/genre-soap",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8941,7 +9151,7 @@
    ]
   },
   {
-   "id": "GNG70-125",
+   "id": "GNG70-136",
    "key": "g7/genre-wellness",
    "type": "image",
    "page": "ジャンルのパネル",
@@ -8961,7 +9171,7 @@
    ]
   },
   {
-   "id": "GNG70-126",
+   "id": "GNG70-137",
    "key": "g7/head-area",
    "type": "image",
    "page": "見出し",
@@ -8991,7 +9201,7 @@
    ]
   },
   {
-   "id": "GNG70-127",
+   "id": "GNG70-138",
    "key": "g7/head-cast",
    "type": "image",
    "page": "見出し",
@@ -9021,7 +9231,7 @@
    ]
   },
   {
-   "id": "GNG70-128",
+   "id": "GNG70-139",
    "key": "g7/head-features",
    "type": "image",
    "page": "見出し",
@@ -9051,7 +9261,7 @@
    ]
   },
   {
-   "id": "GNG70-129",
+   "id": "GNG70-140",
    "key": "g7/head-new",
    "type": "image",
    "page": "見出し",
@@ -9081,7 +9291,7 @@
    ]
   },
   {
-   "id": "GNG70-130",
+   "id": "GNG70-141",
    "key": "g7/head-overseas",
    "type": "image",
    "page": "見出し",
@@ -9111,7 +9321,7 @@
    ]
   },
   {
-   "id": "GNG70-131",
+   "id": "GNG70-142",
    "key": "g7/head-ranking",
    "type": "image",
    "page": "見出し",
@@ -9141,7 +9351,7 @@
    ]
   },
   {
-   "id": "GNG70-132",
+   "id": "GNG70-143",
    "key": "g7/head-search",
    "type": "image",
    "page": "見出し",
@@ -9171,7 +9381,7 @@
    ]
   },
   {
-   "id": "GNG70-133",
+   "id": "GNG70-144",
    "key": "g7/land-cambodia",
    "type": "image",
    "page": "国のパネル",
@@ -9191,7 +9401,7 @@
    ]
   },
   {
-   "id": "GNG70-134",
+   "id": "GNG70-145",
    "key": "g7/land-germany",
    "type": "image",
    "page": "国のパネル",
@@ -9211,7 +9421,7 @@
    ]
   },
   {
-   "id": "GNG70-135",
+   "id": "GNG70-146",
    "key": "g7/land-indonesia",
    "type": "image",
    "page": "国のパネル",
@@ -9231,7 +9441,7 @@
    ]
   },
   {
-   "id": "GNG70-136",
+   "id": "GNG70-147",
    "key": "g7/land-japan",
    "type": "image",
    "page": "国のパネル",
@@ -9251,7 +9461,7 @@
    ]
   },
   {
-   "id": "GNG70-137",
+   "id": "GNG70-148",
    "key": "g7/land-korea",
    "type": "image",
    "page": "国のパネル",
@@ -9271,7 +9481,7 @@
    ]
   },
   {
-   "id": "GNG70-138",
+   "id": "GNG70-149",
    "key": "g7/land-laos",
    "type": "image",
    "page": "国のパネル",
@@ -9291,7 +9501,7 @@
    ]
   },
   {
-   "id": "GNG70-139",
+   "id": "GNG70-150",
    "key": "g7/land-malaysia",
    "type": "image",
    "page": "国のパネル",
@@ -9311,7 +9521,7 @@
    ]
   },
   {
-   "id": "GNG70-140",
+   "id": "GNG70-151",
    "key": "g7/land-mongolia",
    "type": "image",
    "page": "国のパネル",
@@ -9331,7 +9541,7 @@
    ]
   },
   {
-   "id": "GNG70-141",
+   "id": "GNG70-152",
    "key": "g7/land-myanmar",
    "type": "image",
    "page": "国のパネル",
@@ -9351,7 +9561,7 @@
    ]
   },
   {
-   "id": "GNG70-142",
+   "id": "GNG70-153",
    "key": "g7/land-philippines",
    "type": "image",
    "page": "国のパネル",
@@ -9371,7 +9581,7 @@
    ]
   },
   {
-   "id": "GNG70-143",
+   "id": "GNG70-154",
    "key": "g7/land-singapore",
    "type": "image",
    "page": "国のパネル",
@@ -9391,7 +9601,7 @@
    ]
   },
   {
-   "id": "GNG70-144",
+   "id": "GNG70-155",
    "key": "g7/land-taiwan",
    "type": "image",
    "page": "国のパネル",
@@ -9411,7 +9621,7 @@
    ]
   },
   {
-   "id": "GNG70-145",
+   "id": "GNG70-156",
    "key": "g7/land-thailand",
    "type": "image",
    "page": "国のパネル",
@@ -9431,7 +9641,7 @@
    ]
   },
   {
-   "id": "GNG70-146",
+   "id": "GNG70-157",
    "key": "g7/land-uzbekistan",
    "type": "image",
    "page": "国のパネル",
@@ -9451,7 +9661,7 @@
    ]
   },
   {
-   "id": "GNG70-147",
+   "id": "GNG70-158",
    "key": "g7/land-vietnam",
    "type": "image",
    "page": "国のパネル",
@@ -9471,7 +9681,7 @@
    ]
   },
   {
-   "id": "GNG70-148",
+   "id": "GNG70-159",
    "key": "g7/panel-bar",
    "type": "image",
    "page": "話題のパネル",
@@ -9491,7 +9701,7 @@
    ]
   },
   {
-   "id": "GNG70-149",
+   "id": "GNG70-160",
    "key": "g7/panel-cabaret",
    "type": "image",
    "page": "話題のパネル",
@@ -9511,7 +9721,7 @@
    ]
   },
   {
-   "id": "GNG70-150",
+   "id": "GNG70-161",
    "key": "g7/panel-city",
    "type": "image",
    "page": "話題のパネル",
@@ -9531,7 +9741,7 @@
    ]
   },
   {
-   "id": "GNG70-151",
+   "id": "GNG70-162",
    "key": "g7/panel-delivery",
    "type": "image",
    "page": "話題のパネル",
@@ -9551,7 +9761,7 @@
    ]
   },
   {
-   "id": "GNG70-152",
+   "id": "GNG70-163",
    "key": "g7/panel-encounter",
    "type": "image",
    "page": "話題のパネル",
@@ -9571,7 +9781,7 @@
    ]
   },
   {
-   "id": "GNG70-153",
+   "id": "GNG70-164",
    "key": "g7/panel-ktv",
    "type": "image",
    "page": "話題のパネル",
@@ -9591,7 +9801,7 @@
    ]
   },
   {
-   "id": "GNG70-154",
+   "id": "GNG70-165",
    "key": "g7/panel-massage",
    "type": "image",
    "page": "話題のパネル",
@@ -9611,7 +9821,7 @@
    ]
   },
   {
-   "id": "GNG70-155",
+   "id": "GNG70-166",
    "key": "g7/panel-sauna",
    "type": "image",
    "page": "話題のパネル",
@@ -9631,7 +9841,7 @@
    ]
   },
   {
-   "id": "GNG70-156",
+   "id": "GNG70-167",
    "key": "g7/panel-street",
    "type": "image",
    "page": "話題のパネル",
@@ -9651,7 +9861,7 @@
    ]
   },
   {
-   "id": "GNG70-157",
+   "id": "GNG70-168",
    "key": "g7/stage-guide",
    "type": "image",
    "page": "バナー",
@@ -9681,7 +9891,7 @@
    ]
   },
   {
-   "id": "GNG70-158",
+   "id": "GNG70-169",
    "key": "g7/stage-japan",
    "type": "image",
    "page": "バナー",
@@ -9711,7 +9921,7 @@
    ]
   },
   {
-   "id": "GNG70-159",
+   "id": "GNG70-170",
    "key": "g7/stage-korea",
    "type": "image",
    "page": "バナー",
@@ -9741,7 +9951,7 @@
    ]
   },
   {
-   "id": "GNG70-160",
+   "id": "GNG70-171",
    "key": "g7/stage-main",
    "type": "image",
    "page": "バナー",
@@ -9771,7 +9981,7 @@
    ]
   },
   {
-   "id": "GNG70-161",
+   "id": "GNG70-172",
    "key": "g7/stage-premium",
    "type": "image",
    "page": "バナー",
@@ -9801,7 +10011,7 @@
    ]
   },
   {
-   "id": "GNG70-162",
+   "id": "GNG70-173",
    "key": "g7/stage-thailand",
    "type": "image",
    "page": "バナー",

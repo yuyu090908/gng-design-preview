@@ -138,7 +138,10 @@ async function buildAssets() {
   await mkdir(join(OUT, 'assets'), { recursive: true });
   const fonts = await buildFonts();
   // コメントと余分な空白を取り除く（簡易的な圧縮）
-  const css = (await concat('src/styles') + '\n' + geoCss()).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\n+/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
+  // 素材を先に書き出し、CSS の media(g7/名前.webp) を公開用の URL に置き換える（無い素材は none）
+  const mediaUrl = await writeMedia();
+  const css = (await concat('src/styles') + '\n' + geoCss()).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\n+/g, '\n').replace(/[ \t]{2,}/g, ' ').trim()
+    .replace(/media\(([^)]+)\)/g, (_, k) => (mediaUrl[k] ? `url("${mediaUrl[k]}")` : 'none'));
   const icons = `const ICON_PATHS = ${JSON.stringify(PATHS)};\n`;
   const js = `(() => {\n'use strict';\n${icons}${await concat('src/client')}\n})();\n`;
   const boot = await readFile('src/client/_boot.js', 'utf8');
@@ -160,18 +163,23 @@ async function buildAssets() {
     await writeFile(join(OUT, out), buf);
     names.art[base] = out;
   }
-  // 映像・写真素材（src/media/<種類>/<名前>.<拡張子> → /assets/media/<種類>/<名前>.<ハッシュ>.<拡張子>）
-  // 参照名は「種類/名前.拡張子」（例：heroes/home-tokyo-desktop.mp4）
-  names.media = {};
+  names.media = mediaUrl;
+  return names;
+}
+
+// 映像・写真素材（src/media/<種類>/<名前>.<拡張子> → /assets/media/<種類>/<名前>.<ハッシュ>.<拡張子>）
+// 参照名は「種類/名前.拡張子」（例：heroes/home-tokyo-desktop.mp4）
+async function writeMedia() {
+  const urls = {};
   const files = await loadMedia();
   for (const [rel, buf] of files) {
     const out = `/assets/media/${rel.replace(/\.([^.]+)$/, `.${hash(buf)}.$1`)}`;
     await mkdir(join(OUT, out, '..'), { recursive: true });
     await writeFile(join(OUT, out), buf);
-    names.media[rel] = out;
+    urls[rel] = out;
   }
   if (files.size) console.log(`media: ${files.size} files`);
-  return names;
+  return urls;
 }
 
 async function build() {

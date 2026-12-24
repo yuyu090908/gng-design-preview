@@ -316,3 +316,4 @@ body { background: var(--damask) 0 0 / 240px, radial-gradient(120% 60vh at 60% 0
 .ft__note { display: block; }
 .ft__note .i { display: inline-block; vertical-align: -2px; margin-right: 6px; }
 .ft__note a { color: var(--gold-l); }
+.gala:not(.gala--rosy) .sh--lux .sh__sub { padding: 1px 14px; border-radius: 999px; background: rgba(20, 0, 14, .5); }

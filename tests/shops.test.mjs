@@ -72,7 +72,7 @@ test('ランキングページ：店ごとに AI の説明と記事へのリン�
 test('AI の説明に出てくる数字は、もとの記事に書かれている', async () => {
   const cache = new Map();
   const norm = (s) => s.normalize('NFKC').replace(/\s+/g, '');
-  const text = async (id) => { if (!cache.has(id)) cache.set(id, norm(cheerio.load(await readFile(`dist/${id}/index.html`, 'utf8'))('article').text())); return cache.get(id); };
+  const text = async (id) => { if (!cache.has(id)) cache.set(id, norm(cheerio.load(await readFile(`dist/${id}/index.html`, 'utf8'))('.entry').text())); return cache.get(id); };
   for (const s of shops) {
     const src = (await Promise.all(s.articles.map((id) => text(id).catch(() => '')))).join('\n');
     for (const n of norm(s.ai.about + s.ai.fit + s.ai.tip).match(/\d[\d,]*/g) || []) assert.ok(src.includes(n), `${s.id}: ${n}`);

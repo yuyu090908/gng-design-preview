@@ -4,7 +4,7 @@ const noTrack = navigator.doNotTrack === '1' || navigator.globalPrivacyControl =
 // 記録するのは店の ID と行動の種類だけ
 function pulse(id, kind, undo = false) {
   if (!/^[a-z0-9-]{2,40}$/.test(id || '') || (noTrack && kind !== 'been')) return;
-  fetch('/api/pulse', { method: 'POST', body: JSON.stringify({ id, kind, ...(undo ? { undo: true } : {}) }), headers: { 'content-type': 'application/json' }, keepalive: true, credentials: 'omit' }).catch(() => {});
+  fetch('/api/pulse/', { method: 'POST', body: JSON.stringify({ id, kind, ...(undo ? { undo: true } : {}) }), headers: { 'content-type': 'application/json' }, keepalive: true, credentials: 'omit' }).catch(() => {});
 }
 const pulsed = new Set();
 const pulseOnce = (id, kind) => { const k = `${kind}:${id}`; if (!pulsed.has(k)) { pulsed.add(k); pulse(id, kind); } };
@@ -18,7 +18,7 @@ $$('meta[name="gng-shop"]').forEach((m) => setTimeout(() => { if (!document.hidd
 (() => {
   const root = $('[data-shops]');
   if (!root) return;
-  const list = $('[data-shop-list]', root), more = $('[data-shop-more]', root), PAGE = 12;
+  const list = $('[data-shop-list]', root), more = $('[data-shop-more]', root), medals = $('[data-shop-medals]', root).content.children, PAGE = 12;
   let items = $$('[data-shop]', list), shown = PAGE, kind = '', country = '', ready = false;
 
   const draw = () => {
@@ -31,7 +31,7 @@ $$('meta[name="gng-shop"]').forEach((m) => setTimeout(() => { if (!document.hidd
       [1, 2, 3].forEach((n) => li.classList.toggle(`shop--${n}`, Boolean(ranked) && i === n - 1));
       const no = $('[data-shop-no]', li);
       no.hidden = !ready; // 集計中は順位に見える番号を出さない
-      no.textContent = ranked ? `${i + 1}位` : '集計中';
+      if (ranked && i < 3) no.replaceChildren(medals[i].cloneNode(true)); else no.textContent = ranked ? `${i + 1}位` : '集計中';
     });
     $('[data-shop-none]', root).hidden = hit.length > 0;
     more.hidden = hit.length <= shown;
@@ -98,7 +98,7 @@ $$('meta[name="gng-shop"]').forEach((m) => setTimeout(() => { if (!document.hidd
     $('[data-shop-base-d]', root).textContent = '「行った」の記録、公式サイトへの移動、説明や体験レポートの閲覧から計算しています。人のマークが多いお店ほど人気です。来店数そのものではありません。';
   };
   draw();
-  fetch('/api/ranking', { credentials: 'omit' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+  fetch('/api/ranking/', { credentials: 'omit' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
     if (d?.status === 'ready' && Array.isArray(d.list) && d.list.length) { apply(d.list); draw(); }
   }).catch(() => {});
 })();

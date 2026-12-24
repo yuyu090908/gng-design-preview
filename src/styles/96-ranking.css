@@ -1,4 +1,6 @@
 /* ===== お店の人気ランキング（/ranking/） ===== */
+/* 縦に長い帯なので、背景画像は上の 900px だけに敷いて地の色へ溶かす（引き伸ばすと粗くなる） */
+.gala--shops { background-image: linear-gradient(180deg, rgba(10, 18, 112, 0) 45%, #0A1270), var(--bg-azure); background-size: 100% 900px; background-repeat: no-repeat; background-position: 0 0; }
 .sbase { max-width: 760px; margin: 0 auto 18px; padding: 14px 18px; border: 1px solid var(--gold-line); border-radius: 14px; background: linear-gradient(120deg, #4A0B2C, #2A0E2E 60%, #1B1238); color: #FBEFE6; }
 .sbase b { display: block; font: 700 17px/1.5 var(--f-serif); color: #F8E2AC; }
 .sbase p { margin: 4px 0 0; font-size: 14px; line-height: 1.75; }
@@ -13,9 +15,9 @@
 .shop[hidden] { display: none; }
 .shop__c { position: relative; display: flex; flex-direction: column; height: 100%; padding: 5px; border-radius: 16px; color: var(--ink);
   background: linear-gradient(var(--ivory), var(--ivory)) padding-box, linear-gradient(135deg, #FFF3C4, #C98F2E 28%, #FBE6B0 50%, #A8691B 72%, #F8DC8C) border-box; border: 2px solid transparent; box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .8); }
-.shop__m { position: relative; overflow: hidden; aspect-ratio: 16 / 8; border-radius: 10px; background: #2A0E2E; }
+.shop__m { position: relative; --fw: 26px; aspect-ratio: 16 / 9; border-radius: 10px; background: #2A0E2E; }
 .shop__m img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; }
-.shop__no { position: absolute; left: 8px; top: 8px; display: grid; place-items: center; min-width: 40px; height: 40px; padding: 0 10px; border-radius: 999px; background: rgba(30, 10, 24, .86); border: 1px solid #E6C27A; color: #FBEFE6; font: 700 16px/1 var(--f-en); }
+.shop__no { position: absolute; z-index: 3; left: 8px; top: 8px; display: grid; place-items: center; min-width: 40px; height: 40px; padding: 0 10px; border-radius: 999px; background: rgba(30, 10, 24, .86); border: 1px solid #E6C27A; color: #FBEFE6; font: 700 16px/1 var(--f-en); }
 .shop__no[hidden], .shops__none[hidden] { display: none; }
 .shops__none { padding: 28px 12px; text-align: center; }
 .shop__b { display: flex; flex-direction: column; flex: 1; gap: 8px; padding: 12px 9px 8px; }
@@ -55,10 +57,8 @@
 /* 1〜3 位のメダル（人気の順位が出ているときだけ） */
 .shops--ready .shop__no { font-family: var(--f-serif); font-size: 17px; }
 .shops--ready .shop:not([data-level]) .shop__no { font-size: 12.5px; }
-.shop--1 .shop__no, .shop--2 .shop__no, .shop--3 .shop__no { min-width: 62px; height: 62px; padding: 0; border: 3px double #7A4E0C; font-size: 23px !important; font-weight: 900; box-shadow: 0 3px 10px rgba(0, 0, 0, .5); }
-.shop--1 .shop__no { background: radial-gradient(circle at 34% 28%, #FFFBE6, #F0C04E 48%, #B9771A); color: #3E2204; }
-.shop--2 .shop__no { background: radial-gradient(circle at 34% 28%, #fff, #C9CDD8 50%, #868B99); border-color: #565B68; color: #22242B; }
-.shop--3 .shop__no { background: radial-gradient(circle at 34% 28%, #FFE9D6, #D8955E 50%, #98562A); border-color: #5E2E10; color: #2E1405; }
+.shop--1 .shop__no, .shop--2 .shop__no, .shop--3 .shop__no { left: 2px; top: 0; min-width: 0; height: auto; padding: 0; border: 0; border-radius: 0; background: none; --mw: 84px; }
+.shop--1 .shop__no { --mw: 100px; }
 .shop--1 .shop__c { box-shadow: 0 0 0 3px rgba(248, 220, 140, .35), 0 16px 34px -14px rgba(214, 36, 110, .7); }
 .shops__more { margin: 18px 0; text-align: center; }
 .shops__more .btn { min-width: 220px; min-height: 48px; }
@@ -71,8 +71,9 @@
 .show__b h3 { margin: 12px 0 2px; font-size: 15px; color: var(--c-text); }
 .show__b p { margin: 0 0 8px; }
 @media (min-width: 768px) {
-  .sfil { grid-template-columns: minmax(0, 1fr) 220px; align-items: end; }
-  .sfil__k { flex-wrap: wrap; margin: 0; padding: 0; }
+  .sfil { grid-template-columns: minmax(0, 1fr) 180px; align-items: end; }
+  .sfil__k { flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+  .schip { padding: 0 12px; }
   .shops__l { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1200px) {

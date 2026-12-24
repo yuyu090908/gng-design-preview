@@ -17,7 +17,7 @@ const store = {
   },
   update(fn) { const v = store.read(); fn(v); store.write(v); return v; },
   wipe() {
-    try { localStorage.removeItem(KEY); localStorage.removeItem(AGE_KEY); } catch {}
+    try { localStorage.removeItem(KEY); localStorage.removeItem(AGE_KEY); localStorage.removeItem('gng:been'); } catch {}
     document.dispatchEvent(new CustomEvent('gng:store'));
   },
 };

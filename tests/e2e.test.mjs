@@ -469,3 +469,37 @@ test('セラピスト名鑑：年齢順に並び替わり、読めない写真�
   assert.deepEqual(errors, []);
   await ctx.close();
 });
+
+test('お店ランキング：集計中は順位を出さず、集計後はメダルと人気の段階が出る。AI の説明と「行った」が動く', async () => {
+  for (const ready of [false, true]) {
+    const { ctx, page, errors } = await open('/', { width: 390, height: 844 });
+    const sent = [];
+    await ctx.route('**/api/pulse/', (r) => { sent.push(r.request().postDataJSON()); return r.fulfill({ status: 204 }); });
+    let ids = [];
+    await ctx.route('**/api/ranking/', (r) => r.fulfill({ json: ready ? { status: 'ready', list: ids.map((id, i) => ({ id, level: 5 - Math.floor(i / 3) })) } : { status: 'collecting' } }));
+    ids = [...(await readFile(join(DIST, 'ranking/index.html'), 'utf8')).matchAll(/data-shop="([^"]+)"/g)].map((m) => m[1]).slice(5, 17);
+    await page.goto(`${base}/ranking/`);
+    const first = page.locator('[data-shop]:visible').first();
+    if (ready) {
+      await page.waitForSelector('.shops--ready');
+      assert.equal(await first.getAttribute('data-shop'), ids[0]);
+      assert.equal(await page.locator('.shop__no .medal:visible').count(), 3);
+      assert.match(await first.locator('[data-shop-heat]').textContent(), /とても人気/);
+    } else {
+      assert.match(await page.textContent('[data-shop-base]'), /集計中/);
+      assert.equal(await page.locator('[data-shop-no]:visible, [data-shop-heat]:visible').count(), 0);
+    }
+    await first.locator('.ask__q button').last().click();
+    assert.equal(await first.locator('[data-ask-k]:visible').getAttribute('data-ask-k'), 'tip');
+    const been = first.locator('[data-been]');
+    await been.click();
+    assert.equal(await been.getAttribute('aria-pressed'), 'true');
+    await been.click();
+    assert.deepEqual(sent.map((s) => [s.kind, Boolean(s.undo)]), [['view', false], ['been', false], ['been', true]]);
+    const n = await page.locator('[data-shop]:visible').count();
+    await page.click('[data-shop-more]');
+    assert.ok(await page.locator('[data-shop]:visible').count() > n);
+    assert.deepEqual(errors, []);
+    await ctx.close();
+  }
+});

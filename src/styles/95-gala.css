@@ -313,3 +313,6 @@ body { background: var(--damask) 0 0 / 240px, radial-gradient(120% 60vh at 60% 0
 .gala .castbar .sh__t { color: var(--c-text); }
 .gs { border-color: var(--gold-line); }
 .gs--page button, .gs--hero button { background: var(--enamel); color: #fff; }
+.ft__note { display: block; }
+.ft__note .i { display: inline-block; vertical-align: -2px; margin-right: 6px; }
+.ft__note a { color: var(--gold-l); }

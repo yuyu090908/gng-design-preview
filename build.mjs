@@ -21,6 +21,7 @@ import { CANONICAL, INDEXABLE } from './lib/components.mjs';
 import { setArt, articleCover, homePage, categoryPages, newPages, featuresPage, areaPage, rankingPage, castPage, guidePage, faqPage, articlePage, staticPage, searchPage, dashboardPage, notFoundPage } from './lib/pages.mjs';
 import { geoCss } from './lib/geo.mjs';
 import { decorate } from './lib/facets.mjs';
+import { loadShops, markShops } from './lib/shops.mjs';
 
 const OUT = 'dist';
 const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10);
@@ -186,6 +187,9 @@ async function build() {
   // 検索索引・保存・ランキングにも一覧と同じ画像を渡す。
   for (const p of site.posts) if (!p.thumb) p.thumb = articleCover(p);
 
+  // お店ランキング：記事と照合した店の一覧
+  site.shops = await loadShops(site, (k) => assets.media[k]);
+
   const urls = []; // サイトマップ用
   const put = async (path, html, lastmod) => { await write(path, html); urls.push({ path, lastmod }); };
 
@@ -203,7 +207,7 @@ async function build() {
     const last = c.posts.reduce((m, p) => (p.modified > m ? p.modified : m), '');
     for (const pg of categoryPages(site, assets, c)) await put(pg.path, pg.html, last);
   }
-  for (const p of site.posts) await put(p.path, articlePage(site, assets, p, link), p.modified);
+  for (const p of site.posts) await put(p.path, markShops(articlePage(site, assets, p, link), p, site.shops), p.modified);
   for (const pg of site.pages) await put(pg.path, staticPage(site, assets, pg, link), pg.modified);
   await write('/search/', searchPage(site, assets));
   await write('/my-dashboard/', dashboardPage(site, assets));

@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test tests/build.test.mjs",
+    "test": "node --test tests/build.test.mjs tests/shops.test.mjs",
     "test:e2e": "node --test --test-concurrency=1 tests/e2e.test.mjs",
     "check": "node --check build.mjs && for f in lib/*.mjs; do node --check $f; done"
   },

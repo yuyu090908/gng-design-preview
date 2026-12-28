@@ -1,0 +1,25 @@
+/* ===== 7.4：バナー画像 16 種（.bnr）と、その並べ方 ===== */
+.bnr { display: flex; flex-direction: column; overflow: hidden; border: 2px solid transparent; border-radius: 6px; background: linear-gradient(180deg, #B4164F 0%, #8A0B38 48%, #6A0628 52%, #8E1040 100%) padding-box, linear-gradient(180deg, #FFF1B8, #C98A2B 45%, #FFE08A 60%, #9A5F12) border-box; box-shadow: 0 8px 20px rgba(20, 0, 8, .45); color: #FFF3CF; text-decoration: none; transition: transform .3s var(--ease), filter .3s; }
+.bnr__m { display: block; overflow: hidden; aspect-ratio: 834 / 468; }
+.bnr__m img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bnr__c { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 12px; border-top: 2px solid #E3AF45; font-size: 14px; line-height: 1.35; text-shadow: 0 1px 2px rgba(50, 0, 18, .7); }
+.bnr__c b { min-width: 0; }
+.bnr__c small { padding: 1px 8px; border-radius: 999px; background: #FFF3CF; color: #7A0830; font: 700 12px/1.5 var(--f-en); text-shadow: none; white-space: nowrap; }
+.bnr__c .i { flex: none; margin-left: auto; color: #FFE39A; }
+.bnr:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .bnr:hover { transform: translateY(-3px); filter: brightness(1.06); } }
+
+/* 2 枚組 */
+.bnrs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 24px 0 0; }
+.p-article .bnrs { max-width: calc(var(--read-max) + 300px); margin-inline: auto; }
+@media (min-width: 768px) { .bnrs { gap: 18px; margin-top: 32px; } .bnr__c { min-height: 46px; padding-inline: 16px; font-size: 16px; } .bnr__c small { font-size: 13px; } }
+@media (max-width: 479px) { .bnrs:not(.bnrs--trio) .bnr__c .i { display: none; } .bnrs .bnr__c { gap: 5px; padding: 4px 8px; font-size: 12.5px; } .bnrs .bnr__c small { padding-inline: 6px; font-size: 11px; } }
+
+/* TOP の 3 枚組：スマホは大 1 枚＋小 2 枚、768px から 3 列 */
+.bnrs--trio { margin-top: 14px; }
+.bnrs--trio .bnr:first-child { grid-column: 1 / -1; }
+@media (max-width: 479px) { .bnrs--trio .bnr:first-child .bnr__c { padding-inline: 12px; font-size: 14px; } }
+@media (min-width: 768px) { .bnrs--trio { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 18px; } .bnrs--trio .bnr:first-child { grid-column: auto; } }
+
+.carousel--bnr .carousel__track { grid-auto-columns: 80%; gap: 12px; }
+@media (min-width: 768px) { .carousel--bnr .carousel__track { grid-auto-columns: calc((100% - 32px) / 3); gap: 16px; } }

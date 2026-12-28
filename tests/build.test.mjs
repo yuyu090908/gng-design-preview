@@ -258,3 +258,13 @@ test('7.1：話題のパネルの件数は検索データと一致し、立体�
   }
   for (const { f, $: q } of pages) q('.lx').each((_, el) => assert.equal(q(el).attr('data-t'), q(el).text(), f));
 });
+
+test('7.4：TOP に 16 種のバナーが 1 回ずつあり、どのページにも自分へのバナーと同じバナーの重複が無い', () => {
+  for (const { f, $ } of pages) {
+    const self = f.slice(DIST.length).replace(/index\.html$/, '');
+    const src = $('.bnr img').toArray().map((e) => $(e).attr('src'));
+    assert.equal(new Set(src).size, src.length, f);
+    if (self === '/') assert.equal(src.length, 16);
+    $('.bnr').each((_, e) => { assert.notEqual(decodeURI($(e).attr('href')), decodeURI(self), f); assert.ok($(e).find('.bnr__c b').text() && $(e).find('img').attr('alt'), f); });
+  }
+});

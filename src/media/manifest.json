@@ -106,7 +106,7 @@
     "mobile": "768x432",
     "poster": "1280x731 / 960x548 / 640x366"
    },
-   "durationSec": 8.0,
+   "durationSec": 8,
    "fps": 24,
    "audio": false,
    "poster": "heroes/domestic-poster-1280.webp",
@@ -254,7 +254,7 @@
     "mobile": "640x360",
     "poster": "1280x731 / 960x548 / 640x366"
    },
-   "durationSec": 8.0,
+   "durationSec": 8,
    "fps": 24,
    "audio": false,
    "poster": "features/asia-earth-poster-1280.webp",
@@ -10037,6 +10037,246 @@
      "path": "g7/stage-thailand-m.webp",
      "bytes": 73290,
      "sha256": "778f944ba7ee830e3529e562338606e82538c2c274903d114eeaa121787fd948"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-1",
+   "key": "portraits/1",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/1.webp",
+     "bytes": 97642,
+     "sha256": "3dde5056c5aa41d19db146fcad09f782ffbe69387b198c49471af2b06762132d"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-10",
+   "key": "portraits/10",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/10.webp",
+     "bytes": 125046,
+     "sha256": "7e2781e620b67beed8727827899a34e58d82ca8598ad18e99f594f476651d873"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-11",
+   "key": "portraits/11",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/11.webp",
+     "bytes": 116760,
+     "sha256": "0e4dfdc021eb10ccc2a55a847af493034d170bf09cfc78644ddda26d7f2891a7"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-12",
+   "key": "portraits/12",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/12.webp",
+     "bytes": 121510,
+     "sha256": "c92588e0b17b8973f6978cec7dc5694b8aba210f63d8cfb8c1352fea53dc4e3e"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-13",
+   "key": "portraits/13",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/13.webp",
+     "bytes": 129322,
+     "sha256": "066a6f67936142360af84715b50a03cf470f8e930a748ffab0429a9da9ae8c16"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-14",
+   "key": "portraits/14",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/14.webp",
+     "bytes": 115072,
+     "sha256": "4c2bc8ffee2a89446bc89423041e12755d88c0e04025499cfa3cd332589c84e6"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-15",
+   "key": "portraits/15",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/15.webp",
+     "bytes": 127024,
+     "sha256": "ced819f0ef285e2d724cf309eced8dbb7d47bba99dbae387d12ebf31da61f2c1"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-16",
+   "key": "portraits/16",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/16.webp",
+     "bytes": 115022,
+     "sha256": "c5293743e5e6833566e1ac284a50382f5168428166aecb2d930082fb636a887e"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-2",
+   "key": "portraits/2",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/2.webp",
+     "bytes": 89830,
+     "sha256": "436bda631c1479e7246ffab9a26fa0bfb1ee4624cb839408df3882123e4026e5"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-3",
+   "key": "portraits/3",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/3.webp",
+     "bytes": 101548,
+     "sha256": "30cbe010b03241f92a50117924d40ead77063115fa7f36a10d07f06620df3231"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-4",
+   "key": "portraits/4",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/4.webp",
+     "bytes": 104842,
+     "sha256": "30ff09e546ddbdca019feb880e2606f0b0341711d5d38ec544c404b642730907"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-5",
+   "key": "portraits/5",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/5.webp",
+     "bytes": 106682,
+     "sha256": "5e2db0fd56c8c083f8993ef0a1cd44463bd5052e2ebee3dd25e79474bdce55d5"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-6",
+   "key": "portraits/6",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/6.webp",
+     "bytes": 102782,
+     "sha256": "944c1dc5d73a4573eea9e3795d71f494405a825e24ef93f891c8e9b714b240ea"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-7",
+   "key": "portraits/7",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/7.webp",
+     "bytes": 109850,
+     "sha256": "3cd4bdafe26a02a85be0d9d8c9a45cc89f52906611af33a990083411c83b9633"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-8",
+   "key": "portraits/8",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/8.webp",
+     "bytes": 102590,
+     "sha256": "0c5bc40e07ecf035f6185959d29efd76d60e8d3e8a464d5a93e38c8c90b7faa2"
+    }
+   ]
+  },
+  {
+   "id": "GNG-PORTRAIT-9",
+   "key": "portraits/9",
+   "type": "image",
+   "page": "TOP",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "portraits/9.webp",
+     "bytes": 106222,
+     "sha256": "bab1c5004e89f5d2fdce5399ed32d39172e9d47f3ef2353dd98bebc39f0ba905"
     }
    ]
   }

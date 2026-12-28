@@ -1,0 +1,12 @@
+.gng-portraits {min-width:0;max-width:100%}
+.gng-portraits ul {
+ display:grid; grid-auto-flow:column; grid-auto-columns:92%;
+ overflow-x:auto; scroll-snap-type:x mandatory; gap:12px;
+ margin:0; padding:0 0 12px; list-style:none;
+ scrollbar-color:var(--gold) var(--c-panel);
+}
+.gng-portraits ul:focus-visible {outline:2px solid var(--gold);outline-offset:2px}
+.gng-portraits li {scroll-snap-align:start; border:1px solid var(--gold-d);border-radius:10px;overflow:hidden}
+.gng-portraits img {display:block;width:100%;height:auto}
+@media(min-width:680px){.gng-portraits ul{grid-auto-columns:calc((100% - 12px)/2)}}
+@media(min-width:1120px){.gng-portraits ul{grid-auto-columns:calc((100% - 24px)/3)}}

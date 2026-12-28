@@ -10459,6 +10459,56 @@
      "sha256": "cc499923f4a8120bcdeb971dccad457d2daa81a9b846076225adba91d3c96a10"
     }
    ]
+  },
+  {
+   "id": "GNG-MOTION-hair",
+   "key": "motion/hair",
+   "type": "video",
+   "page": "TOP",
+   "source": "OpenAI ImageGen / FFmpeg",
+   "rights": "オリジナル生成。人物は架空の成人モデル",
+   "files": [
+    {
+     "path": "motion/hair.mp4",
+     "bytes": 117136,
+     "sha256": "a84c404e8f8ff68121b870aa2983bfc57991aca9b30f50f5da3ddcb4434cbdd9"
+    },
+    {
+     "path": "motion/hair.webm",
+     "bytes": 93880,
+     "sha256": "d93beff91f1dd86ce85ffcffd16862f2da89fe2bdc1dfb39b759699d22279e38"
+    },
+    {
+     "path": "motion/hair.webp",
+     "bytes": 6310,
+     "sha256": "5d5b6b0707e6ea8b57c2358db1f34cd99d1bc3795999bf5c0e0b1a7e7dea9db9"
+    }
+   ]
+  },
+  {
+   "id": "GNG-MOTION-read",
+   "key": "motion/read",
+   "type": "video",
+   "page": "特集",
+   "source": "OpenAI ImageGen / FFmpeg",
+   "rights": "オリジナル生成。人物は架空の成人モデル",
+   "files": [
+    {
+     "path": "motion/read.mp4",
+     "bytes": 135327,
+     "sha256": "c307fadfa1e21b1761d84e4c5f85c8b5082c020b32b94c90db50d764a6fa4e46"
+    },
+    {
+     "path": "motion/read.webm",
+     "bytes": 98159,
+     "sha256": "059360e7abecd8e8973c8cde8b9bfbe3e7782d533c5a139c943a44344bce1dd4"
+    },
+    {
+     "path": "motion/read.webp",
+     "bytes": 7208,
+     "sha256": "755581779efc81dc319725d6a08d3d66b26b470e9415521ab457b65a55ff5a7c"
+    }
+   ]
   }
  ]
 }

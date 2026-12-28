@@ -10509,6 +10509,231 @@
      "sha256": "755581779efc81dc319725d6a08d3d66b26b470e9415521ab457b65a55ff5a7c"
     }
    ]
+  },
+  {
+   "id": "GNG-EDIT-02",
+   "key": "editorial15/02",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/02.webp",
+     "bytes": 56038,
+     "sha256": "edfe0b0a11aec8808a430fba519791cd1e7db1a26df6d8e3252041b328f16720"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-04",
+   "key": "editorial15/04",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/04.webp",
+     "bytes": 63918,
+     "sha256": "c189dfce7ab3e729c020c590a81dcd144c81dd586509fac0c3db3236f206cb70"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-01",
+   "key": "editorial15/01",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/01.webp",
+     "bytes": 69030,
+     "sha256": "3626e6355a5945443ea14fcd616a66d02dc3f0c158c99851a0214a1253b86392"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-03",
+   "key": "editorial15/03",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/03.webp",
+     "bytes": 80158,
+     "sha256": "14ca17f5d974d90f2ea908bc728397324b1c6f7dd31900af83a394338957eb8a"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-07",
+   "key": "editorial15/07",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/07.webp",
+     "bytes": 75018,
+     "sha256": "46607392d1e84dc48e1f63e181d79cacc1942d2811eae24c6614e8808ff2aa14"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-08",
+   "key": "editorial15/08",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/08.webp",
+     "bytes": 82216,
+     "sha256": "e730f2d1f4a2417dbe908ea679c9a480ef6fbebb465be73a23a9777a5fe07072"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-06",
+   "key": "editorial15/06",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/06.webp",
+     "bytes": 88346,
+     "sha256": "52ef730fdcd03381d8ad7851e67f3a99d2005c13f0c3156989f825ea9a9e0b5c"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-05",
+   "key": "editorial15/05",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/05.webp",
+     "bytes": 57630,
+     "sha256": "a8fed577523a290c0b747edd9704aa7619f8407d80e431ad359564f5f791794b"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-11",
+   "key": "editorial15/11",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/11.webp",
+     "bytes": 77226,
+     "sha256": "922940ef3d15ce1ae24a51a816a84ab5f184c951b82f23c77bceb4b1def76351"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-09",
+   "key": "editorial15/09",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/09.webp",
+     "bytes": 97386,
+     "sha256": "5df8df15a6c9b567c0c21dabd14814b0343df899796391695fd4eea2c00c0f0f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-10",
+   "key": "editorial15/10",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/10.webp",
+     "bytes": 95172,
+     "sha256": "6cebbdc7269b8fe2be5bc861eb18d3319523b3051cb72b850bc333cf5e4f6a22"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-12",
+   "key": "editorial15/12",
+   "type": "image",
+   "page": "国内記事カード",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/12.webp",
+     "bytes": 87534,
+     "sha256": "e79ece9cbcbb60b471d10f3c7a5eb661dadb11437beab0ec14297060bd8c0d96"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-13",
+   "key": "editorial15/13",
+   "type": "image",
+   "page": "エリア情報",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/13.webp",
+     "bytes": 70240,
+     "sha256": "c70612edf8121bc452dc67bcebf5fe0ce8bea0adef38495edf8d3a0fe532fde8"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-15",
+   "key": "editorial15/15",
+   "type": "image",
+   "page": "ランキング",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/15.webp",
+     "bytes": 65568,
+     "sha256": "58caf20ab3422415dca3fecd95c3cf10c2703e489da76512ad8f9e2dd23a2655"
+    }
+   ]
+  },
+  {
+   "id": "GNG-EDIT-14",
+   "key": "editorial15/14",
+   "type": "image",
+   "page": "特集",
+   "source": "GNG-15 / OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "editorial15/14.webp",
+     "bytes": 76176,
+     "sha256": "5cd178306923ff89d3eefba99e3b4c62c50ba715cb0df1ea2e61d608a7c12077"
+    }
+   ]
   }
  ]
 }

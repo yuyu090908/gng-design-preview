@@ -120,6 +120,10 @@ async function verifiedMedia(dir, localKeys = new Set()) {
     if (e.code === 'ENOENT' && !files.size) return new Map();
     throw e;
   }
+  if (dir === 'src/media') {
+    const extra = JSON.parse(await readFile(join(dir, 'velvet/manifest.json'), 'utf8'));
+    manifest.assets.push(...extra.assets);
+  }
   const ok = new Map();
   // 端末や画面幅で絵柄が変わらないよう、動画と各サイズの画像を一組として扱う。
   for (const a of manifest.assets || []) {

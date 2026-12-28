@@ -1,0 +1,254 @@
+{
+ "assets": [
+  {
+   "key": "velvet/01",
+   "id": "GNG-VELVET-1",
+   "page": "続きから読む",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/01-640.webp",
+     "bytes": 50452,
+     "sha256": "5d856071d74127bdbc1254d0d890ebd975d8d6db29afaa56bbfb2753b439f1ec"
+    }
+   ]
+  },
+  {
+   "key": "velvet/02",
+   "id": "GNG-VELVET-2",
+   "page": "最近保存した記事",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/02-640.webp",
+     "bytes": 39810,
+     "sha256": "ecb6b62f2d17208f68d6b9f5812d1944dd5bc79b7d5f4c497b27bb6c857f5d50"
+    }
+   ]
+  },
+  {
+   "key": "velvet/03",
+   "id": "GNG-VELVET-3",
+   "page": "コレクション",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/03-640.webp",
+     "bytes": 52338,
+     "sha256": "c21c3843e38867086bcfe8494df2469634046d8a57eaa809f14db55e8ad56383"
+    }
+   ]
+  },
+  {
+   "key": "velvet/04",
+   "id": "GNG-VELVET-4",
+   "page": "運営について・挿絵",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/04-640.webp",
+     "bytes": 46102,
+     "sha256": "b36529184ceae572b6cd94234642736f2b530b5d3c95bfbe74a739e7c95ff15f"
+    }
+   ]
+  },
+  {
+   "key": "velvet/05",
+   "id": "GNG-VELVET-5",
+   "page": "精力剤・記事9941",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/05-640.webp",
+     "bytes": 64852,
+     "sha256": "5e2d60e38c0f6b1c198a3ff21e0ad57f2a81d0307d73692186a4a1e8b30e4305"
+    }
+   ]
+  },
+  {
+   "key": "velvet/06",
+   "id": "GNG-VELVET-6",
+   "page": "精力剤・記事10117",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/06-640.webp",
+     "bytes": 68994,
+     "sha256": "c62a5cd54e7d01bd3583cca11ce4201e417140a7bbf25a9414b7d55fe6467822"
+    }
+   ]
+  },
+  {
+   "key": "velvet/07",
+   "id": "GNG-VELVET-7",
+   "page": "精力剤・見出し",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/07-640.webp",
+     "bytes": 46610,
+     "sha256": "2710e9ad1012b72ba3087d0be6bf4ae0707edf8eeeb0bfc609d6d9715f629e11"
+    }
+   ]
+  },
+  {
+   "key": "velvet/08",
+   "id": "GNG-VELVET-8",
+   "page": "精力剤・記事9684",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/08-640.webp",
+     "bytes": 49882,
+     "sha256": "4dcc2855e7a33d55e150963ac7487a028adb3a2e55121467330161c54c67e930"
+    }
+   ]
+  },
+  {
+   "key": "velvet/09",
+   "id": "GNG-VELVET-9",
+   "page": "店舗マップ",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/09-640.webp",
+     "bytes": 68490,
+     "sha256": "15bd86f484c661328081736366625cd5bd3dceddb1a074d4012ac30c8b33dd5b"
+    }
+   ]
+  },
+  {
+   "key": "velvet/10",
+   "id": "GNG-VELVET-10",
+   "page": "はじめての方へ",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/10-640.webp",
+     "bytes": 38344,
+     "sha256": "fbc160e34dedf1a7682ed46f5cbf223cbde909b1459c7e532cfe24d431b26dda"
+    }
+   ]
+  },
+  {
+   "key": "velvet/11",
+   "id": "GNG-VELVET-11",
+   "page": "よくある質問",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/11-640.webp",
+     "bytes": 46062,
+     "sha256": "d3530c011e2085361636bd3907d3fd6e754987a2a0ef33d2b4b23f469cb231b3"
+    }
+   ]
+  },
+  {
+   "key": "velvet/12",
+   "id": "GNG-VELVET-12",
+   "page": "記事検索",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/12-640.webp",
+     "bytes": 59362,
+     "sha256": "171ef037809cd7337c220a32e1a6bbfbf9ee0cf969425e37966508a38ab240a4"
+    }
+   ]
+  },
+  {
+   "key": "velvet/13",
+   "id": "GNG-VELVET-13",
+   "page": "精力剤・記事10176",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/13-640.webp",
+     "bytes": 56174,
+     "sha256": "92d45384328ad34dd3322dcdd952dfc6ce5cb5ab4ee79d5d806273850532d51a"
+    }
+   ]
+  },
+  {
+   "key": "velvet/14",
+   "id": "GNG-VELVET-14",
+   "page": "精力剤・記事9600",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/14-640.webp",
+     "bytes": 67922,
+     "sha256": "2dfd821ae1b049493a58b003ec9a2549c29e0c6441f84a01b5e8ca14f223db1d"
+    }
+   ]
+  },
+  {
+   "key": "velvet/15",
+   "id": "GNG-VELVET-15",
+   "page": "運営について・見出し",
+   "type": "image",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/15-640.webp",
+     "bytes": 70648,
+     "sha256": "74aa510463ea69bba94e89c274b2cc4a82a4bd67127269d7e6211cefcb003980"
+    }
+   ]
+  },
+  {
+   "key": "velvet/welcome",
+   "id": "GNG-VELVET-16",
+   "page": "マイページ",
+   "type": "video",
+   "source": "OpenAI ImageGen",
+   "rights": "AI生成・架空の成人モデル",
+   "files": [
+    {
+     "path": "velvet/welcome.mp4",
+     "bytes": 123933,
+     "sha256": "1abafff4268c9a865ac6dc3d5ba0c7849ca29dcf7ba6b473b554dd2fbac14d54"
+    },
+    {
+     "path": "velvet/welcome.webm",
+     "bytes": 83569,
+     "sha256": "7813840b7a7a2524867f73b3253d5793e8878e38e5ff4ef7dbcb388751a02dda"
+    },
+    {
+     "path": "velvet/welcome.webp",
+     "bytes": 7276,
+     "sha256": "4c6e056da66337c072e2530832903a7a1b948329e3dfcd065cbc6f890887a3e1"
+    }
+   ]
+  }
+ ]
+}

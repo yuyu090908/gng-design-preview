@@ -1,0 +1,53 @@
+/* ワイン色の地と、人物写真の金縁。本文と実在人物の写真にはフィルターをかけない。 */
+html[data-theme="dark"] {
+  --c-app:#210812;--c-panel:#370e20;--c-elev:#461328;--c-sidebar:#290919;
+  --c-header:#35091d;--c-hover:#57152c;--gold:#ebc380;--gold-l:#ffe5ad;
+  --c-border:rgba(246,203,141,.25);--c-border-strong:rgba(246,203,141,.46);
+}
+[data-theme="dark"] .main {
+  background:radial-gradient(ellipse at 55% 0,rgba(166,23,70,.32),transparent 780px),
+    radial-gradient(ellipse at 0 40%,rgba(117,15,49,.2),transparent 48%),var(--c-app);
+}
+[data-theme="dark"] .nv__a[aria-current="page"] {
+  background:linear-gradient(180deg,#be225a,#820b38);box-shadow:inset 0 0 0 1px var(--gold-bd);color:var(--c-text);
+}
+[data-theme="dark"] .nv__a[aria-current="page"]::before {display:none}
+[data-theme="dark"] :is(.dpanel,.kpis>div,.sm-results,.sm-view,.lib__p) {
+  background:linear-gradient(145deg,var(--c-elev),var(--c-sidebar));border:1px solid var(--gold-bd);
+}
+:is(.dpanel,.sm-view,.sm-results,.ph--art,.velvet-profile,.velvet-map,.shead,.chero,.mfig--side,.panel-art,.rd__img) {border-color:var(--gold-line)}
+.velvet-map,.velvet-profile {position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--gold-bd);border-radius:14px}
+.velvet-map {display:flex;min-height:170px;align-items:center;background:var(--c-panel);padding:20px 4%}
+.velvet-map div {max-width:52%}
+.velvet-map img {position:absolute;inset:0 0 0 auto;width:54%;height:100%;object-fit:cover;object-position:50% 22%;mask-image:linear-gradient(90deg,transparent,#000 34%);z-index:-1}
+.velvet-map h1 {margin:0 0 8px}
+.ph.velvet-profile {padding:22px 26% 26px 4%;margin:0 0 20px;min-height:192px;background:linear-gradient(125deg,var(--c-panel),var(--gold-bg))}
+.velvet-video {position:absolute;right:4%;top:50%;transform:translateY(-50%);width:19%;max-width:168px;height:auto;border:3px double var(--gold);border-radius:50%;object-fit:cover}
+.dpanel .velvet-card {object-position:50% 24%;height:auto;aspect-ratio:2.05;object-fit:cover}
+.mfig--side .mfig__img[src*="/velvet/"] {object-position:53% center}
+.mfig--side:has([src*="/velvet/"]) {border:3px double var(--gold);border-radius:14px}
+.main img.velvet-banner {object-position:center 17%;object-fit:cover}
+@media(min-width:768px) {
+ .main :is(.ph,.rd__hd,.shead,.chero) img.velvet-banner {width:58%;height:100%;inset:0 0 0 auto;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+ .main .chero:has(.velvet-banner) {background:var(--c-sidebar);min-height:clamp(230px,23vw,355px)}
+ .main .shead:has(.velvet-banner) .shead__in {max-width:52%}
+ .main .ph:has(.velvet-banner) .ph__d {max-width:48%}
+}
+@media(max-width:767px){
+ .main .velvet-map {padding:0;display:block}
+ .velvet-map img {position:static;width:100%;height:clamp(115px,32vw,190px);display:block;mask-image:none}
+ .velvet-map div {max-width:none;padding:12px 16px}
+ .velvet-map h1 {font-size:23px;margin:0}
+ .velvet-map p {font-size:13px}
+ .ph.velvet-profile {padding:18px 16px}
+ .velvet-profile .velvet-video {width:78px;top:10px;right:12px;transform:none}
+ .velvet-profile .ph__d {margin-top:20px}
+ .main .chero:has(.velvet-banner) {padding-top:49vw;background:var(--c-panel)}
+ .main .chero img.velvet-banner {height:51vw;mask-image:linear-gradient(#000 76%,transparent)}
+ .main .ph--art:has(.velvet-banner) {padding-top:37vw}
+ .main .ph--art img.velvet-banner {width:100%;height:43vw;mask-image:linear-gradient(#000 60%,transparent)}
+ .main .ph--art:has(.velvet-banner)::after {content:none}
+ .main .shead img.velvet-banner {height:auto;aspect-ratio:2}
+}
+.mfig--side:has(.velvet-label) {position:relative}
+.velvet-label {position:absolute;bottom:0;left:0;right:0;padding:16px 6px 7px;text-align:center;font-size:12px;background:linear-gradient(transparent,var(--ink));color:var(--ivory)}

@@ -51,3 +51,4 @@ html[data-theme="dark"] {
 }
 .mfig--side:has(.velvet-label) {position:relative}
 .velvet-label {position:absolute;bottom:0;left:0;right:0;padding:16px 6px 7px;text-align:center;font-size:12px;background:linear-gradient(transparent,var(--ink));color:var(--ivory)}
+.entry pre { white-space:pre-wrap; overflow-wrap:anywhere; max-width:100%; overflow-x:auto; }

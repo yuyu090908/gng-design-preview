@@ -145,7 +145,7 @@ test('国内ジャンルとテーマの一覧・特集ページに、ジャン�
   for (const { f, $ } of pages) if ($('.area--genre[aria-current="page"]').length) assert.ok($('.carousel--genre .carousel__item').first().find('[aria-current="page"]').length, `${f}: いまのジャンルが先頭にない`);
 });
 
-test('5.1.1：画像ごとの注記は出さず、フッターに AI 生成・架空のモデルであることを 1 行で示す', () => {
+test('5.1.1：画像ごとの注記は出さず、AI 生成・架空のモデルの説明はフッターに 1 か所だけ示す', () => {
   for (const { f, $ } of pages) {
     assert.ok(!$('.aitag, .ainote, .mfig__note, .chero__note').length, `${f}: 画像ごとの注記が残っている`);
     assert.ok($('.ft__c').text().includes('人物は架空のモデル'), `${f}: フッターに AI 生成の説明がない`);
@@ -267,4 +267,17 @@ test('7.4：TOP に 16 種のバナーが 1 回ずつあり、どのページに
     if (self === '/') assert.equal(src.length, 16);
     $('.bnr').each((_, e) => { assert.notEqual(decodeURI($(e).attr('href')), decodeURI(self), f); assert.ok($(e).find('.bnr__c b').text() && $(e).find('img').attr('alt'), f); });
   }
+});
+test('7.4：提供バナーを AI 生成・架空と断定しない（確認できていないため）', async () => {
+  for (const { f, $ } of pages) {
+    const t = $('.ft__c').text();
+    assert.ok(t.includes('当サイトが AI で生成したイメージ画像・映像の人物は架空のモデルです'), f);
+    assert.ok(t.includes('「GLOBAL NIGHT GUIDE」の文字が入ったバナーは、この説明の対象に含みません'), f);
+    assert.ok(!t.includes('バナーや見出し、記事カードの画像'), f);
+    $('.bnr').each((_, e) => assert.ok(!/AI|架空|実在/.test($(e).text() + $(e).find('img').attr('alt')), f));
+  }
+  const m = JSON.parse(await readFile('src/media/manifest.json', 'utf8'));
+  const b = m.assets.filter((a) => a.key.startsWith('g7/bnr-'));
+  assert.equal(b.length, 16);
+  for (const a of b) assert.ok(a.rights.includes('未確認') && !a.source.includes('Higgsfield'), a.key);
 });

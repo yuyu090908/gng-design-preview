@@ -10279,6 +10279,186 @@
      "sha256": "bab1c5004e89f5d2fdce5399ed32d39172e9d47f3ef2353dd98bebc39f0ba905"
     }
    ]
+  },
+  {
+   "id": "GNG-GLAM-CASUAL-WIDE",
+   "key": "glam/casual-wide",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/casual-wide.webp",
+     "bytes": 72050,
+     "sha256": "75d633fb9eb681bb2dee3bea00414ef89e9e9958e949429d4fa76e5655288ebc"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-CASUAL",
+   "key": "glam/casual",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/casual.webp",
+     "bytes": 66518,
+     "sha256": "baec5d2404994b65f78f3a873746958e98845c3e07e5fb35cd1dd18417eaeb93"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-DOMESTIC-WIDE",
+   "key": "glam/domestic-wide",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/domestic-wide.webp",
+     "bytes": 73968,
+     "sha256": "d92071f4d4158f1aea109c463ef428d9ba672ba437d3ddae558ba4e6f2030173"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-DOMESTIC",
+   "key": "glam/domestic",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/domestic.webp",
+     "bytes": 77886,
+     "sha256": "4d66c3e7135cda8bf03adc0c56e1a29599c5d033b3e27e7bca95deb8de040233"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-ENCOUNTER",
+   "key": "glam/encounter",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/encounter.webp",
+     "bytes": 64602,
+     "sha256": "730a9b855af49ee409275077ae24b95405654f14e758353fca553c07127539db"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-HOWTO",
+   "key": "glam/howto",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/howto.webp",
+     "bytes": 74562,
+     "sha256": "9957a4a923ba72f16ebe9999833dc636f8f3f2550ea5a0381c93aba6a58d077a"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-LOUNGE",
+   "key": "glam/lounge",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/lounge.webp",
+     "bytes": 85766,
+     "sha256": "0f8001cd81b6e73117ab503a9e173ea1882246ffa1b54d30e3a9637074d0061f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-LUXURY-WIDE",
+   "key": "glam/luxury-wide",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/luxury-wide.webp",
+     "bytes": 76376,
+     "sha256": "743d796fb33c40dfbb67b62c4123af4a8f917d8ac767e8b8d11895dacc09a28d"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-LUXURY",
+   "key": "glam/luxury",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/luxury.webp",
+     "bytes": 76900,
+     "sha256": "e31275d1073746937bf7998ad40049ddefc39098c6022629972e99dda439a1f8"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-SOAP-WIDE",
+   "key": "glam/soap-wide",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/soap-wide.webp",
+     "bytes": 83962,
+     "sha256": "e0af614ccc51ec2b63f20b1a57aeb1b43afc9975a9f562a73e08269f035c714f"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-SOAP",
+   "key": "glam/soap",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/soap.webp",
+     "bytes": 76610,
+     "sha256": "640e24e0afa80ced5f326f9ea9dc6288a42f7f24805db473671673fef107da52"
+    }
+   ]
+  },
+  {
+   "id": "GNG-GLAM-WELLNESS",
+   "key": "glam/wellness",
+   "type": "image",
+   "page": "国内ジャンルとテーマ",
+   "source": "OpenAI ImageGen",
+   "rights": "オリジナル生成。人物は架空のモデル",
+   "files": [
+    {
+     "path": "glam/wellness.webp",
+     "bytes": 84646,
+     "sha256": "cc499923f4a8120bcdeb971dccad457d2daa81a9b846076225adba91d3c96a10"
+    }
+   ]
   }
  ]
 }

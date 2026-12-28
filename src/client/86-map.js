@@ -26,6 +26,7 @@
       view.querySelector('h2').textContent = name;
       view.querySelector('small').textContent = next.querySelector('small').textContent;
       maps.href = 'https://www.google.com/maps?cid=' + BigInt('0x' + next.dataset.place).toString();
+      view.querySelector('[data-review-link]').href = '/rewards/?shop=' + next.dataset.place;
       article.href = next.dataset.sourcePost;
       const embed = document.createElement('iframe');
       embed.title = name + 'の地図';

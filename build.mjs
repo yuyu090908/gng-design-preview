@@ -1,3 +1,5 @@
+import { rewardPage } from './lib/reward-page.mjs';
+import { rewardRules } from './lib/reward-rules.mjs';
 import { mapPage, mapShops } from "./lib/shop-map.mjs";
 // GLOBAL NIGHT GUIDE 2.0 — 静的サイトのビルド
 // 本番 WordPress の REST API から記事・カテゴリ・固定ページを取得し、dist/ に書き出す。
@@ -144,7 +146,8 @@ async function buildAssets() {
   // コメントと余分な空白を取り除く（簡易的な圧縮）
   const css = (await concat('src/styles') + '\n' + geoCss()).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\n+/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
   const icons = `const ICON_PATHS = ${JSON.stringify(PATHS)};\n`;
-  const js = `(() => {\n'use strict';\n${icons}${await concat('src/client')}\n})();\n`;
+  const js = `(() => {\n'use strict';\n${icons}${rewardRules.toString()}
+${await concat('src/client')}\n})();\n`;
   const boot = await readFile('src/client/_boot.js', 'utf8');
   const names = { fonts: `/assets/fonts.${hash(fonts.css)}.css`, css: `/assets/app.${hash(css)}.css`, js: `/assets/app.${hash(js)}.js`, boot: `/assets/boot.${hash(boot)}.js`, fontInter: fonts.interPreload };
   await writeFile(join(OUT, names.css), css);
@@ -196,6 +199,7 @@ async function build() {
 
   site.mapShops = mapShops(site.posts);
   if (site.mapShops.length) await put('/map/', mapPage(site, assets), site.updated);
+  if (site.mapShops.length) await put('/rewards/', rewardPage(site, assets), site.updated);
   await put('/', homePage(site, assets), site.updated);
   for (const pg of newPages(site, assets)) await put(pg.path, pg.html, site.updated);
   await put('/features/', featuresPage(site, assets), site.updated);

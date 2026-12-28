@@ -1,3 +1,4 @@
+import { mapPage, mapShops } from "./lib/shop-map.mjs";
 // GLOBAL NIGHT GUIDE 2.0 — 静的サイトのビルド
 // 本番 WordPress の REST API から記事・カテゴリ・固定ページを取得し、dist/ に書き出す。
 // Vercel のビルド（npm run build）で毎回実行される。本番で記事を更新したら Vercel で Redeploy すると反映される。
@@ -189,6 +190,8 @@ async function build() {
   const urls = []; // サイトマップ用
   const put = async (path, html, lastmod) => { await write(path, html); urls.push({ path, lastmod }); };
 
+  site.mapShops = mapShops(site.posts);
+  if (site.mapShops.length) await put('/map/', mapPage(site, assets), site.updated);
   await put('/', homePage(site, assets), site.updated);
   for (const pg of newPages(site, assets)) await put(pg.path, pg.html, site.updated);
   await put('/features/', featuresPage(site, assets), site.updated);

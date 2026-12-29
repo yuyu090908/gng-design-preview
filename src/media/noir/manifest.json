@@ -223,6 +223,24 @@
           "sha256": "303565167ec1a75609cf610b82dd3c229240bb9f8ce3f21c1edad22432aff6ba"
         }
       ]
+    },
+    {
+      "key": "noir/breeze",
+      "source": "AI生成・架空の成人モデル、連続16コマを補間",
+      "files": [
+        {
+          "path": "noir/breeze.mp4",
+          "sha256": "7a992ff6a7b58987f3ba48145044501f891350a6bf42ae5241421b84d447b817"
+        },
+        {
+          "path": "noir/breeze.webm",
+          "sha256": "af8045e90e615738a98a94c7d3a25b580761a66edfe2bd25835fda41f43a3641"
+        },
+        {
+          "path": "noir/breeze.webp",
+          "sha256": "efde1988987485d474d726aeb50d009e96b1f434b3a3ee20a5daee73786e2204"
+        }
+      ]
     }
   ]
 }

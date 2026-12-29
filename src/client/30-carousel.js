@@ -36,7 +36,7 @@ function initCarousel(c) {
     if (first < 0) first = items.length - 1;
     const per = Math.max(1, Math.round(track.clientWidth / Math.max(1, items[0]?.offsetWidth || 1)));
     const lastShown = Math.min(total, first + per);
-    if (pos) pos.textContent = (first + 1) + '–' + lastShown + ' / ' + total;
+    if (pos) pos.textContent = (per === 1 ? String(first + 1) : (first + 1) + '–' + lastShown) + ' / ' + total;
     if (live && first !== lastFirst && lastFirst !== -1) { clearTimeout(liveTimer); liveTimer = setTimeout(() => { live.textContent = total + '件中 ' + (first + 1) + '件目から表示'; }, 400); }
     lastFirst = first;
   };
@@ -56,9 +56,9 @@ function initCarousel(c) {
   // マウスでのドラッグ（タッチは標準のスクロールに任せる）
   let down = null, moved = false;
   track.addEventListener('pointerdown', (e) => {
+    moved = false;
     if (e.pointerType !== 'mouse' || e.button !== 0) return;
     down = { x: e.clientX, left: track.scrollLeft };
-    moved = false;
   });
   window.addEventListener('pointermove', (e) => {
     if (!down) return;
@@ -66,6 +66,13 @@ function initCarousel(c) {
     if (!moved && Math.abs(dx) > 6) { moved = true; track.classList.add('is-dragging'); }
     if (moved) track.scrollLeft = down.left - dx;
   });
+  const resetDrag = () => {
+    down = null;
+    moved = false;
+    track.classList.remove('is-dragging');
+  };
+  window.addEventListener('pointercancel', resetDrag);
+  window.addEventListener('blur', resetDrag);
   window.addEventListener('pointerup', () => {
     if (!down) return;
     down = null;
@@ -79,6 +86,6 @@ function initCarousel(c) {
     }
   });
   // ドラッグした直後のクリックでリンクが開かないようにする
-  track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  track.addEventListener('click', (e) => { if (moved && e.detail) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
 }
 $$('[data-carousel]').forEach(initCarousel);

@@ -2,12 +2,16 @@
   const motionPref = matchMedia('(prefers-reduced-motion: reduce)');
   const portraits = document.querySelectorAll('video[data-gng-portrait]');
   const inView = new Set();
+  const connection = navigator.connection;
+  const canPlayPortrait = () => store.read().settings.video !== 'off' &&
+    !connection?.saveData && !/(^|-)2g$/.test(connection?.effectiveType || '') &&
+    !motionPref.matches && !document.hidden;
   const refreshPortraits = () => {
+    const allowed = canPlayPortrait();
     for (const v of portraits) {
-      if (store.read().settings.video === "off" || navigator.connection?.saveData || motionPref.matches || document.hidden || !inView.has(v)) {
-        v.pause();
-        continue;
-      }
+      const replay = v.parentElement.querySelector('[data-repeat-portrait]');
+      if (replay) replay.hidden = !allowed || !v.ended;
+      if (!allowed || !inView.has(v)) { v.pause(); continue; }
       if (!v.ended && v.paused) {
         v.muted = true;
         v.play().catch(() => {});
@@ -22,9 +26,21 @@
       }
       refreshPortraits();
     }, { threshold: [0, 0.5] });
-    portraits.forEach(v => io.observe(v));
+    portraits.forEach(v => {
+      io.observe(v);
+      const replay = v.parentElement.querySelector('[data-repeat-portrait]');
+      if (!replay) return;
+      v.addEventListener('ended', refreshPortraits);
+      replay.addEventListener('click', () => {
+        if (!canPlayPortrait()) return;
+        v.currentTime = 0;
+        replay.hidden = true;
+        v.play().catch(() => { replay.hidden = false; });
+      });
+    });
     document.addEventListener('gng:store', refreshPortraits);
     document.addEventListener('visibilitychange', refreshPortraits);
+    connection?.addEventListener?.('change', refreshPortraits);
     motionPref.addEventListener('change', refreshPortraits);
   }
 }

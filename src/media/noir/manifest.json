@@ -209,6 +209,20 @@
           "sha256": "3681a8574a420ea9cf3a20e35848746c2e5894909f30b285d2ace764970981fa"
         }
       ]
+    },
+    {
+      "key": "noir/gala",
+      "source": "AI生成・架空の成人モデル（ホーム専用）",
+      "files": [
+        {
+          "path": "noir/gala-1120.webp",
+          "sha256": "b47048f9c10606282fb5eb820b3388f830ab4ff11a15669b64d1e89ff2b74d7a"
+        },
+        {
+          "path": "noir/gala-1920.webp",
+          "sha256": "303565167ec1a75609cf610b82dd3c229240bb9f8ce3f21c1edad22432aff6ba"
+        }
+      ]
     }
   ]
 }

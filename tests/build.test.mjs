@@ -31,10 +31,11 @@ test('主要ページがある', async () => {
   }
 });
 
-test('本番サイトのページへのリンクが無い（画像ファイルは除く）', () => {
+test('本番サイトのページへのリンクが無い（画像と公式お問い合わせ窓口を除く）', () => {
   for (const { f, $ } of pages) {
     $('a[href]').each((_, a) => {
       const h = $(a).attr('href');
+      if (f === 'dist/contact/index.html' && $(a).is('[data-origin-form]') && h === 'https://globalnightguide.com/contact/') return;
       assert.ok(!/^https?:\/\/(www\.)?globalnightguide\.com(?!\/wp-content\/)/.test(h), `${f}: ${h}`);
     });
   }
@@ -287,6 +288,18 @@ test('ランキングの画像がない記事には空の画像URLを出力し�
     $('.rtop__m').each((_, el) => {
       const media = $(el);
       assert.ok(media.find('img').attr('src')?.trim() || media.find('.noimg').length, f);
+    });
+  }
+});
+
+test('外部の送信フォームは公式サイトにだけ移動し、個人情報をURLには含めない', () => {
+  for (const { $, f } of pages) {
+    assert.equal($('.form--wp').length, 0, f);
+    $('[data-origin-form]').each((_, a) => {
+      const url = new URL($(a).attr('href'));
+      assert.equal(url.origin, 'https://globalnightguide.com', f);
+      assert.equal(url.search, '', f);
+      assert.equal($(a).attr('rel'), 'noopener noreferrer', f);
     });
   }
 });

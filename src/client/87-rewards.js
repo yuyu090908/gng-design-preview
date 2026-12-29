@@ -25,7 +25,7 @@
    find('[data-shop-link]').href='/map/?shop='+shop.value;
    find('[data-balance]').textContent=v.balance;
    find('progress').value=Math.min(v.balance,100);
-   find('[data-next]').textContent=v.balance>=100?'割引券に交換できます':'5% 割引まであと '+(100-v.balance)+' pt';
+   find('[data-next]').textContent=v.balance>=100?'テスト券に交換できます':'5% テスト券まであと '+(100-v.balance)+' pt';
    find('[data-feed]').innerHTML=v.reviews.map(r=>`<article>
    <small>${r.mine?'あなたの投稿':'匿名の来店者'} ・ ${date(r.at)} ・ ポイント対象</small>
    <div class="rw-score" aria-label="5点中${r.rating}点">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</div>

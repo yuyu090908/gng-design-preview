@@ -1,0 +1,79 @@
+/* Keep labels readable when a narrow card or enlarged text changes the row height. */
+.ac__tags .tag, .fchip .chip, .dfold__b, .sm-caption h2, .sm-list strong,
+.rw article, .rw dialog, .rw [data-ledger] > div, .mrow__a {
+  min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere;
+}
+.rw .rw-note select { margin-inline:0; }
+.rw .rw-note label, .rw fieldset, .rw-hero > div, .rw [data-offers] button { min-width:0; max-width:100%; }
+.rw fieldset { margin-inline:0; }
+.rw [data-offers] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.rw dialog { max-height:85dvh; overflow:auto; }
+.rw .rw-tabs button { padding-inline:5px; }
+[data-theme=dark] .sx__f :is(select,option,optgroup) { color:var(--c-text); background:var(--c-elev); border-color:var(--c-border-strong); }
+[data-theme=dark] .sx__f .i, [data-theme=dark] .finder__n b {color:var(--gold)}
+[data-theme=dark] .gs--hero .gs__in::placeholder {color:var(--c-text-3)}
+[data-theme=dark] .bnr__c {border-top:1px solid var(--gold-bd);text-shadow:none}
+[data-theme=dark] .bnr__c small {background:var(--gold-bg);color:var(--gold-l)}
+[data-theme=dark] .stage .slide__d {text-wrap:pretty}
+.sm-view { scroll-margin-top:8px; }
+@media (max-width:767px) {
+  html {scroll-padding-bottom:calc(var(--bn-h) + var(--safe-b) + 12px)}
+  .main :is(input:not([type=checkbox],[type=radio]),textarea,select),.bs input,.drawer input {font-size:16px}
+  .main :is(.tabs__tab,.save,.sel,.tchip,.fchip button,.pg__n,.pg__step,.sm-filters button,.seg__b) {min-height:44px}
+  .main :is(.save,.fchip__x,.seg__b) {min-width:40px}
+  .main .sx__f {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sx__f .fsel:first-child {grid-column:1/-1}
+  .main .sx__f .fsel select {padding-inline:9px 26px}
+  .main .fsel__b .i {right:7px}
+  .main .shead--search .shead__in {padding:16px}
+  .main .shead--search img.velvet-banner {aspect-ratio:2.8;object-position:50% 28%}
+  .main .sm-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:8px}
+  .sm-actions a:first-child {grid-column:1/-1}
+  .sm-actions a {white-space:normal;line-height:1.4}
+  .rw .rw-bar {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .rw .rw-bar a {padding-inline:12px}
+  .rw .rw-note {gap:6px}
+  .rw .rw-note label {display:flex;align-items:center;gap:10px}
+  .rw .rw-note select {width:auto}
+  .rw .rw-hero p {max-width:70%}
+  .rw .rw-wallet {padding:10px 14px}
+  .main .kpis div {padding:10px 6px}
+  .main .kpis dt {font-size:12px}
+  .main .dash .setrow {flex-wrap:wrap;gap:8px}
+  .main .dash .inline-form input {min-width:0;max-width:100%}
+  .main .entry :is(pre,table,iframe,video) {max-width:100%}
+  .entry :is(a,p,td,th),.rd__t,.faq__i summary {overflow-wrap:anywhere}
+  .main .bnrs .bnr__c {min-height:46px}
+  .main .bnrs .bnr__c b {overflow-wrap:anywhere}
+  .main .bnrs .bnr__c .i {display:none}
+  [data-theme=dark] .stage .slide picture .stage__img,
+  [data-theme=dark] .stage .slide .stage__img {aspect-ratio:1.65;object-position:50% 22%}
+  [data-theme=dark] .stage .slide .slide__b {padding:12% 12px 18px;margin-top:-12%;justify-content:center}
+  [data-theme=dark] .stage .slide .slide__k {margin-bottom:8px}
+  [data-theme=dark] .stage .slide__act {margin-top:auto;padding-top:10px}
+  [data-theme=dark] .stage .slide__act .btn {min-height:44px;padding:8px 10px}
+  [data-theme=dark] .stage .slide .slide__t {font-size:clamp(24px,7.5vw,35px)}
+  [data-theme=dark] .stage .carousel__track {padding-top:0}
+  [data-theme=dark] .stage .carousel__foot {margin-top:2px}
+  [data-theme=dark] .stage .slide__d {margin:0;font-size:13px}
+  [data-theme=dark] .stage .slide {height:100%}
+}
+@media(max-width:374px){
+  .main .rw-bar {grid-template-columns:minmax(0,1fr)}
+  .main .rw [data-offers] {grid-template-columns:minmax(0,1fr)}
+  .main .sm-filters {grid-template-columns:minmax(0,1fr) auto}
+  .main .sm-filters input {grid-column:1}
+  .main .sm-filters button {grid-area:1/2}
+  .main .sm-filters select:first-of-type,.main .sm-filters select:last-of-type {grid-column:1/-1}
+  .main .finder__f {grid-template-columns:minmax(0,1fr)}
+  .main .fsel {grid-column:1}
+  .main .sx__f {grid-template-columns:minmax(0,1fr)}
+  .main .kpis {gap:4px}
+  .main .dash .tabs__tab {padding-inline:8px}
+  .main .slide__act {gap:5px}
+  [data-theme=dark] .stage .slide__act .btn {font-size:12px;padding-inline:7px}
+}
+[data-theme=dark] .rtop .rtop__d {color:var(--c-text-2);flex-wrap:wrap;gap:4px 10px}
+.rtop__m .noimg {position:absolute;inset:0}
+[data-theme=dark] .rtop .rtop__t {color:var(--c-text)}
+[data-theme=dark] .finder__q small {color:var(--gold)}

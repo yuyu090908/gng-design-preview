@@ -281,3 +281,12 @@ test('7.4：提供バナーを AI 生成・架空と断定しない（確認で�
   assert.equal(b.length, 16);
   for (const a of b) assert.ok(a.rights.includes('未確認') && !a.source.includes('Higgsfield'), a.key);
 });
+
+test('ランキングの画像がない記事には空の画像URLを出力しない', () => {
+  for (const { f, $ } of pages) {
+    $('.rtop__m').each((_, el) => {
+      const media = $(el);
+      assert.ok(media.find('img').attr('src')?.trim() || media.find('.noimg').length, f);
+    });
+  }
+});

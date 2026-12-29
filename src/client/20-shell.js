@@ -147,7 +147,7 @@ document.addEventListener('gng:store', drawMini);
 drawMini();
 
 // 下部ナビ：ハッシュ付きのリンク（保存・マイページ）の現在地表示
-{
+function syncDashboardNav() {
   const p = location.pathname, h = location.hash;
   if (p === '/my-dashboard/') {
     $$('.bn a').forEach((a) => a.removeAttribute('aria-current'));

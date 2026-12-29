@@ -3,9 +3,26 @@ const dash = $('[data-dashboard]');
 if (dash) {
   const tabsEl = $('[data-tabs]', dash);
   const HASH = ['#saved', '#history', '#settings'];
-  const fromHash = () => { const i = HASH.indexOf(location.hash); if (i >= 0) tabsEl.selectTab(i); };
-  tabsEl.addEventListener('tabchange', (e) => { const h = HASH[e.detail.index]; if (location.hash !== h) history.replaceState(null, '', h); });
+  const fromHash = () => {
+    const i = HASH.indexOf(location.hash);
+    if (i < 0) { syncDashboardNav(); return; }
+    tabsEl.selectTab(i);
+    const reveal = () => requestAnimationFrame(() => tabsEl.scrollIntoView({block:'start'}));
+    if (document.documentElement.classList.contains('age-pending')) {
+      document.querySelector('[data-age-ok]')?.addEventListener('click', reveal, {once:true});
+    } else reveal();
+  };
+  tabsEl.addEventListener('tabchange', e => {
+    const h = HASH[e.detail.index];
+    if (location.hash !== h) history.replaceState(null, '', h);
+    syncDashboardNav();
+  });
   window.addEventListener('hashchange', fromHash);
+  // Repeated taps on an already active fragment do not trigger hashchange.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (a && !e.defaultPrevented && a.href === location.href && HASH.includes(a.hash)) fromHash();
+  });
   fromHash();
 
   let folder = '';

@@ -1,0 +1,25 @@
+.logo .gmark {position:relative;display:block;flex:none;width:42px;height:42px;filter:drop-shadow(0 2px 2px #0005)}
+.logo .gmark img {display:block;width:100%;height:100%;object-fit:contain}
+.logo--side .gmark {width:48px;height:48px}
+.logo .gmark::after {content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 40%,#ffe4a952 46%,#ffffeffa 50%,transparent 56%) 100% 0/330% 100% no-repeat;
+  -webkit-mask:url("/night-kiss.svg?v=1") center/contain no-repeat;mask:url("/night-kiss.svg?v=1") center/contain no-repeat}
+.logo .gmark span {position:absolute;left:59.375%;top:23.44%;width:26%;height:26%;transform:translate(-50%,-50%);opacity:.65;background:#fffde3;clip-path:polygon(50% 0,56% 42%,100% 50%,56% 57%,50% 100%,44% 57%,0 50%,44% 42%)}
+.logo .logo__t b {font-weight:700;letter-spacing:.09em}
+[data-theme=dark] .logo .logo__t b {color:#ffdf9c;background:linear-gradient(#fff5d9,#e4bd76 49%,#ffedbd 57%,#efc67c);background-clip:text;-webkit-text-fill-color:transparent}
+.logo:focus-visible {outline:2px solid var(--gold);outline-offset:-2px;border-radius:8px}
+@media(max-width:360px) {
+ .gh .logo {gap:4px}
+ .gh .logo .gmark {width:36px;height:36px}
+ .gh .logo__t b {font-size:11px}
+ .gh .logo__t small {font-size:8px;letter-spacing:.07em}
+}
+@keyframes gng-glint {0%,13% {background-position:100% 0}40%,100% {background-position:0 0}}
+@keyframes gng-facet {0%,20%,40%,100% {opacity:.25;transform:translate(-50%,-50%) scale(.65)}29% {opacity:1;transform:translate(-50%,-50%) scale(1.5)}}
+@media(prefers-reduced-motion:no-preference) {
+ html:not(:has(.noir-toggle[aria-pressed=true])) .logo .gmark::after {animation:gng-glint 6s ease-in-out infinite}
+ html:not(:has(.noir-toggle[aria-pressed=true])) .logo .gmark span {animation:gng-facet 6s ease-in-out infinite}
+ .logo .gmark {transition:transform .42s ease}
+ html:not(:has(.noir-toggle[aria-pressed=true])) .logo:is(:hover,:focus-visible) .gmark {transform:rotate(-7deg) scale(1.06)}
+}
+@media(forced-colors:active) {.logo .logo__t b {-webkit-text-fill-color:currentColor!important}}

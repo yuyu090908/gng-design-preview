@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+ <defs>
+  <linearGradient id="rim" x1="0" y1="0" x2=".5" y2="1">
+   <stop stop-color="#a35a18"/><stop offset=".24" stop-color="#fffbc9"/><stop offset=".4" stop-color="#ffda84"/><stop offset=".63" stop-color="#985019"/><stop offset=".84" stop-color="#fff5b0"/><stop offset="1" stop-color="#c58036"/>
+  </linearGradient>
+  <linearGradient id="gold" x1=".33" y1="0" x2=".67" y2="1">
+   <stop stop-color="#fff0ae"/><stop offset=".22" stop-color="#f5b450"/><stop offset=".39" stop-color="#fff6c6"/><stop offset=".53" stop-color="#e9a54a"/><stop offset=".72" stop-color="#af5e1d"/><stop offset=".93" stop-color="#ffd67b"/><stop offset="1" stop-color="#ffefad"/>
+  </linearGradient>
+  <radialGradient id="glaze" cx=".46" cy=".22" r=".75">
+   <stop stop-color="#ff8a98"/><stop offset=".35" stop-color="#fc3d5e"/><stop offset=".77" stop-color="#b50639"/><stop offset="1" stop-color="#650c28"/>
+  </radialGradient>
+  <linearGradient id="rouge" x2=".08" y2="1">
+   <stop stop-color="#ff937b"/><stop offset=".23" stop-color="#f72c4e"/><stop offset=".56" stop-color="#ba032e"/><stop offset="1" stop-color="#53071a"/>
+  </linearGradient>
+ </defs>
+ <!-- Polished crescent and its bevel -->
+ <path d="M88 10C55 7 28 26 28 58c0 33 32 60 71 43C71 136 9 116 8 65 7 23 51-6 88 10Z" fill="#804017" stroke="#e69b44" stroke-width="2"/>
+ <path d="M88 10C42 6 19 49 35 82c11 23 39 32 64 19C55 132 9 98 10 61 11 23 50-6 88 10Z" fill="url(#gold)" stroke="url(#rim)" stroke-width="2.2"/>
+ <path d="M87 10C16-3-9 81 47 110 14 84 17 12 87 10Z" fill="url(#rim)"/>
+ <path d="M80 8C27 5 13 55 33 86 22 58 28 19 80 8Z" fill="#fff7c1"/>
+ <path d="M15 54Q21 21 55 11Q23 24 15 54Z" fill="white"/>
+ <!-- Orbit passes behind the mouth -->
+ <path d="M11 75C-6 95 5 109 54 94S139 40 119 34Q111 32 99 36" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+ <g transform="rotate(-12 73 64)">
+  <path d="M32 58C45 58 55 39 69 47L74 51C89 37 96 62 118 57 104 70 100 92 75 92 51 92 49 73 32 58Z" fill="#410415" stroke="#ffcf7a" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M34 59C47 58 58 39 70 49L74 53C90 38 95 63 116 58 100 65 90 69 77 65 60 63 56 70 34 59Z" fill="url(#rouge)"/>
+  <path d="M41 62Q58 69 70 64Q76 62 83 65Q91 68 108 62C95 71 94 78 76 78S55 70 41 62Z" fill="#240910"/>
+  <path d="M37 61C58 69 61 73 75 73S94 68 113 61C101 71 97 90 75 90 54 90 50 72 37 61Z" fill="url(#glaze)"/>
+  <path d="M49 56Q61 42 72 55Q62 49 49 56M78 52Q84 44 94 55Q85 50 78 52" fill="#ffb497"/>
+  <path d="M61 73Q72 78 90 73Q74 84 61 73Z" fill="#ffb4aa"/>
+  <path d="M58 77Q63 81 67 82M72 83h3" fill="none" stroke="#fff0d4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M65 66Q75 63 85 67Q75 70 65 66" fill="#ffe4cc"/>
+ </g>
+ <path d="M76 11Q78 29 93 30 78 32 76 46 74 32 59 30 74 29 76 11M100 5Q101 16 110 17 101 18 100 27 99 18 90 17 99 16 100 5" fill="url(#rim)"/>
+</svg>

@@ -4,7 +4,7 @@
   const inView = new Set();
   const refreshPortraits = () => {
     for (const v of portraits) {
-      if (motionPref.matches || document.hidden || !inView.has(v)) {
+      if (store.read().settings.video === "off" || navigator.connection?.saveData || motionPref.matches || document.hidden || !inView.has(v)) {
         v.pause();
         continue;
       }
@@ -23,6 +23,7 @@
       refreshPortraits();
     }, { threshold: [0, 0.5] });
     portraits.forEach(v => io.observe(v));
+    document.addEventListener('gng:store', refreshPortraits);
     document.addEventListener('visibilitychange', refreshPortraits);
     motionPref.addEventListener('change', refreshPortraits);
   }

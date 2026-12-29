@@ -1,7 +1,7 @@
 // ---------- SMART VIDEO PLAYBACK ENGINE ----------
 // 背景映像は装飾。最初はポスター画像を表示し、条件がそろったときだけ動画を読み込んで再生する。
 // 止める条件：画面外／タブが非表示／利用者が停止／データ節約／動きを減らす設定／読み込み失敗／より優先度の高い映像の再生
-const cvs = $$('[data-cv]');
+const cvs = $$('[data-cv], [data-ambient]');
 if (cvs.length) {
   const mqMobile = matchMedia('(max-width: 767px)');
   const mqReduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -52,7 +52,7 @@ if (cvs.length) {
       b.setAttribute('aria-pressed', String(off));
       b.setAttribute('aria-label', off ? '背景の映像を再生する' : '背景の映像を停止する');
       $('[data-cv-toggle-l]', b).textContent = off ? '映像を再生' : '映像を停止';
-      b.hidden = mqReduce.matches;
+      b.hidden = mqReduce.matches || slowNet();
     });
   };
   const io = new IntersectionObserver((ents) => {

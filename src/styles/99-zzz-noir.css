@@ -1,0 +1,30 @@
+.main {isolation:isolate}
+.noir-light {position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 84% 8%,#b8874326,transparent 53%),radial-gradient(ellipse at left bottom,#7f522721,transparent 54%)}
+.noir-light .cv__video {position:absolute;inset:0;width:100%;height:100%;object-fit:fill;opacity:0;transition:opacity .85s ease}
+.noir-light.is-playing .cv__video {opacity:.92}
+.noir-toggle[aria-pressed=true] svg:first-child,.noir-toggle[aria-pressed=false] .resume,[data-theme=light] .noir-light {display:none}
+[data-theme=dark] .stage .slide.slide--main {background:linear-gradient(112deg,#101013c9,#251a1045);border-color:#ddba785e}
+[data-theme=dark] .stage .slide.slide--main::before {background:linear-gradient(90deg,#11111465,transparent)}
+[data-theme=dark] .scene--wall .scene__p img.noir-arch {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:none}
+[data-theme=dark] .stage .scene--wall .scene__p {box-shadow:0 12px 28px #0007,0 0 20px #ffc97516}
+[data-theme=dark] .main .finder {background:linear-gradient(115deg,#211e19dc,#121213da);border-color:#b6925859}
+[data-theme=dark] .ft {background:linear-gradient(0deg,#141313,#171411a6);border-top:1px solid #d0ab6a55}
+[data-theme=dark] .tp {background:linear-gradient(130deg,#24211d,#141417);border-color:#cfb27966;color:#fff6df;border-radius:15px}
+[data-theme=dark] .tp__m img {object-position:center 24%}
+[data-theme=dark] .tp__m::after {border-color:#f1dcac42;border-radius:10px}
+[data-theme=dark] .tp__m::before {background:linear-gradient(0deg,#080708ed,transparent 58%)}
+[data-theme=dark] .tp__t {color:#fff8e8;text-shadow:0 2px 5px #000}
+[data-theme=dark] .tp__b {border-top:1px solid #cfb27952}
+[data-theme=dark] .tp__b b {color:#f2e3c5}
+[data-theme=dark] .tp__w {color:#c2beb7}
+[data-theme=dark] .tp__n {padding:4px 8px;border-radius:20px;font-size:15px}
+[data-theme=dark] .main :is(.tp,.area--art):is(:hover,:focus-visible) {border-color:#f7d698;box-shadow:0 3px 20px #d7a85525}
+@media (prefers-reduced-motion:reduce) {.noir-light .cv__video {display:none}}
+.app > .sb {z-index:2}
+/* Leave space for both faces and the country label in landscape photos. */
+.main :is(.areas,.carousel--area) .area--land:has(img[src*="/noir/"]) {aspect-ratio:1.32}
+.main .area--land:has(img[src*="/noir/"]) .area__b {padding:9px 10px;background:linear-gradient(transparent,#070707ed)}
+.main .area--land:has(img[src*="/noir/"]) .area__jp {font-size:clamp(15px,1.4vw,21px)}
+@media (max-width:480px) {
+  .main :is(.areas,.carousel--area) .area--land:has(img[src*="/noir/"]) {aspect-ratio:1.13}
+}

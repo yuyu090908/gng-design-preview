@@ -1,0 +1,214 @@
+{
+  "assets": [
+    {
+      "key": "noir/cambodia",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/cambodia-640.webp",
+          "sha256": "f82e566ee0f66792a8a66d0e10a9022eb6507809cff4a6b287314aa617310f7b"
+        }
+      ]
+    },
+    {
+      "key": "noir/germany",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/germany-640.webp",
+          "sha256": "8e4eb7fc1df9f9a30c913b7d202ed11e24430f452b497218c12c0687cb715b58"
+        }
+      ]
+    },
+    {
+      "key": "noir/indonesia",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/indonesia-640.webp",
+          "sha256": "8865f0e26bb8259168792c08197c3477d5d715aff968bf12782ed6feb2e1f2a9"
+        }
+      ]
+    },
+    {
+      "key": "noir/japan",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/japan-640.webp",
+          "sha256": "0bebe69c3a34c01de86f408ee64339b9854331235e66a071879225a826a73dc7"
+        }
+      ]
+    },
+    {
+      "key": "noir/korea",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/korea-640.webp",
+          "sha256": "5e75731f50dfdea43b7e99d5cf361659fe6b7501ab2bce4ba77e482944652fa1"
+        }
+      ]
+    },
+    {
+      "key": "noir/laos",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/laos-640.webp",
+          "sha256": "3ba0092572b8341b15401bc105b92b62a316b0e71f6a722a5ea8e2d0b4d80ce0"
+        }
+      ]
+    },
+    {
+      "key": "noir/luxury",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/luxury-640.webp",
+          "sha256": "22a20243cf048c74036cb3cb90746115ce597239e82b37dab4a0b828a1013cf6"
+        }
+      ]
+    },
+    {
+      "key": "noir/malaysia",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/malaysia-640.webp",
+          "sha256": "ece0df3eb6fdd3842b5ca49b75b1ea2b35d2462412bf82dacaa800a59995226a"
+        }
+      ]
+    },
+    {
+      "key": "noir/massage",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/massage-640.webp",
+          "sha256": "c63ebb78799815efc2557d083d8c780c21cac1ed9a336696ccee5f2d42e119f5"
+        }
+      ]
+    },
+    {
+      "key": "noir/mongolia",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/mongolia-640.webp",
+          "sha256": "dd8669dba55a6d3bdf7af300541efb4b3805b6fe194c63871d37d5fc357a65db"
+        }
+      ]
+    },
+    {
+      "key": "noir/myanmar",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/myanmar-640.webp",
+          "sha256": "97911aaf1876590569c2388be0ae0ca214cab7278c2e2b46a00508fdc3750299"
+        }
+      ]
+    },
+    {
+      "key": "noir/philippines",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/philippines-640.webp",
+          "sha256": "e374b805bf545afab853e363bea66d5c61f8ab5c0d75ee344862f83cbe95824d"
+        }
+      ]
+    },
+    {
+      "key": "noir/sauna",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/sauna-640.webp",
+          "sha256": "ae1758b9cb0ac11f1428f0c971311eb93f3cf98b171a266462a612f9369d2e0a"
+        }
+      ]
+    },
+    {
+      "key": "noir/silk",
+      "source": "Original procedural motion",
+      "files": [
+        {
+          "path": "noir/silk.mp4",
+          "sha256": "62ee09a9e4790dcb4db5120485c1f75792d5d14c7926c839105c1a16b0caf290"
+        }
+      ]
+    },
+    {
+      "key": "noir/singapore",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/singapore-640.webp",
+          "sha256": "3539c7abeb17ffabad271a8ff05b6cc25ba773b5e9457ca4ba6bd25df6ba5ad1"
+        }
+      ]
+    },
+    {
+      "key": "noir/street",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/street-640.webp",
+          "sha256": "023ba6e1bdd7fb42caf0855e5c2ecd02bdac89ea359006dfc8042350b11ab57d"
+        }
+      ]
+    },
+    {
+      "key": "noir/taiwan",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/taiwan-640.webp",
+          "sha256": "01d56117aa7aa2db6073d3dec3b3c1e09b0d801e75dc658d434db0e3943da5d0"
+        }
+      ]
+    },
+    {
+      "key": "noir/thailand",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/thailand-640.webp",
+          "sha256": "a89b4db65f9e4e5db119a23bd1fe1de252ce42b5b15f1172542d9b216f140bf1"
+        }
+      ]
+    },
+    {
+      "key": "noir/uzbekistan",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/uzbekistan-640.webp",
+          "sha256": "253be8a7b0d267a8a422eea592019d7ae5e9ab0867c5fa87729870fe7fbdec36"
+        }
+      ]
+    },
+    {
+      "key": "noir/vietnam",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/vietnam-640.webp",
+          "sha256": "d9093673e72804d31c51a2652ecf4b5d026289d3cda325933c09f0064ca50751"
+        }
+      ]
+    },
+    {
+      "key": "noir/wellness",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/wellness-640.webp",
+          "sha256": "3681a8574a420ea9cf3a20e35848746c2e5894909f30b285d2ace764970981fa"
+        }
+      ]
+    }
+  ]
+}

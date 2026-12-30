@@ -843,6 +843,256 @@
           "sha256": "3e6f6dd4e2944300b7de3bbc4e8ef8dcb13387d8176cdcb31d8063cc840aa9bf"
         }
       ]
+    },
+    {
+      "key": "noir/diadem-atlas",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-atlas.webp",
+          "sha256": "9efc91fc70ed8aa6bc263dfb0193dd2a1633b039b7a68bbd83a7cc7f02dc4217"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-bangkok",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-bangkok.webp",
+          "sha256": "6ab350440845c2e18e993650506b52a5cae583a99aada354ea0df471468ff306"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-bar",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-bar.webp",
+          "sha256": "e4c0b2250f2d36a0db76dc1a211bfea36a324d0cd8d509adf8b510b88129d85b"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-beauty",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-beauty.webp",
+          "sha256": "9b0d770e8d2f8fbc233318d1bf18ad8dc0bb1cb524c07ddef11aea4ba775983f"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-cabaret",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-cabaret.webp",
+          "sha256": "65078ab3b25c91077cf0b40e11f609f38b65ed956eb6399926f4f1e78c50321b"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-charm",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-charm.webp",
+          "sha256": "8b6987714e9dd9b585d4421c299143ddbd31d4b8047f6d2f9f67725bbc69b0dc"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-city",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-city.webp",
+          "sha256": "a3e4a92623a7e7f1146e4cee0decd0936510615efe0a0f6c5fb5f4bbe49fab08"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-delivery",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-delivery.webp",
+          "sha256": "89f2faca044d71ca38a77ef07d75c636631546b68b388c6ca8eb4048079ab040"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-dream",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-dream.webp",
+          "sha256": "3aa9359f5c4841ea7d04ae57f971ff78a3361eede52876a8399f3cf2b50998ef"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-flower",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-flower.webp",
+          "sha256": "b838287ea7dd91386c1622674d4002eb5c1aa0d184d4adccc0640f8aacedf689"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-heart",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-heart.webp",
+          "sha256": "7529dd5fadefcf8ccf72b4bb8a19a207aa01164e1041dd6fe13af813eda6e4d5"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-hero",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-hero.webp",
+          "sha256": "f7c8dba4886a44661f15676fcecaea195992277eaa017fc6733103b8f002a92c"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-jewel",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-jewel.webp",
+          "sha256": "b372c621983eb648d5a3998eb9106496988df203f79d6b4285c0cb927338aefb"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-ktv",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-ktv.webp",
+          "sha256": "29d429e6b2661ac335fab7b97770cf0b804c0d0c71fe675e5acdfdd10ea5467f"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-love",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-love.webp",
+          "sha256": "ce310f86707da96125d7f554002929a645f0cbf4df99af9da68b3d012d92b5ed"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-massage",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-massage.webp",
+          "sha256": "57e52baedc1115b560f0b75b4db00c95120ebdd960677d288c3895c422596ba3"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-moment",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-moment.webp",
+          "sha256": "6cd80f2fe995915d047c4f3a8cdf5b9a87371a5d7d6eebdd7579ed155008cfff"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-moon",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-moon.webp",
+          "sha256": "6dd1dc4d79d60993d426ae2412c614b7ce0364efb08b33e86b42d11227509983"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-paradise",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-paradise.webp",
+          "sha256": "f5d66c603c332814dee869ceea8df6cfd34336df9d8fc2c704091586b18f1e18"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-pink",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-pink.webp",
+          "sha256": "3addb3e4e2db9f8d3321d13013a0f23053d6e2960edea6cb88b76c70aa91f8ec"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-sauna",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-sauna.webp",
+          "sha256": "86561e8d2d2cf8d5e6c6ecc9700a2ee4fd83a1eb56f4fb364fea41e28f8eeb3d"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-shine",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-shine.webp",
+          "sha256": "4329aed686d3fc46ba4b3c3838613546f70d7f9b5be8914cfac766cdc8ef581f"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-star",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-star.webp",
+          "sha256": "e00d1106379a8c79475472ba2ef2ab89506ac4f587c95a1ecdfe0e691b8a0ab9"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-street",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-street.webp",
+          "sha256": "042cc6c972d6f66d540fa57a062b168a00205afd3b41783676c4743cfc5353b2"
+        }
+      ]
+    },
+    {
+      "key": "noir/diadem-supreme",
+      "source": "AI生成・架空の成人モデル（案内用）",
+      "files": [
+        {
+          "path": "noir/diadem-supreme.webp",
+          "sha256": "13c0afc6b4735658497e578ddc940ce5b3fa494c3e278c32539a0020d46eb318"
+        }
+      ]
     }
   ]
 }

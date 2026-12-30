@@ -695,6 +695,114 @@
           "sha256": "b521ec29036503e54a55308259137a28e28ebeaf6a95c959154948e513f64473"
         }
       ]
+    },
+    {
+      "key": "noir/cine-home",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-home.mp4",
+          "sha256": "2b4521f3e34c941ccff6c7b994d47f04602b487f3c6a714032e860479c423a84"
+        },
+        {
+          "path": "noir/cine-home.webm",
+          "sha256": "ad0235b1c2fec3b5a8dc8dc1d6b01c3c2197d4dc659908cf9f7f9c36728849fa"
+        },
+        {
+          "path": "noir/cine-home.webp",
+          "sha256": "e237c1f37465165a99f032641be55635907b8726154b2ea071a69b5e2bedeacf"
+        }
+      ]
+    },
+    {
+      "key": "noir/cine-bulletin",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-bulletin.mp4",
+          "sha256": "f6cdf97be2e866c34f180cdd7074ed3e1f3535fb49f72b349b2406d925af486e"
+        },
+        {
+          "path": "noir/cine-bulletin.webm",
+          "sha256": "b868ff62a54e9ccaa19f817900cba18aaa6e5cfac8ebecac098fee688abd10cf"
+        },
+        {
+          "path": "noir/cine-bulletin.webp",
+          "sha256": "1cdf50d5cc80030888f32e066cfe8f86c6df205fe3e1344013d36cb3f6051768"
+        }
+      ]
+    },
+    {
+      "key": "noir/cine-breeze",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-breeze.mp4",
+          "sha256": "82cce07d53f4642f015c2cd2ffea04f9285c5dc9c0468398bebf0761acfab2e1"
+        },
+        {
+          "path": "noir/cine-breeze.webm",
+          "sha256": "ee82707a07caa53b00661d1f9db2eb865e5f013e9b89274795c8f124d8b2f06f"
+        },
+        {
+          "path": "noir/cine-breeze.webp",
+          "sha256": "9d92d0826a0228b6d112f43e997c3544fb064670931bb5b28cc04fa735e57a3d"
+        }
+      ]
+    },
+    {
+      "key": "noir/cine-hair",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-hair.mp4",
+          "sha256": "2f90590eba660438352b7ac5261e7b77f175c2b824e85a100451bea16373f75f"
+        },
+        {
+          "path": "noir/cine-hair.webm",
+          "sha256": "a4775566df3c286f6fe7858f1e7fd7ec8edafd4ba85875a8fdc1461baf0d31ff"
+        },
+        {
+          "path": "noir/cine-hair.webp",
+          "sha256": "566f1b5fd22462674424bcb18608c687439276b9e67693f2f6706b20865d3570"
+        }
+      ]
+    },
+    {
+      "key": "noir/cine-read",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-read.mp4",
+          "sha256": "8f81b8764209afd76649163b039c705534ed782f777497d67b483dda0fd75348"
+        },
+        {
+          "path": "noir/cine-read.webm",
+          "sha256": "5f2dba2878f5fcfcb08a166facbe06429fadf034eed16c878671fd938b231c36"
+        },
+        {
+          "path": "noir/cine-read.webp",
+          "sha256": "ea3bccfee48b7fcb07fdb42ef1f93f1416c049d5697bd4256e40d226b680515b"
+        }
+      ]
+    },
+    {
+      "key": "noir/cine-welcome",
+      "source": "既存の架空の成人モデル映像を再編集・動き補間",
+      "files": [
+        {
+          "path": "noir/cine-welcome.mp4",
+          "sha256": "530eca6720c70d2dd68e8bff3882c7fe73ddc1d5b6c7d9229dde7e94c86dd192"
+        },
+        {
+          "path": "noir/cine-welcome.webm",
+          "sha256": "7be907033e0553fcb4313c35077acaa24965fe6d84f2f01ba483104b019740ba"
+        },
+        {
+          "path": "noir/cine-welcome.webp",
+          "sha256": "fde752cc57f14ac6a5fbacea509bf2e59ba708bdb2042444113ab02658b80268"
+        }
+      ]
     }
   ]
 }

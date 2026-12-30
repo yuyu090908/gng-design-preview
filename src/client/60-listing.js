@@ -49,14 +49,59 @@ if (listing) {
     clientBox.innerHTML = sorted.length
       ? `<div class="agrid">${sorted.slice(0, shown).map((p) => cardHTML(p, { level: 3 })).join('')}</div>${shown < sorted.length ? `<button class="btn btn--ghost btn--more" type="button" data-more>さらに表示（残り${sorted.length - shown}件）</button>` : ''}`
       : emptyState('file', label, '「すべて」タブから全記事を見られます。');
-    if (countEl) countEl.textContent = sorted.length ? `${sorted.length}件` : '';
+    if (countEl) countEl.textContent = sorted.length ? `${sorted.length}件中 1〜${Math.min(shown, sorted.length)}件目` : '0件';
     syncSaveButtons(clientBox);
   };
 
+  let revision = 0;
+  const reset = document.createElement('button');
+  reset.className = 'night-reset';
+  reset.type = 'button';
+  reset.hidden = true;
+  reset.textContent = '条件をクリア';
+  countEl?.setAttribute('aria-live', 'polite');
+  countEl?.after(reset);
+  reset.onclick = () => {
+    go({ tab:'all', sort:'new', g:'' }, true);
+    tabs[0]?.focus();
+  };
+  const strip = document.querySelector('[data-topics]');
+  if (strip && topics.length > 5) {
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'night-topics';
+    strip.id ||= 'night-genres';
+    toggle.setAttribute('aria-controls', strip.id);
+    const expand = value => {
+      strip.classList.toggle('night-expanded', value);
+      toggle.setAttribute('aria-expanded',String(value));
+      toggle.textContent = value ? '閉じる −' : '全ジャンル ＋';
+    };
+    expand(false);
+    toggle.onclick = () => expand(!strip.classList.contains('night-expanded'));
+    const actions = document.createElement('div');
+    actions.className = 'night-jump';
+    const jump = document.createElement('button');
+    jump.type = 'button';
+    jump.textContent = '記事一覧へ ↓';
+    jump.addEventListener('click', () => {
+      tabs.find(t => t.getAttribute('aria-selected') === 'true')?.focus({preventScroll:true});
+      listing.scrollIntoView({block:'start'});
+    });
+    actions.append(jump, toggle);
+    strip.before(actions);
+    strip.addEventListener('click', e => { if (e.target.closest('[data-topic]')) expand(false); });
+  }
   const apply = async () => {
+    const token = ++revision;
+    reset.hidden = !state.g && state.tab === 'all' && state.sort === 'new';
+    clientBox.removeAttribute('aria-busy');
     const { tab, sort, g } = state;
     topics.forEach((t) => { if (t.dataset.topic === g) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
     tabs.forEach((t) => { const on = t.dataset.tab === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    const selected = topics.find(t => t.dataset.topic === g);
+    if (strip && selected && strip.scrollWidth > strip.clientWidth)
+      strip.scrollLeft = selected.offsetLeft - topics[0].offsetLeft;
     const cur = tabs.find((t) => t.dataset.tab === tab);
     if (panel && cur) panel.setAttribute('aria-labelledby', cur.id);
     if (sel) { sel.value = sort; sel.closest('.sel').hidden = tab !== 'all'; }
@@ -66,10 +111,12 @@ if (listing) {
       return;
     }
     serverBox.hidden = true; clientBox.hidden = false;
+    if (countEl) countEl.textContent = '記事を読み込み中…';
     clientBox.innerHTML = skeleton(6);
     clientBox.setAttribute('aria-busy', 'true');
     try {
       const idx = await loadIndex();
+      if (token !== revision) return;
       const list = idx.filter((p) => (!cat || (p.k || []).map(String).includes(cat)) && (!g || p.g === g));
       const by = (k, asc = false) => (a, b) => (asc ? String(a[k]).localeCompare(String(b[k])) : String(b[k]).localeCompare(String(a[k])));
       if (tab === 'new') sorted = list.sort(by('d')).slice(0, PER);
@@ -79,6 +126,8 @@ if (listing) {
       shown = PER;
       render();
     } catch {
+      if (token !== revision) return;
+      if (countEl) countEl.textContent = '読み込みに失敗しました';
       clientBox.innerHTML = errorState();
     }
     clientBox.removeAttribute('aria-busy');
@@ -118,4 +167,17 @@ if (listing) {
 
   state = fromURL();
   if (state.tab !== 'all' || state.sort !== 'new' || state.g) apply();
+}
+
+// Decorative image failures retain the reserved frame. Profile images remain untouched.
+{
+  const hideFailed = img => {
+    if(img instanceof HTMLImageElement && img.matches('.ac__media img,.area__img img,.maison-visual img,.pick-photo img,.shead__bg,.shead__deco,.ph__bg') && !img.alt)
+      img.classList.add('night-failed');
+  };
+  document.addEventListener('error',e=>hideFailed(e.target),true);
+  document.addEventListener('load',e=>{
+    if(e.target instanceof HTMLImageElement) e.target.classList.remove('night-failed');
+  },true);
+  for(const img of document.images) if(img.complete && !img.naturalWidth) hideFailed(img);
 }

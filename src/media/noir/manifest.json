@@ -287,6 +287,24 @@
           "sha256": "561245687b20edfa7b40619f5b07e95ed15df55318cb2c03aad32f08c4d95941"
         }
       ]
+    },
+    {
+      "key": "noir/toast",
+      "source": "AI生成・架空の成人モデル（乾杯）",
+      "files": [
+        {
+          "path": "noir/toast.mp4",
+          "sha256": "55a5a62fd7beda52dc4af6012e30f98b576b476e43b04cda6ed7c534b19a268f"
+        },
+        {
+          "path": "noir/toast.webm",
+          "sha256": "abcb6e74472106d84c800281bf281922939ac00a16e68e79142ef64b535225d1"
+        },
+        {
+          "path": "noir/toast.webp",
+          "sha256": "bcf950ab0e58575474dc404ad774503f936ccfde7b5c5ebb92eb77b60b894762"
+        }
+      ]
     }
   ]
 }

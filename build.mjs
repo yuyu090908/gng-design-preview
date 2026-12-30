@@ -1,5 +1,6 @@
 import { rewardPage } from './lib/reward-page.mjs';
 import { rewardRules } from './lib/reward-rules.mjs';
+import { pickupPage } from './lib/discover.mjs';
 import { mapPage, mapShops } from "./lib/shop-map.mjs";
 // GLOBAL NIGHT GUIDE 2.0 — 静的サイトのビルド
 // 本番 WordPress の REST API から記事・カテゴリ・固定ページを取得し、dist/ に書き出す。
@@ -156,6 +157,9 @@ ${await concat('src/client')}\n})();\n`;
   await writeFile(join(OUT, names.fonts), fonts.css);
   await writeFile(join(OUT, names.js), js);
   await writeFile(join(OUT, names.boot), boot);
+  for (const file of ['dist/leaflet.js','dist/leaflet.css','LICENSE']) {
+    await cp(join('node_modules/leaflet',file),join(OUT,'assets',file==='LICENSE'?'leaflet-LICENSE.txt':file.slice(5)));
+  }
   const emblem = await readFile('src/night-kiss.svg', 'utf8');
   await writeFile(join(OUT, 'night-kiss.svg'), emblem);
   await writeFile(join(OUT, 'favicon.svg'), emblem.replace('</defs>', '</defs><rect width="128" height="128" rx="28" fill="#100d11"/>'));
@@ -202,6 +206,7 @@ async function build() {
   const put = async (path, html, lastmod) => { await write(path, html); urls.push({ path, lastmod }); };
 
   site.mapShops = mapShops(site.posts);
+  if (site.mapShops.length) await put('/pickup/', pickupPage(site, assets), site.updated);
   if (site.mapShops.length) await put('/map/', mapPage(site, assets), site.updated);
   if (site.mapShops.length) await put('/rewards/', rewardPage(site, assets), site.updated);
   await put('/', homePage(site, assets), site.updated);

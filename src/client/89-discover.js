@@ -1,0 +1,62 @@
+{
+  const filter=document.querySelector('[data-pick]');
+  if(filter){
+    const cards=[...document.querySelectorAll('.pick-grid article')];
+    function showPicks(){
+      cards.forEach(c=>c.hidden=!!filter.value && c.dataset.country!==filter.value);
+      filter.closest('.pick-filter').querySelector('span').textContent=cards.filter(c=>!c.hidden).length+'店舗';
+    }
+    filter.addEventListener('change',showPicks);
+    showPicks();
+  }
+  const directory=document.querySelector('[data-directory]');
+  if(directory){
+    const search=document.querySelector('[data-profile]');
+    const links=document.querySelector('[data-directory-links]');
+    const profiles=[...document.querySelectorAll('[data-cast-list] > li')];
+    const facts=document.querySelector('[data-single-store]');
+    const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
+    const shopSearch=document.querySelector('[data-shop-search]');
+    const shops=[...directory.options].slice(1);
+    function findShop(){
+      const query=normalize(shopSearch.value);
+      const matches=shops.filter(o=>normalize(o.text).includes(query));
+      directory.replaceChildren(directory.options[0],...matches);
+      directory.options[0].text=query?'該当 '+matches.length+'件 ｜ 店舗を選択':'すべての店舗（掲載枠 '+matches.length+'件）';
+      directory.value=query&&matches.length?matches[0].value:'';
+      search.value='';
+      updateDirectory();
+    }
+    shopSearch.addEventListener('input',findShop);
+    function updateDirectory(){
+      const key=directory.value, query=normalize(search.value);
+      const url=new URL(location.href);
+      if(key) url.searchParams.set('shop',key);
+      else url.searchParams.delete('shop');
+      history.replaceState(history.state,'',url);
+      let total=0,visible=0;
+      for(const p of profiles){
+        const match=key?p.dataset.store===key:!normalize(shopSearch.value);
+        if(match) total++;
+        p.hidden=!match||!normalize(p.textContent).includes(query);
+        if(!p.hidden) visible++;
+      }
+      const post=directory.selectedOptions[0].dataset.post;
+      links.hidden=!post;
+      links.children[1].hidden=!directory.selectedOptions[0].dataset.mapKey;
+      if(post){
+        links.children[0].href=post;
+        links.children[1].href='/map/?shop='+encodeURIComponent(key);
+      }
+      if(facts) facts.hidden=!total;
+      document.querySelector('[data-cast-count]').textContent=!total&&!key?'店舗を選択するか検索条件を変更してください':!total?'この店舗の個別紹介記事はまだありません':visible?'おすすめキャスト '+visible+'名':'一致する人がいません';
+      document.querySelector('[data-cast-sort]').hidden=visible<2;
+    }
+    directory.value=new URLSearchParams(location.search).get('shop')||'';
+    if(directory.selectedIndex<0) directory.selectedIndex=0;
+    directory.addEventListener('change',()=>{ search.value=''; updateDirectory(); });
+    search.addEventListener('input',updateDirectory);
+    document.querySelector('[data-show-all]').addEventListener('click',()=>{shopSearch.value='';findShop();});
+    updateDirectory();
+  }
+}

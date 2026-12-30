@@ -14,6 +14,9 @@
     const search=document.querySelector('[data-profile]');
     const links=document.querySelector('[data-directory-links]');
     const profiles=[...document.querySelectorAll('[data-cast-list] > li')];
+    const official=[...document.querySelectorAll('[data-official]')];
+    const spot=document.querySelector('.cast-spot');
+    const sources=[...document.querySelectorAll('[data-source-key]')];
     const facts=document.querySelector('[data-single-store]');
     const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
     const shopSearch=document.querySelector('[data-shop-search]');
@@ -48,8 +51,21 @@
         links.children[0].href=post;
         links.children[1].href='/map/?shop='+encodeURIComponent(key);
       }
-      if(facts) facts.hidden=!total;
-      document.querySelector('[data-cast-count]').textContent=!total&&!key?'店舗を選択するか検索条件を変更してください':!total?'この店舗の個別紹介記事はまだありません':visible?'おすすめキャスト '+visible+'名':'一致する人がいません';
+      let featured=0,found=0;
+      for(const card of official){
+        const match=key?card.dataset.official.split('|').includes(key):!normalize(shopSearch.value);
+        if(match) featured++;
+        card.hidden=!match||!normalize(card.textContent).includes(query);
+        if(!card.hidden) found++;
+      }
+      if(spot) spot.hidden=!found;
+      for(const source of sources) source.hidden=source.dataset.sourceKey!==key;
+      if(facts) facts.hidden=!key||!total||!visible;
+      const heading=document.querySelector('[data-cast-count]');
+      heading.closest('section').hidden=!!found&&!visible;
+      heading.textContent=visible?'紹介記事 '+visible+'名':
+        total+featured?'名前・特徴に一致する人がいません':
+        !key?'店舗を選択するか検索条件を変更してください':'この店舗の個別プロフィールは未確認です';
       document.querySelector('[data-cast-sort]').hidden=visible<2;
     }
     directory.value=new URLSearchParams(location.search).get('shop')||'';

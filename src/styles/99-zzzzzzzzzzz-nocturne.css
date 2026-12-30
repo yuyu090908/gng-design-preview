@@ -1,0 +1,24 @@
+html .stage .slide.nocturne{background:radial-gradient(ellipse at 15% 0,#332216,transparent 62%),#100e10;border:1px solid #b48a51;color:#fff8ed;isolation:isolate;overflow:hidden}
+html .stage .slide.nocturne::before{content:none}
+html .stage .slide.nocturne::after{content:"";position:absolute;inset:6px;border:1px solid #f8d38a54;border-radius:14px;pointer-events:none}
+html .stage .nocturne .slide__k{display:flex;gap:12px;align-items:center;letter-spacing:.13em;color:#f9d698;font-weight:600;width:auto;aspect-ratio:auto;padding:0;text-shadow:none}
+.stage .nocturne .slide__k::before{content:"✦";color:#ffdd93}
+.stage .nocturne .slide__k::after{content:"";width:56px;height:1px;background:linear-gradient(90deg,#cb9959,transparent)}
+html .stage .nocturne .slide__t .lx{color:#fff5df;text-shadow:0 2px 8px #080504;-webkit-text-stroke:0}
+html .stage .nocturne .slide__t .lx:last-child{color:#f6d49b}
+html .stage .nocturne .slide__d{color:#efe6dd}
+html .stage .nocturne .slide__act{flex-wrap:wrap}
+@media(min-width:768px){
+html .stage .slide.nocturne picture{left:auto;right:0;width:61%;height:100%;mask-image:linear-gradient(90deg,transparent,#000 24%)}
+html .stage .nocturne picture .stage__img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+html .stage .slide.nocturne .slide__b{width:48%;padding:24px 0 24px 5%;align-items:flex-start;text-align:left}
+html .stage .nocturne .slide__t{flex-direction:column;align-items:flex-start;font-size:clamp(26px,3vw,52px)}
+html .stage .nocturne .slide__act{justify-content:flex-start}
+}
+@media(max-width:767px){
+html .stage .slide.nocturne picture{display:block;width:100%;aspect-ratio:834/468;mask-image:linear-gradient(#000 75%,transparent)}
+html .stage .slide.nocturne picture .stage__img{width:100%;height:auto;aspect-ratio:834/468;object-fit:cover}
+html .stage .slide.nocturne .slide__b{margin:0;padding:4px 15px 20px;background:none}
+html .stage .nocturne .slide__k::after{display:none}
+}
+@media(min-width:768px) and (max-width:1100px){html .stage .slide.nocturne .slide__b{padding-left:48px}}

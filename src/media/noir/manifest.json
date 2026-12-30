@@ -803,6 +803,46 @@
           "sha256": "fde752cc57f14ac6a5fbacea509bf2e59ba708bdb2042444113ab02658b80268"
         }
       ]
+    },
+    {
+      "key": "noir/nocturne-guide",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/nocturne-guide.webp",
+          "sha256": "da71520c3452b26b3b557c4c0e8285e33e53396595b9c8d08f070d2eb1d7b6f8"
+        }
+      ]
+    },
+    {
+      "key": "noir/nocturne-japan",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/nocturne-japan.webp",
+          "sha256": "7d62bb6c3c1df44574976618451911babf55c3b8abbb769f9160a982801ab8bc"
+        }
+      ]
+    },
+    {
+      "key": "noir/nocturne-korea",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/nocturne-korea.webp",
+          "sha256": "78fd227e1c6440eec6b5f718b20974b44fc9ed2db8209ca8f403ac4cdce6e17c"
+        }
+      ]
+    },
+    {
+      "key": "noir/nocturne-thailand",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/nocturne-thailand.webp",
+          "sha256": "3e6f6dd4e2944300b7de3bbc4e8ef8dcb13387d8176cdcb31d8063cc840aa9bf"
+        }
+      ]
     }
   ]
 }

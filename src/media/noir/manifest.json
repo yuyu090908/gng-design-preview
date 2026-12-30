@@ -1093,6 +1093,186 @@
           "sha256": "13c0afc6b4735658497e578ddc940ce5b3fa494c3e278c32539a0020d46eb318"
         }
       ]
+    },
+    {
+      "key": "noir/seal-backstage-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-backstage-640.webp",
+          "sha256": "83edde0a0542a846b937f10dbc10cb21bf3c33877517cd64f4e8ba2f97d250ab"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-bar-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-bar-640.webp",
+          "sha256": "4254c29b9795f588745bd679984ee19b78934ae079c83d8f214a2a0a7ac2e5ef"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-barber-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-barber-640.webp",
+          "sha256": "484b67973032967c49c695da3756763929e34e5deedcd0591072bbfcbb3f410f"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-cabaret-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-cabaret-640.webp",
+          "sha256": "4253dd5a85fab7abc84ae805aad0fed4e3d1c6b4a1c4dec195f4135e79eb3ad9"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-cafe-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-cafe-640.webp",
+          "sha256": "424f6e82781303fb0418829f386fe6d995cd55a765e5b6a4fa66939522dfe437"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-city-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-city-640.webp",
+          "sha256": "04c1088f021c4ca5db47256f40f9af37bb2d3c6b3af2be7b400cb49758a03305"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-delivery-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-delivery-640.webp",
+          "sha256": "8052e62c8db04474cffb947dedc955e2c1845269a760cde601ffacd65a815ad7"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-encounter-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-encounter-640.webp",
+          "sha256": "024759a889ba4125023fd2631e3d40fa6cda3f229e59e31d06ab3cc5ea134bf6"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-escort-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-escort-640.webp",
+          "sha256": "eda2406dc0046dbc9f23ff15eabd1671ca43eebfd9470c4c513c507e5e8978c4"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-journal-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-journal-640.webp",
+          "sha256": "2612f688b82f8342029ee940d1de68c40072c47dba10702eed7b60f6197dea1c"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-ktv-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-ktv-640.webp",
+          "sha256": "2b209d803395c26d093a34334d1d467c5be174c8f99edf3dce835ec7ee3b409d"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-massage-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-massage-640.webp",
+          "sha256": "345a03b4f75eb7bbbc26e10005344974ed48c883d2e68ad9ce52a46148b6976b"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-sauna-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-sauna-640.webp",
+          "sha256": "8005de191223894842bdc4572518d0aae39aeffbc20d0953df5f53a7194c596f"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-search-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-search-640.webp",
+          "sha256": "3c5caa6014c7fa280c8004c498ecddf23f02dbeef77328cbc348f34528bb433f"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-soap-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-soap-640.webp",
+          "sha256": "aeeb441e5c9bdbc7d5c0ed7414aa818a9ed11c4e1c41688841c05ba33e1c6a40"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-street-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-street-640.webp",
+          "sha256": "c15e17ac64a934c8304c5328c5c4f427af941da59648d1e642e1d2fb6e5c885d"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-travel-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-travel-640.webp",
+          "sha256": "b99ec0aeec718477679f4a6a5372941f0a084d5e7d2a95182d491d43827d3449"
+        }
+      ]
+    },
+    {
+      "key": "noir/seal-wellness-640",
+      "source": "AI生成・記事テーマのイメージ（人物なし）",
+      "files": [
+        {
+          "path": "noir/seal-wellness-640.webp",
+          "sha256": "8e98db5e1daa9781afe6f51146c52ab9a39030be9821bdca866b0f0252750139"
+        }
+      ]
     }
   ]
 }

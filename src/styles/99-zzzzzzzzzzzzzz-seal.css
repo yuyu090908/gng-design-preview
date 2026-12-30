@@ -1,0 +1,23 @@
+.main .tabs__list:has(#home-t0){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--gold-bd);border-radius:16px;background:var(--c-sidebar);padding:5px;gap:5px;margin-bottom:20px}
+.main .tabs__list [id^="home-t"]{border-radius:11px;min-height:48px;padding:4px 2px;line-height:1.35;font-size:clamp(12px,1.2vw,16px);color:var(--c-text-2);gap:4px}
+.main .tabs__list [id^="home-t"][aria-selected=true]{background:linear-gradient(110deg,#d6a357,#fff1bd 49%,#e2b363);color:#22160b;box-shadow:inset 0 0 0 1px #ffecbc;font-weight:800}
+.main [id^="home-t"][aria-selected=true]::before,.main .maison-eyebrow::before{content:"";background:url('/night-kiss.svg?v=1') center/contain no-repeat;width:26px;height:26px;flex:none}
+.main .tabs__list [id^="home-t"]::after{display:none}
+.main .maison-eyebrow{gap:8px}
+.main .maison-eyebrow::before{width:30px;height:30px}
+.main .ac:not(.ac--cast):has(img[src*="/noir/"]){border-color:var(--gold-bd);box-shadow:0 5px 14px #0002}
+.main .ac:not(.ac--cast) .ac__media:has(img[src*="/noir/"]){border-bottom:1px solid #bf9355;background:#100e10}
+.main .ac:not(.ac--cast) .ac__media img[src*="/noir/"]{object-position:center;aspect-ratio:16/9}
+.main .ac:not(.ac--cast) .ac__media:has(img[src*="/seal-"])::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#0d080933,transparent 30%)}
+.main .area--land{border:1px solid var(--gold-bd);box-shadow:0 4px 14px #0003}
+.main .panel-art[src*="/seal-"]{width:100%;height:auto;aspect-ratio:2;object-fit:cover}
+[data-theme=dark] .main .ac:not(.ac--cast) .ac__body{background:linear-gradient(145deg,#211d1b,#151418 70%)}
+[data-theme=dark] .main .tag--report{color:#ffc3ca;background:#47212c}
+[data-theme=dark] .main .tag--guide{color:#afddd8;background:#1b373a}
+[data-theme=dark] .main .tag--pick{color:#ffdf97;background:#3c2e1b}
+@media(max-width:767px){
+.main .tabs__list:has(#home-t0){grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:12px}
+.main .tabs__list [id^="home-t"]{font-size:13px;min-height:44px}
+.main [id^="home-t"][aria-selected=true]::before{width:20px;height:20px}
+}
+@media(max-width:359px){.main .tabs__list [id^="home-t"]{font-size:12px}}

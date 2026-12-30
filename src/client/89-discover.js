@@ -1,3 +1,17 @@
+function updateShopCover(holder,option){
+  const {cover,coverLabel}=option?.dataset||{};
+  holder.hidden=!cover;
+  if(!cover){holder.replaceChildren();return;}
+  if(holder.dataset.last===cover && holder.firstChild) return;
+  holder.dataset.last=cover;
+  const photo=document.createElement('span'),img=new Image(),caption=document.createElement('em');
+  photo.className='shop-art';
+  img.src=cover;
+  img.alt='';
+  caption.textContent=coverLabel;
+  photo.append(img,caption);
+  holder.replaceChildren(photo);
+}
 {
   const filter=document.querySelector('[data-pick]');
   if(filter){
@@ -44,6 +58,7 @@
         p.hidden=!match||!normalize(p.textContent).includes(query);
         if(!p.hidden) visible++;
       }
+      updateShopCover(document.querySelector('.directory-art'),directory.selectedOptions[0]);
       const post=directory.selectedOptions[0].dataset.post;
       links.hidden=!post;
       links.children[1].hidden=!directory.selectedOptions[0].dataset.mapKey;

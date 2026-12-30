@@ -305,6 +305,296 @@
           "sha256": "bcf950ab0e58575474dc404ad774503f936ccfde7b5c5ebb92eb77b60b894762"
         }
       ]
+    },
+    {
+      "key": "noir/door-0",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-0.webp",
+          "sha256": "843a14e5b50fed043ecdb240a14ab1e7eac48ecf6fe9f614037aed6a36ee7a50"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-1",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-1.webp",
+          "sha256": "169e54f800280eec5a85e549e2fc2c40478a20789e7890072c244bfac78fb1b9"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-2",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-2.webp",
+          "sha256": "8c369bc3a73d12d9933a66088ef60ef4f27323cfdc082a97de5f480169cc062e"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-3",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-3.webp",
+          "sha256": "f480ee1ed007d66b0dff54ef78a707ebf0b50346e776640a5ccfa26ca7adb87d"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-4",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-4.webp",
+          "sha256": "a4cc9e107dbbc13dc46586454e28be76a184ada4bde0769bdef3ab24f6097a86"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-5",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-5.webp",
+          "sha256": "627c179f3f4158d5bcee59588599215489299d442b9942d8e47739cd752c357c"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-6",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-6.webp",
+          "sha256": "28fd5a7fa72aede89bea48258f11accb39f25da561300703151495d848fea436"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-7",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-7.webp",
+          "sha256": "7557e7d495870167ec3ff70d07ef6cca62e4cf5b19e6a0bcb6c7d92d06c6d771"
+        }
+      ]
+    },
+    {
+      "key": "noir/door-8",
+      "source": "AI生成・業種別イラスト",
+      "files": [
+        {
+          "path": "noir/door-8.webp",
+          "sha256": "7ed2df34666c3521960debc503242562527bf086c69a1dd88c3f39def9e31d1a"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-bar-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-bar-640.webp",
+          "sha256": "6582fa1e1ecb6ee0aac090ba336e8d4b22e36ea9cd041d17035de03d61d5cc08"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-cabaret-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-cabaret-640.webp",
+          "sha256": "342f5809d3dadbc082cc3a96105a1cc094d9af19645c774b5ba170178d31286e"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-casual-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-casual-640.webp",
+          "sha256": "f5cb2c013aded56f214bc8bb3a9bb8b7e89e644a93e9235cd982132c5082589a"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-city-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-city-640.webp",
+          "sha256": "84627badd061564c1870c32bf6164244ef436e3fa23eb76c5c5586dd72a18515"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-delivery-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-delivery-640.webp",
+          "sha256": "d312d6fe2c5165278b5ce259e4eed4666b2d40998df6f7247d09d3e2f920d33e"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-domestic-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-domestic-640.webp",
+          "sha256": "6572013bbe948ba90ab08aa92d5497239ed6d1775207a94f7f28ca1ac69988ea"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-encounter-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-encounter-640.webp",
+          "sha256": "ef6b053fd0b15edddd025c8814f1b271c7e72087dbae165ee012fa5ef4ce2b5f"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-howto-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-howto-640.webp",
+          "sha256": "949542926db963968689ab3f7c8b7395610e45193376d098f7b27b3e704dda89"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-ktv-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-ktv-640.webp",
+          "sha256": "5b9adbf7c3e12dcf3397d12ddf0f0ff6c55b637bad3c4f42644c9cc70fc33dbc"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-lounge-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-lounge-640.webp",
+          "sha256": "3bcce7e7a67e2746169c833e77e7ed62d3af108a934742f2837225c80ad03c35"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-luxury-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-luxury-640.webp",
+          "sha256": "0447b51373d740e8cdcf94d83961c6452fd059bb490da6a5d000c1844998d747"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-massage-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-massage-640.webp",
+          "sha256": "cf834b8225a57db1858202ee00582df2809467268b77ec5e5feccca398dff4ed"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-sauna-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-sauna-640.webp",
+          "sha256": "c04fe09b4f4be9c24f3d3f10cf910284e52b5c6364fcc130c8f3cde7ad3fc9a3"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-soap-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-soap-640.webp",
+          "sha256": "77592eba61937ad284d997bc0ad15c8d960e84428f05e258a67ec8d37304fe17"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-street-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-street-640.webp",
+          "sha256": "e1e9ac926edff9bbb398b8c34d517eacbfdf6aee32b8520b9c9b7738c4864b38"
+        }
+      ]
+    },
+    {
+      "key": "noir/lumi-wellness-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/lumi-wellness-640.webp",
+          "sha256": "784338a4512f2ebc80c98ff371ba04955b0c77807c98f334047c5187265603ec"
+        }
+      ]
+    },
+    {
+      "key": "noir/shop-000",
+      "source": "掲載記事の写真 11348",
+      "files": [
+        {
+          "path": "noir/shop-000.webp",
+          "sha256": "339d9fb90629dee7a4a4048fd86d0d9c74a2a92b06611a47960e663aead22ca0"
+        }
+      ]
+    },
+    {
+      "key": "noir/shop-003",
+      "source": "掲載記事の写真 11348",
+      "files": [
+        {
+          "path": "noir/shop-003.webp",
+          "sha256": "0abe8fe177bfc59e080ef71517231c324d7d1edb1ff168421fb39fc7555c3b07"
+        }
+      ]
+    },
+    {
+      "key": "noir/shop-066",
+      "source": "掲載記事の写真 2780",
+      "files": [
+        {
+          "path": "noir/shop-066.webp",
+          "sha256": "13b0a4262238c261117c8141736ff15f65ca504f3af6f48060b73acf96447b74"
+        }
+      ]
+    },
+    {
+      "key": "noir/shop-068",
+      "source": "掲載記事の写真 2780",
+      "files": [
+        {
+          "path": "noir/shop-068.webp",
+          "sha256": "abbd87f1d9de4b0490f8245e7b751cc4ccc5420923d79a1716d57e6824dab651"
+        }
+      ]
     }
   ]
 }

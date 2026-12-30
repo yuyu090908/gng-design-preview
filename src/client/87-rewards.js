@@ -22,6 +22,7 @@
    find('[role=status]').textContent='';
   }
   function render(v){
+   updateShopCover(find('.rw-photo'),shop.selectedOptions[0]);
    find('[data-shop-link]').href='/map/?shop='+shop.value;
    find('[data-balance]').textContent=v.balance;
    find('progress').value=Math.min(v.balance,100);

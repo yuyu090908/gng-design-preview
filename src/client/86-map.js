@@ -66,6 +66,9 @@
       if (!next) return;
       next.setAttribute('aria-pressed', 'true');
       const name = next.querySelector('strong').textContent;
+      const art=next.querySelector('.shop-art')?.cloneNode(true);
+      if(art) art.querySelector('img').loading='eager';
+      view.querySelector('[data-selected-photo]').replaceChildren(...(art?[art]:[]));
       view.querySelector('h2').textContent = name;
       view.querySelector('small').textContent = next.querySelector('small').textContent;
       const verified=next.dataset.verified==='1';

@@ -1273,6 +1273,20 @@
           "sha256": "8e98db5e1daa9781afe6f51146c52ab9a39030be9821bdca866b0f0252750139"
         }
       ]
+    },
+    {
+      "key": "noir/night-edition",
+      "source": "GNG専用モーションロゴ・既存の架空成人モデル映像を再編集",
+      "files": [
+        {
+          "path": "noir/night-edition.mp4",
+          "sha256": "b3f3f4e0e31a15b8338ef9185304b649d145e5fdc628225266e5ff11c666b648"
+        },
+        {
+          "path": "noir/night-edition.webm",
+          "sha256": "aed96d020f9ccc952dbc014ea84b2440426ff888a6a9b2d90d37e54ba4682acb"
+        }
+      ]
     }
   ]
 }

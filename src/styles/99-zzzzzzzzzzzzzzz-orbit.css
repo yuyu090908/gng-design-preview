@@ -1,0 +1,43 @@
+.orbit-actions,.orbit-bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:9px}
+.orbit-actions button,.orbit-bar button,.orbit-hub,.orbit-open{border:1px solid #ac894f;border-radius:30px;background:#16131a;color:#ffe2a6;font:600 13px/1.3 system-ui;min-height:44px;padding:6px 12px;cursor:pointer}
+.orbit-actions button[aria-pressed=true],.orbit-bar button:hover{background:linear-gradient(115deg,#ba8c46,#fff1c1,#d5a85f);color:#1c1012}
+.orbit-open{position:fixed;bottom:calc(var(--bn-h,0px) + var(--safe-b,0px) + 78px);right:14px;width:44px;height:44px;background:#181116 url(/night-kiss.svg?v=1) center/38px no-repeat;box-shadow:0 3px 16px #0008;z-index:39}
+.age-pending .orbit-open,.orbit-menu:not([open]),.orbit-bar button[hidden]{display:none}
+.orbit-menu[open]{display:block;position:fixed;inset:0;margin:0;padding:0;border:0;max-width:none;max-height:none;width:100%;height:100%;overflow:hidden;background:radial-gradient(ellipse at var(--ox) var(--oy),#42263996,#090810dc 65%);color:white}
+.orbit-menu::backdrop{background:#0807135c;backdrop-filter:blur(7px)}
+body:has(.orbit-menu[open]){overflow:hidden}
+.orbit-ring,.orbit-hub,.orbit-bar,.orbit-hint,.orbit-card{position:absolute;top:var(--oy);left:var(--ox);transform:translate(-50%,-50%)}
+.orbit-ring{width:384px;height:316px;border:1px solid #d4ad6d75;border-radius:50%;pointer-events:none}
+.orbit-hub{width:72px;height:72px;font:26px serif;box-shadow:0 0 35px #ffc66947,inset 0 0 14px #b2804026;background:linear-gradient(#3e2931,#170f18)}
+.orbit-bar,.orbit-hint{left:50%;white-space:nowrap;justify-content:center;width:100%;margin:0}
+.orbit-bar{top:auto;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%)}
+.orbit-hint{top:7%;text-align:center;color:#f4d69d;font:600 13px system-ui}
+.orbit-card{pointer-events:auto;top:calc(50% + var(--dy));left:calc(50% + var(--dx));width:172px;padding:10px;text-align:center;color:#fff8e8!important;text-decoration:none!important;border:1px solid #e5ba75;border-radius:16px;background:linear-gradient(155deg,#473139,#17141e 67%);box-shadow:0 7px 20px #0006,inset 0 1px 1px #fff4;animation:orbit-pop .36s cubic-bezier(.2,.85,.35,1.35) backwards}
+.orbit-card:hover,.orbit-card:focus-visible{border-color:white;background:#603446}
+.orbit-card small{display:block;color:#ffda8f;font-size:11px;margin-bottom:4px}
+.orbit-card span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;font:600 14px/1.4 system-ui}
+@keyframes orbit-pop{from{opacity:0;transform:translate(calc(-50% - var(--dx)),calc(-50% - var(--dy))) scale(.3)}}
+@property --orbit-angle{syntax:'<angle>';initial-value:0deg;inherits:false}
+.orbit-gauge{position:fixed;pointer-events:none;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;z-index:9999;font:600 14px/52px system-ui;text-align:center;color:#ffe4ad;background:radial-gradient(circle,#181017 58%,transparent 60%),conic-gradient(#ffdc8e var(--orbit-angle),#73545d99 0);animation:orbit-hold 1.8s .2s linear both}
+@keyframes orbit-hold{0%{opacity:0;--orbit-angle:0deg}8%,100%{opacity:1}100%{--orbit-angle:360deg}}
+@media(max-width:649px),(max-height:579px){
+.orbit-ring{width:min(62vw,268px);height:240px}
+.orbit-card{width:min(35vw,140px);padding:9px 4px}
+.orbit-card span{font-size:13px}
+.orbit-hub{width:56px;height:56px}
+}
+@media(max-height:459px){
+.orbit-menu[open]{overflow:auto;padding:8px}
+.orbit-hint{display:none}
+.orbit-ring,.orbit-card,.orbit-hub,.orbit-bar{position:static;transform:none;margin:4px auto}
+.orbit-ring{display:grid;grid-template-columns:1fr 1fr;height:auto;width:90%;border:none}
+.orbit-card{width:94%;animation:none}
+.orbit-hub{display:block;height:44px}
+}
+@media(prefers-reduced-motion:reduce){.orbit-card{animation:none}}
+.gala .toast-repeat[data-film-toggle]{pointer-events:auto;font:700 17px system-ui;z-index:8}
+.gh__act .orbit-open{position:static;box-shadow:none;background-size:33px;border-color:transparent}
+.gh__act .orbit-open:hover,.gh__act .orbit-open:focus-visible{border-color:#ffda8f}
+@media(max-width:369px){.gh .logo--head .gmark{display:none}.gh .logo--head .logo__t small{display:none}.gh .logo--head .logo__t b{font-size:10px}}
+@media(min-height:460px) and (max-height:549px){.orbit-ring{height:212px}.orbit-hint{top:5%}.orbit-bar{bottom:5px}}
+.gala-art,.orbit-open,.orbit-hub{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}

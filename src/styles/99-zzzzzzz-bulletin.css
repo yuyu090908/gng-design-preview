@@ -1,0 +1,48 @@
+/* The complete sign and both outer faces must remain inside the frame. */
+html .main .chero.bulletin {
+ display:grid;grid-template-columns:45% 55%;align-items:center;min-height:0;
+ margin:0;border-radius:18px;border:1px solid #d4a766b3;color:#fff7e9;
+ background:radial-gradient(ellipse at left bottom,#68203966,transparent 58%),linear-gradient(125deg,#201714,#100e10 46%);
+ box-shadow:0 7px 22px #0003,inset 0 0 0 5px #ffffff03
+}
+.main .chero.bulletin::before {content:none}
+.bulletin__art {position:relative;grid-area:1/2;align-self:center;overflow:hidden;isolation:isolate}
+.bulletin__art :is(video,img) {display:block;width:100%;height:auto;aspect-ratio:548/302}
+.bulletin__art::after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#100e10,transparent 11%)}
+.bulletin__art button:not([hidden]) {position:absolute;z-index:1;top:6px;right:6px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:radial-gradient(circle,#100c0dd9 48%,#ffe4a1 50%,transparent 54%);color:#ffebbd;cursor:pointer}
+.bulletin__art button:focus-visible {outline:2px solid #ffe7b5;outline-offset:-4px}
+.bulletin__copy {grid-area:1/1;padding:12px clamp(16px,2.4vw,45px) 24px;min-width:0}
+.main .bulletin .bc {padding:0;margin:0}
+.main .bulletin .bc ol {margin:0 0 clamp(5px,1.25vw,26px)}
+.main .bulletin .bc :is(a,li) {color:#e7d8cc}
+.bulletin__label {display:flex;align-items:center;gap:9px;color:#fbd692;letter-spacing:.24em;font:700 11px/1.5 var(--f-en)}
+.bulletin__label::before {content:"✦";font-size:18px;color:#ff91b8}
+.bulletin__label::after {content:"";width:62px;height:1px;background:linear-gradient(90deg,#fdcc77,transparent)}
+html .main .chero.bulletin h1 {margin:3px 0 12px;font:900 clamp(34px,4vw,68px)/1.28 var(--f-serif);letter-spacing:.09em;color:#ffe3ac;text-shadow:0 2px 1px #6d361d,0 0 24px #ffad6d40}
+.bulletin h1 small {font-size:14px;white-space:nowrap;letter-spacing:0}
+.bulletin__copy p {margin:0;font-size:clamp(13px,1.12vw,18px);line-height:1.7;text-wrap:pretty}
+.bulletin__copy p.bulletin__date {display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:16px;color:#dfd5ce;font-size:13px}
+.bulletin__date span {padding:2px 11px;border-radius:25px;border:1px solid #dfad65a6;color:#ffdf9d;background:#0d0b0b8f;margin-right:7px}
+.bulletin__date b {font-size:16px}
+@media(min-width:768px) and (max-width:1140px) {
+ .bulletin__copy {padding:2px 12px 14px 20px}
+ .main .bulletin .bc ol {margin:0}
+ html .main .chero.bulletin h1 {font-size:34px;margin:0 0 6px}
+ .bulletin__copy p {font-size:12px}
+ .bulletin__copy p.bulletin__date {margin-top:8px}
+}
+@media(max-width:767px) {
+ html .main .chero.bulletin {grid-template-columns:minmax(0,1fr);background:linear-gradient(160deg,#391824,#120f12 80%)}
+ .bulletin__art {grid-area:1/1}
+ .bulletin__art::after {background:linear-gradient(0deg,#181014,transparent 7%)}
+ .bulletin__copy {grid-area:2/1;padding:10px 14px 15px;text-align:center}
+ .bulletin__copy .bc,.bulletin__label {display:none}
+ html .main .chero.bulletin h1 {font-size:26px;letter-spacing:.06em;margin:0 0 4px}
+ .bulletin__copy p {font-size:clamp(11px,3.25vw,14px)}
+ .bulletin__copy p.bulletin__date {justify-content:center;font-size:12px;margin-top:8px}
+ .bulletin__date b {font-size:14px}
+ .main :is(.ph--page-about,.ph--page-faq) img.velvet-banner {height:auto;aspect-ratio:2.42;object-position:center}
+}
+@media(min-width:768px) {
+ .main :is(.ph--page-about,.ph--page-faq) img.velvet-banner {object-position:50% 26%;mask-image:linear-gradient(90deg,transparent,#000 19%)}
+}

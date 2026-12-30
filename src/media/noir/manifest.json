@@ -241,6 +241,52 @@
           "sha256": "efde1988987485d474d726aeb50d009e96b1f434b3a3ee20a5daee73786e2204"
         }
       ]
+    },
+    {
+      "key": "noir/bulletin",
+      "source": "AI生成・架空の成人モデル（編集用イメージ）",
+      "files": [
+        {
+          "path": "noir/bulletin.mp4",
+          "sha256": "b13a26fc296f7e932b7393d96bf2f2d48b1e93e21840ebd4d0c0db333a6f9b37"
+        },
+        {
+          "path": "noir/bulletin.webm",
+          "sha256": "d26ab375c99fc04fc6c635645ce2c21d941743dbda6c050b118eda62a6da1924"
+        },
+        {
+          "path": "noir/bulletin.webp",
+          "sha256": "2310d3e171b2cb1c9307ec819bee74a4fabba746c945a703aa0589666f2d74a5"
+        }
+      ]
+    },
+    {
+      "key": "noir/editors",
+      "source": "AI生成・架空の成人モデル（編集用イメージ）",
+      "files": [
+        {
+          "path": "noir/editors-640.webp",
+          "sha256": "2da6ba798a29ea9cf2563f2e4ebdc17493dbace8f10efb7cd55b0e210385c029"
+        },
+        {
+          "path": "noir/editors-960.webp",
+          "sha256": "1b6180ebe2f8f302fa592805b28aadacff63d6a7bae09929b8b6285791d3f27b"
+        }
+      ]
+    },
+    {
+      "key": "noir/faq",
+      "source": "AI生成・架空の成人モデル（編集用イメージ）",
+      "files": [
+        {
+          "path": "noir/faq-640.webp",
+          "sha256": "aef7ee1ba18c5e6be25caec92c8c6ce9bf121e4c5adcdeac6a778569cb73e9dc"
+        },
+        {
+          "path": "noir/faq-960.webp",
+          "sha256": "561245687b20edfa7b40619f5b07e95ed15df55318cb2c03aad32f08c4d95941"
+        }
+      ]
     }
   ]
 }

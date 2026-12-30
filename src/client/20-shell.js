@@ -31,14 +31,6 @@ sbBtn?.addEventListener('click', () => {
   syncSidebar();
 });
 syncSidebar();
-// 折りたたみ中にカテゴリを押したら、サイドバーを広げて中身を見せる
-$$('#sidebar details > summary').forEach((s) => s.addEventListener('click', () => {
-  if (root.classList.contains('sb-collapsed')) {
-    root.classList.remove('sb-collapsed');
-    store.update((v) => { v.settings.sidebarCollapsed = false; });
-    syncSidebar();
-  }
-}));
 // アコーディオンの開閉も覚えておく（今いるページを含むグループは常に開く）
 {
   const acc = store.read().settings.acc || {};

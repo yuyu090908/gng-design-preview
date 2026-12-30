@@ -595,6 +595,106 @@
           "sha256": "abbd87f1d9de4b0490f8245e7b751cc4ccc5420923d79a1716d57e6824dab651"
         }
       ]
+    },
+    {
+      "key": "noir/maison-area-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-area-640.webp",
+          "sha256": "328898655e2528fe42b5ee04ae857312ca5e6522c791a2e2bd29be51bfdd852d"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-bookmark-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-bookmark-640.webp",
+          "sha256": "1593270fd963f7e82238a197b3877182b365bdd892752c35118bb034ac21f645"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-cast-1120",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-cast-1120.webp",
+          "sha256": "4661039ad0a6107a8b0c320132c2334ae1b5b3306086645bc16e5977c5a4617b"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-cast-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-cast-640.webp",
+          "sha256": "56ec0eaa58508f812b29f34cc0637655637f47e4683b3d0cf46e1af0ac2c7170"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-clock-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-clock-640.webp",
+          "sha256": "72bc34680639379185dfc373f2e187599ff3660b23012c33d573bc6450ce5c9e"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-features-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-features-640.webp",
+          "sha256": "3549e61c41d3fbfc3d21f922984730f6f23b6d2d466f44852b7c372a5495b4e8"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-folders-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-folders-640.webp",
+          "sha256": "74d3b1226a4e4aeb0a259ceb5228b2bcca64e87dbb8377a99dc409063a4356f5"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-search-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-search-640.webp",
+          "sha256": "2511be169a624b34268402782c3a952ab45a3a5b3c2ba9f8e2442ebc5f634d13"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-shield-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-shield-640.webp",
+          "sha256": "aa42b38cb074ad583088e4b1eb5ea0aed7071222ced7547027643182bb293d8a"
+        }
+      ]
+    },
+    {
+      "key": "noir/maison-welcome-640",
+      "source": "AI生成・架空の成人モデル（イメージ専用）",
+      "files": [
+        {
+          "path": "noir/maison-welcome-640.webp",
+          "sha256": "b521ec29036503e54a55308259137a28e28ebeaf6a95c959154948e513f64473"
+        }
+      ]
     }
   ]
 }
